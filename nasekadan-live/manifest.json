@@ -1,35 +1,11 @@
 {
   "schema": 1,
-  "version": "20261128-advent-video-reportaz-a-koncert-v1",
+  "version": "20261204-mikulasska-sobota-link-v1",
   "patches": [
     {
-      "path": "clanky/advent-kadan-2026-reportaz-rozsviceni-stromu-milan-peroutka.html",
-      "old": "</head>",
-      "new": "<style>\n.article .advent-video{margin:1.6rem 0 2rem;max-width:100%;min-width:0}\n.article .advent-video h2,.article .advent-video h3{font-size:clamp(1.3rem,3vw,1.75rem);line-height:1.2;margin:0 0 .65rem}\n.article .advent-video .advent-player{position:relative;display:block;width:100%;aspect-ratio:16 / 9;border-radius:12px;overflow:hidden;background:#111c23}\n.article .advent-video .advent-player iframe{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:100%;margin:0;border:0}\n.article .advent-video .advent-video-link{font-size:1rem;line-height:1.5;margin:.55rem 0 0}\n.article .advent-video-link a{text-decoration:underline;text-underline-offset:.15em}\n</style>\n</head>",
-      "count": 1
-    },
-    {
-      "path": "clanky/advent-kadan-2026-reportaz-rozsviceni-stromu-milan-peroutka.html",
-      "old": "<section><h2>Za svařákem, za písničkou i za ovečkami</h2>",
-      "new": "<section class=\"advent-video\" id=\"videoreportaz\" aria-labelledby=\"videoreportaz-nadpis\">\n<h2 id=\"videoreportaz-nadpis\">Videoreportáž z rozsvícení vánočního stromu</h2>\n<div class=\"advent-player\"><iframe width=\"560\" height=\"315\" loading=\"lazy\" title=\"Advent v Kadani 2026 – videoreportáž z Mírového náměstí\" src=\"https://www.youtube-nocookie.com/embed/Ur8yrnnNpeM\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe></div>\n<p class=\"advent-video-link\"><a href=\"https://www.youtube.com/watch?v=Ur8yrnnNpeM\">Přehrát reportáž na YouTube</a></p>\n</section>\n<section><h2>Za svařákem, za písničkou i za ovečkami</h2>",
-      "count": 1
-    },
-    {
-      "path": "clanky/advent-kadan-2026-reportaz-rozsviceni-stromu-milan-peroutka.html",
-      "old": "<p>K rozsvícení stromu vybrali",
-      "new": "<section class=\"advent-video\" id=\"milan-peroutka-video\" aria-labelledby=\"milan-peroutka-video-nadpis\">\n<h3 id=\"milan-peroutka-video-nadpis\">Milan Peroutka – Já budu chodit po špičkách</h3>\n<div class=\"advent-player\"><iframe width=\"560\" height=\"315\" loading=\"lazy\" title=\"Milan Peroutka zpívá Já budu chodit po špičkách na adventu v Kadani\" src=\"https://www.youtube-nocookie.com/embed/yCUj2HWc3G4\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe></div>\n<p class=\"advent-video-link\"><a href=\"https://www.youtube.com/watch?v=yCUj2HWc3G4\">Přehrát píseň na YouTube</a></p>\n</section>\n<p>K rozsvícení stromu vybrali",
-      "count": 1
-    },
-    {
-      "path": "clanky/advent-kadan-2026-reportaz-rozsviceni-stromu-milan-peroutka.html",
-      "old": "property=\"article:modified_time\" content=\"2026-11-28T18:48:37+01:00\"",
-      "new": "property=\"article:modified_time\" content=\"2026-11-28T20:59:39.347+00:00\"",
-      "count": 1
-    },
-    {
-      "path": "clanky/advent-kadan-2026-reportaz-rozsviceni-stromu-milan-peroutka.html",
-      "old": "\"dateModified\":\"2026-11-28T18:48:37+01:00\"",
-      "new": "\"dateModified\":\"2026-11-28T20:59:39.347+00:00\"",
+      "path": "clanky/mikulasska-sobota-v-kadani-2026.html",
+      "old": "<p><a href=\"/clanky/zeleznicni-most-kadan-mikulassky-vlak-esmeralda-prosinec-2026.html\">Podrobnosti o mikulášském vlaku a železničním mostu</a>.</p>",
+      "new": "<p><a href=\"/clanky/zeleznicni-most-kadan-mikulassky-vlak-esmeralda-prosinec-2026.html\" style=\"font-weight:700;color:#b91c1c;text-decoration:underline;text-underline-offset:3px;\">👉 Podrobnosti o mikulášském vlaku a železničním mostu najdete zde.</a></p>",
       "count": 1
     }
   ]
