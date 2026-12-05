@@ -1,11 +1,59 @@
 {
   "schema": 1,
-  "version": "20261204-mikulasska-sobota-link-v1",
+  "version": "20261205-hokej-pisek-kadan-rozsireni-v1",
   "patches": [
     {
-      "path": "clanky/mikulasska-sobota-v-kadani-2026.html",
-      "old": "<p><a href=\"/clanky/zeleznicni-most-kadan-mikulassky-vlak-esmeralda-prosinec-2026.html\">Podrobnosti o mikulášském vlaku a železničním mostu</a>.</p>",
-      "new": "<p><a href=\"/clanky/zeleznicni-most-kadan-mikulassky-vlak-esmeralda-prosinec-2026.html\" style=\"font-weight:700;color:#b91c1c;text-decoration:underline;text-underline-offset:3px;\">👉 Podrobnosti o mikulášském vlaku a železničním mostu najdete zde.</a></p>",
+      "path": "clanky/hokej-pisek-kadan-5-4-5-prosince-2026.html",
+      "old": "<h2>Rychlé vedení Písku, Matai brzy odpověděl</h2>",
+      "new": "<p>Po středečním <a href=\"/clanky/hokej-kadan-usti-6-3-2-prosince-2026.html\">domácím vítězství nad Ústím nad Labem 6:3</a> čekal kadaňské hokejisty další důležitý duel se soupeřem ze spodní části tabulky. Písek navíc v říjnu uspěl na kadaňském ledě 4:1. Tentokrát byl vzájemný souboj mnohem vyrovnanější a o výsledku se rozhodovalo až v závěru. Kadaň však musela většinu zápasu dotahovat.</p>\n\n<h2>Rychlé vedení Písku, Matai brzy odpověděl</h2>",
+      "count": 1
+    },
+    {
+      "path": "clanky/hokej-pisek-kadan-5-4-5-prosince-2026.html",
+      "old": "Po úvodní části tak platil stav 1:1.</p>",
+      "new": "Po úvodní části tak platil stav 1:1.</p>\n<p>Rychlé vyrovnání bylo pro hosty důležité. Na nepříznivý začátek dokázali zareagovat a po dvaceti minutách stále měli otevřenou cestu k bodům. O to citelnější byl zlom, který přišel hned po návratu z kabin.</p>",
+      "count": 1
+    },
+    {
+      "path": "clanky/hokej-pisek-kadan-5-4-5-prosince-2026.html",
+      "old": "Po čtyřiceti minutách domácí vedli už jen 4:3.</p>",
+      "new": "Po čtyřiceti minutách domácí vedli už jen 4:3.</p>\n<p>Právě druhá třetina nabídla pět z celkových devíti branek utkání. Zatímco na jejím začátku Písek získal výrazný náskok, dvojice kadaňských gólů vrátila zápasu dramatický náboj. Do poslední dvacetiminutovky vstupovali hosté s vědomím, že jim k vyrovnání stačí jediná trefa.</p>",
+      "count": 1
+    },
+    {
+      "path": "clanky/hokej-pisek-kadan-5-4-5-prosince-2026.html",
+      "old": "Na vyrovnání už hostům čas nezbyl.</p>",
+      "new": "Na vyrovnání už hostům čas nezbyl.</p>\n<p>Pro Kadaň je konečný výsledek o to mrzutější, že ani čtyři vstřelené góly na ledě soupeře nepřinesly jediný bod. Hattrick Matouše Masopusta byl pro domácí klíčový. Ani jednomu z týmů se nepodařilo využít přesilovou hru. Závěrečný risk s odvoláním brankáře sice přinesl kontaktní branku, k prodloužení však nevedl.</p>",
+      "count": 1
+    },
+    {
+      "path": "clanky/hokej-pisek-kadan-5-4-5-prosince-2026.html",
+      "old": "<p>Kadaň po středeční domácí výhře nad Ústím nad Labem na další body nenavázala. V tabulce zveřejněné klubem po utkání zůstala na 12. místě s 18 body, Písek je třináctý se 16 body.</p>",
+      "new": "<p>Kadaň po středeční domácí výhře nad Ústím nad Labem na další body nenavázala. V tabulce zveřejněné klubem po utkání zůstala na 12. místě s 18 body, Písek je třináctý se 16 body.</p>\n<p>Nejde tedy jen o jednu těsnou porážku. Z pohledu postavení v tabulce jde o ztrátu proti přímému konkurentovi, který se ke Kadani přiblížil na pouhé dva body. Pozitivem může být schopnost týmu vrátit se do hry i za stavu 1:4. Současně však sobotní zápas ukázal, jak drahé mohou být pouhé tři nepovedené minuty.</p>\n\n<h2>Ve středu opět doma. Přijede Kobra Praha</h2>\n<p>Černožlutí budou mít příležitost napravit sobotní porážku už ve středu <strong>9. prosince od 17:30</strong>, kdy na domácím zimním stadionu přivítají HC Kobra Praha v rámci 21. kola druhé ligy. V sobotu 12. prosince je potom čeká výjezd do Chebu a ve středu 16. prosince další domácí zápas, tentokrát proti Benátkám nad Jizerou.</p>\n<p>V nabitém předvánočním programu bude každý získaný bod důležitý. Ve středu tak mohou kadaňské hokejisty podpořit přímo z tribun i domácí fanoušci.</p>\n<p><strong>Kadaň do toho!</strong></p>",
+      "count": 1
+    },
+    {
+      "path": "clanky/hokej-pisek-kadan-5-4-5-prosince-2026.html",
+      "old": "<li><a href=\"https://www.onlajny.com/match/index/date/2026-12-05/id/541706\" target=\"_blank\" rel=\"noopener\">Onlajny.com – zápas IHC Písek vs. SK Kadaň</a>.</li>",
+      "new": "<li><a href=\"https://www.onlajny.com/match/index/date/2026-12-05/id/541706\" target=\"_blank\" rel=\"noopener\">Onlajny.com – zápas IHC Písek vs. SK Kadaň</a>.</li>\n<li><a href=\"https://czehockey.cz/game/detail/180445\" target=\"_blank\" rel=\"noopener\">Český hokej – termín utkání s Kobrou Praha</a>; <a href=\"https://www.hokej.cz/klub/sk-kadan/39/zapasy?t=214\" target=\"_blank\" rel=\"noopener\">Hokej.cz – prosincový rozpis Kadaně</a>.</li>",
+      "count": 1
+    },
+    {
+      "path": "clanky/hokej-pisek-kadan-5-4-5-prosince-2026.html",
+      "old": "<section class=\"nk-permanent-ad nk-ad-sport-partner\" aria-label=\"Reklama FotbalTour.cz\" style=\"margin:26px 0\"><div>REKLAMA · SPORTOVNÍ PARTNER</div><a href=\"https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&amp;a_bid=5ace1024\" rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\"><img src=\"https://doc.ehub.cz/b/dad45d5d/177d09bc.png\" alt=\"FotbalTour.cz – sportovní zájezdy\" style=\"width:100%;height:auto;border-radius:12px;display:block\" loading=\"lazy\"></a></section>",
+      "new": "<section class=\"nk-permanent-ad nk-ad-sport-partner\" aria-label=\"Reklama sportovních partnerů\" style=\"margin:26px 0\"><div>REKLAMA · DOPORUČUJEME OD NAŠICH PARTNERŮ</div><div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px\"><a style=\"display:block;text-decoration:none;font-weight:bold\" href=\"https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&amp;a_bid=5ace1024&amp;desturl=https%3A%2F%2Fwww.fotbaltour.cz%2Fdarkove-poukazy%2F\" rel=\"sponsored nofollow noopener noreferrer\" target=\"_blank\" data-partner=\"FotbalTour\"><span>FotbalTour</span><img src=\"/sport-fotbaltour-20261111.svg\" alt=\"FotbalTour – sportovní zájezdy a dárkové poukazy\" width=\"320\" height=\"160\" loading=\"lazy\" style=\"width:100%;height:auto;border-radius:12px;display:block\"></a><a style=\"display:block;text-decoration:none;font-weight:bold\" href=\"https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&amp;a_bid=6fa6d276\" rel=\"sponsored nofollow noopener noreferrer\" target=\"_blank\" data-partner=\"FootballTime.cz\"><span>FootballTime.cz</span><img src=\"/sport-footballtime-20261111.svg\" alt=\"FootballTime – sportovní fanouškovské produkty\" width=\"320\" height=\"160\" loading=\"lazy\" style=\"width:100%;height:auto;border-radius:12px;display:block\"></a><a style=\"display:block;text-decoration:none;font-weight:bold\" href=\"https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&amp;a_bid=e701b5ee\" rel=\"sponsored nofollow noopener noreferrer\" target=\"_blank\" data-partner=\"Fanda-NHL.cz\"><span>Fanda-NHL.cz</span><img src=\"/sport-fanda-nhl-20261111.svg\" alt=\"Fanda-NHL – hokejové fanouškovské produkty\" width=\"320\" height=\"160\" loading=\"lazy\" style=\"width:100%;height:auto;border-radius:12px;display:block\"></a></div></section>",
+      "count": 1
+    },
+    {
+      "path": "clanky/hokej-pisek-kadan-5-4-5-prosince-2026.html",
+      "old": "<meta property=\"article:modified_time\" content=\"2026-12-05T20:06:21.028+01:00\">",
+      "new": "<meta property=\"article:modified_time\" content=\"2026-12-05T20:30:00+01:00\">",
+      "count": 1
+    },
+    {
+      "path": "clanky/hokej-pisek-kadan-5-4-5-prosince-2026.html",
+      "old": "\"dateModified\":\"2026-12-05T20:06:21.028+01:00\"",
+      "new": "\"dateModified\":\"2026-12-05T20:30:00+01:00\"",
       "count": 1
     }
   ]
