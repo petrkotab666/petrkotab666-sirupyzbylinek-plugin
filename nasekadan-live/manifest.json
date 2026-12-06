@@ -1,45 +1,29 @@
 {
   "schema": 1,
-  "version": "20261206-sidliste-b-advent-video-v1",
-  "files": [
-    {
-      "path": "clanky/druha-adventni-nedele-sidliste-b-chomutovska-kadan-2026.html",
-      "sha256": "f660ff769081c0c3117cb6cb3ebaa15f1ca7e14a7c7e3e41995837f120bf7c22"
-    },
-    {
-      "path": "social/sidliste-b-advent-20261206.jpg",
-      "sha256": "89d25dd8825de109779bf765c49b40c1f2d3da20c46f8d39a00211a114e84b45"
-    }
-  ],
+  "version": "20261206-editorial-links-visible-v1",
   "patches": [
     {
-      "path": "index.html",
-      "old": "<article class=\"article-card hospital\" data-auto-article=\"hokej-pisek-kadan-5-4-5-prosince-2026\">",
-      "new": "<article class=\"article-card hospital\" data-auto-article=\"druha-adventni-nedele-sidliste-b-chomutovska-kadan-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"Druhá adventní neděle na sídlišti B: Vánoce se blíží, odpadky zůstávají\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/sidliste-b-advent-20261206.jpg');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">6. 12. 2026 · 19:20 · KADAŇ · Z MĚSTA · VIDEOREPORTÁŽ</span><h3>Druhá adventní neděle na sídlišti B: Vánoce se blíží, odpadky zůstávají</h3><p>Videoreportáž z Chomutovské ulice v Kadani ze 6. prosince 2026: odpadky v zeleni, nepořádek kolem kontejnerů a život na sídlišti B.</p><a class=\"read-more\" href=\"/clanky/druha-adventni-nedele-sidliste-b-chomutovska-kadan-2026.html\">Přečíst článek →</a></div>\n    </article>\n    <article class=\"article-card hospital\" data-auto-article=\"hokej-pisek-kadan-5-4-5-prosince-2026\" >",
+      "path": "style.css",
+      "old": "/* /Série Nemocnice Kadaň */",
+      "new": "/* /Série Nemocnice Kadaň */\n\n/* NK_EDITORIAL_LINKS_20261206: Textové odkazy musí být rozeznatelné i bez barvy. */\n:where(main,aside,footer) :is(p,li,dd,td,figcaption,blockquote) a[href]:not(:where(.logo,.btn,.button,[role=\"button\"],.read-more,.nk-read-next-card,.series-nav__item>a,[rel~=\"sponsored\"],[data-partner])):not(:has(img)){\n  text-decoration-line:underline !important;\n  text-decoration-thickness:0.09em !important;\n  text-underline-offset:0.17em !important;\n  text-decoration-skip-ink:auto;\n}\nmain article > :is(p,ul,ol,dl) a[href]:not(:where(.btn,.button,[role=\"button\"],[rel~=\"sponsored\"],[data-partner])):not(:has(img)){\n  color:#a9232b !important;\n  font-weight:600;\n}\nmain article > :is(p,ul,ol,dl) a[href]:hover:not(:where(.btn,.button,[role=\"button\"],[rel~=\"sponsored\"],[data-partner])):not(:has(img)){\n  color:#76151d !important;\n  text-decoration-thickness:0.14em !important;\n}\na.nk-editorial-related-link[href]{color:#a9232b !important;font-weight:700 !important;text-decoration:underline !important;text-underline-offset:0.17em !important;}\na[href]:focus-visible{outline:2px solid #a9232b;outline-offset:3px;}\n/* /NK_EDITORIAL_LINKS_20261206 */",
       "count": 1
     },
     {
-      "path": "clanky/index.html",
-      "old": "<article class=\"article-card hospital\" data-auto-article=\"kam-v-kadani-a-okoli-7-13-prosince-2026\">",
-      "new": "<article class=\"article-card hospital\" data-auto-article=\"druha-adventni-nedele-sidliste-b-chomutovska-kadan-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"Druhá adventní neděle na sídlišti B: Vánoce se blíží, odpadky zůstávají\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/sidliste-b-advent-20261206.jpg');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">6. 12. 2026 · 19:20 · KADAŇ · Z MĚSTA · VIDEOREPORTÁŽ</span><h3>Druhá adventní neděle na sídlišti B: Vánoce se blíží, odpadky zůstávají</h3><p>Videoreportáž z Chomutovské ulice v Kadani ze 6. prosince 2026: odpadky v zeleni, nepořádek kolem kontejnerů a život na sídlišti B.</p><a class=\"read-more\" href=\"/clanky/druha-adventni-nedele-sidliste-b-chomutovska-kadan-2026.html\">Přečíst článek →</a></div>\n    </article>\n    <article class=\"article-card hospital\" data-auto-article=\"kam-v-kadani-a-okoli-7-13-prosince-2026\" >",
+      "path": "site.js",
+      "old": "/* NK_FACEBOOK_FOLLOW_RESTORE_20261010 */",
+      "new": "/* NK_EDITORIAL_LINKS_20261206: Shared fallback for standalone article templates. */\n(()=>{const add=()=>{if(document.querySelector('style[data-nk-editorial-links]'))return;const s=document.createElement('style');s.dataset.nkEditorialLinks='1';s.textContent=\"/* NK_EDITORIAL_LINKS_20261206: Textové odkazy musí být rozeznatelné i bez barvy. */\\n:where(main,aside,footer) :is(p,li,dd,td,figcaption,blockquote) a[href]:not(:where(.logo,.btn,.button,[role=\\\"button\\\"],.read-more,.nk-read-next-card,.series-nav__item>a,[rel~=\\\"sponsored\\\"],[data-partner])):not(:has(img)){\\n  text-decoration-line:underline !important;\\n  text-decoration-thickness:0.09em !important;\\n  text-underline-offset:0.17em !important;\\n  text-decoration-skip-ink:auto;\\n}\\nmain article > :is(p,ul,ol,dl) a[href]:not(:where(.btn,.button,[role=\\\"button\\\"],[rel~=\\\"sponsored\\\"],[data-partner])):not(:has(img)){\\n  color:#a9232b !important;\\n  font-weight:600;\\n}\\nmain article > :is(p,ul,ol,dl) a[href]:hover:not(:where(.btn,.button,[role=\\\"button\\\"],[rel~=\\\"sponsored\\\"],[data-partner])):not(:has(img)){\\n  color:#76151d !important;\\n  text-decoration-thickness:0.14em !important;\\n}\\na.nk-editorial-related-link[href]{color:#a9232b !important;font-weight:700 !important;text-decoration:underline !important;text-underline-offset:0.17em !important;}\\na[href]:focus-visible{outline:2px solid #a9232b;outline-offset:3px;}\\n/* /NK_EDITORIAL_LINKS_20261206 */\";document.head.appendChild(s)};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add,{once:true});else add()})();\n\n/* NK_FACEBOOK_FOLLOW_RESTORE_20261010 */",
       "count": 1
     },
     {
-      "path": "rss.xml",
-      "old": "<item>\n      <title>Kam v Kadani a okolí 7.–13. prosince: živý betlém, koledy, jazz a Dagmar Pecková</title>",
-      "new": "<item>\n      <title>Druhá adventní neděle na sídlišti B: Vánoce se blíží, odpadky zůstávají</title>\n      <description><![CDATA[Videoreportáž z Chomutovské ulice v Kadani ze 6. prosince 2026: odpadky v zeleni, nepořádek kolem kontejnerů a život na sídlišti B.]]></description>\n      <link>https://nasekadan.cz/clanky/druha-adventni-nedele-sidliste-b-chomutovska-kadan-2026.html</link>\n      <guid isPermaLink=\"true\">https://nasekadan.cz/clanky/druha-adventni-nedele-sidliste-b-chomutovska-kadan-2026.html</guid>\n      <pubDate>Sun, 06 Dec 2026 19:20:31 +0100</pubDate>\n      <category>KADAŇ</category><category>Z MĚSTA</category><category>VIDEOREPORTÁŽ</category>\n      <szn:image><szn:url>https://nasekadan.cz/social/sidliste-b-advent-20261206.jpg</szn:url></szn:image>\n      <geo:lat>50.375984</geo:lat><geo:long>13.271307</geo:long>\n    </item>\n    <item >\n      <title>Kam v Kadani a okolí 7.–13. prosince: živý betlém, koledy, jazz a Dagmar Pecková</title>",
+      "path": "clanky/druha-adventni-nedele-sidliste-b-chomutovska-kadan-2026.html",
+      "old": "<p><a href=\"/clanky/sos-chomutovska-1240-1243-kadan-strikacky-30-listopadu-2026.html\"><strong>SOS z Chomutovské ulice v Kadani. Injekční stříkačky, odpadky a ničený dům. Kdo pomůže slušným obyvatelům?</strong></a></p>",
+      "new": "<p><a class=\"nk-editorial-related-link\" style=\"color:#a9232b;font-weight:700;text-decoration:underline;text-underline-offset:0.17em\" href=\"/clanky/sos-chomutovska-1240-1243-kadan-strikacky-30-listopadu-2026.html\"><strong>SOS z Chomutovské ulice v Kadani. Injekční stříkačky, odpadky a ničený dům. Kdo pomůže slušným obyvatelům?</strong> <span aria-hidden=\"true\">→</span></a></p>",
       "count": 1
     },
     {
-      "path": "sitemap.xml",
-      "old": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">",
-      "new": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" >\n  <url><loc>https://nasekadan.cz/clanky/druha-adventni-nedele-sidliste-b-chomutovska-kadan-2026.html</loc><lastmod>2026-12-06</lastmod></url>",
-      "count": 1
-    },
-    {
-      "path": "news-sitemap.xml",
-      "old": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\">",
-      "new": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\" >\n  <url><loc>https://nasekadan.cz/clanky/druha-adventni-nedele-sidliste-b-chomutovska-kadan-2026.html</loc><news:news><news:publication><news:name>Naše Kadaň</news:name><news:language>cs</news:language></news:publication><news:publication_date>2026-12-06T19:20:31+01:00</news:publication_date><news:title>Druhá adventní neděle na sídlišti B: Vánoce se blíží, odpadky zůstávají</news:title></news:news></url>",
+      "path": "clanky/kadan-klasterec-odpady-2030-memorandum-2026.html",
+      "old": "</head>",
+      "new": "<style data-nk-editorial-links>\n/* NK_EDITORIAL_LINKS_20261206: Textové odkazy musí být rozeznatelné i bez barvy. */\n:where(main,aside,footer) :is(p,li,dd,td,figcaption,blockquote) a[href]:not(:where(.logo,.btn,.button,[role=\"button\"],.read-more,.nk-read-next-card,.series-nav__item>a,[rel~=\"sponsored\"],[data-partner])):not(:has(img)){\n  text-decoration-line:underline !important;\n  text-decoration-thickness:0.09em !important;\n  text-underline-offset:0.17em !important;\n  text-decoration-skip-ink:auto;\n}\nmain article > :is(p,ul,ol,dl) a[href]:not(:where(.btn,.button,[role=\"button\"],[rel~=\"sponsored\"],[data-partner])):not(:has(img)){\n  color:#a9232b !important;\n  font-weight:600;\n}\nmain article > :is(p,ul,ol,dl) a[href]:hover:not(:where(.btn,.button,[role=\"button\"],[rel~=\"sponsored\"],[data-partner])):not(:has(img)){\n  color:#76151d !important;\n  text-decoration-thickness:0.14em !important;\n}\na.nk-editorial-related-link[href]{color:#a9232b !important;font-weight:700 !important;text-decoration:underline !important;text-underline-offset:0.17em !important;}\na[href]:focus-visible{outline:2px solid #a9232b;outline-offset:3px;}\n/* /NK_EDITORIAL_LINKS_20261206 */\n</style>\n</head>",
       "count": 1
     }
   ]
