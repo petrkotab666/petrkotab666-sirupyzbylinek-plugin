@@ -63,7 +63,7 @@ async function main() {
       if (!title || !link || !image || !haystack.includes('brainmax')) continue;
       const normalizedTitle = title.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
       if (!/\b(caj|caje|matcha|rooibos|bylinny|bylinne|matovy|hermanek|medunka|sipkovy|zazvorovy|kakao|med|sirup|skorice|kurkuma|zazvor|vanilka|kokos|oves|olej|ghee|mouka|koreni|chia|sezam|slunecnice|lyofilizovane|lyofilizovany|granola|mandle|orechy|kase|pasta|cokolada|mango|maliny|boruvky)\b/u.test(normalizedTitle)) continue;
-      if (/zdarma|\b[0-9]+x\b|\b[0-9]+\+[0-9]+\b|doplnek|kapsl|tablety|extrakt|protein|testosteron|anabolic|aroma|esencialni|masazni|opar|vitamin|mineraly|kolagen|pro psy|pro kocky|biohack/u.test(normalizedTitle)) continue;
+      if (/zdarma|\b[0-9]+x\b|\b[0-9]+\+[0-9]+\b|doplnek|kapsl|tablety|extrakt|protein|testosteron|anabolic|aroma|esencialni|masazni|opar|vitamin|mineraly|kolagen|pro psy|pro kocky|biohack|cebede|cebege|\bcbd\b|\bcbg\b|etericky|konopn|cannabi/u.test(normalizedTitle)) continue;
       if (!['brainmarket.cz','www.brainmarket.cz'].includes(new URL(link).hostname) || !image.startsWith('https://')) continue;
       if (availability.includes('out of stock') || availability.includes('není skladem')) continue;
 

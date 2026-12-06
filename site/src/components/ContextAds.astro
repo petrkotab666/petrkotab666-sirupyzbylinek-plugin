@@ -25,6 +25,8 @@ const campaigns = {
     href: 'https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=55880a67',
     cta: 'Prohlédnout nabídku',
   },
+  bezedna: { icon: '🐾', title: 'Bezedná miska', text: 'Chovatelské potřeby a krmiva.', href: 'https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=e26bf9fd', cta: 'Prohlédnout nabídku' },
+  petexpert: { icon: '🐕', title: 'PetExpert', text: 'Pojištění veterinární péče.', href: 'https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=ce2e382f', cta: 'Prohlédnout nabídku' },
   barman: {
     icon: '🍹', title: 'Barman.cz – sklenice a vybavení k nápojům',
     text: 'Sklenice, džbány a vybavení pro domácí sirupy a limonády.',
@@ -102,7 +104,7 @@ const primaryByTopic: Record<string, CampaignKey[]> = {
   zdravi: ['brainmax', 'bylik', 'knihy'],
   vyziva: ['brainmax', 'bylik', 'knihy'],
   krasa: ['vivaco', 'bylik', 'knihy'],
-  zvirata: ['bylik', 'knihy', 'sklo'],
+  zvirata: ['bezedna', 'petexpert', 'knihy'],
   repelenty: ['econea', 'bylik', 'knihy'],
   bylinky: ['bylik', 'knihy', 'sklo'],
 };
@@ -116,7 +118,7 @@ const secondaryByTopic: Record<string, CampaignKey[]> = {
   zdravi: ['drpopov', 'nadeje', 'vivaco'],
   vyziva: ['vivaco', 'drpopov', 'nadeje'],
   krasa: ['vivaco', 'drpopov', 'nadeje'],
-  zvirata: ['vivaco', 'drpopov', 'nadeje'],
+  zvirata: ['bezedna', 'petexpert', 'knihy'],
   repelenty: ['vivaco', 'nadeje', 'drpopov'],
   bylinky: ['drpopov', 'nadeje', 'vivaco'],
 };

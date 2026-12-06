@@ -42,7 +42,7 @@ const keywordMap: Record<string, string[]> = {
 };
 
 const keywords = keywordMap[topic] || keywordMap.bylinky;
-const selected = products
+const selected = (topic === 'zvirata' ? [] : products)
   .map((product) => {
     const haystack = (product.search || `${product.title} ${product.brand || ''} ${product.category || ''}`).toLowerCase();
     const score = keywords.reduce((total, keyword) => total + (haystack.includes(keyword) ? 1 : 0), 0);
@@ -58,7 +58,12 @@ const selected = products
     <span>Reklama · produktový feed</span>
     <strong>{heading}</strong>
   </div>
-  {selected.length > 0 ? (
+  {topic === 'zvirata' ? (
+    <div class="context-ad-grid">
+      <a class="context-ad-card" href="https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=e26bf9fd" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="context-ad-copy"><strong>Bezedná miska</strong><small>Chovatelské potřeby a krmiva</small></span><span class="context-ad-cta">Prohlédnout nabídku →</span></a>
+      <a class="context-ad-card" href="https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=ce2e382f" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="context-ad-copy"><strong>PetExpert</strong><small>Pojištění veterinární péče</small></span><span class="context-ad-cta">Prohlédnout nabídku →</span></a>
+    </div>
+  ) : selected.length > 0 ? (
     <div class="product-feed-grid">
       {selected.map((product) => (
         <article class="product-card">
@@ -75,7 +80,7 @@ const selected = products
           </a>
           <div class="product-card-body">
             <h3><a href={product.link} target="_blank" rel="nofollow sponsored noopener noreferrer">{product.title}</a></h3>
-            {product.price && <strong class="product-price">{product.price}</strong>}
+            <strong class="product-price">{product.price || 'Cena u prodejce'}</strong>
             <a class="product-button" href={product.link} target="_blank" rel="nofollow sponsored noopener noreferrer">Zobrazit nabídku</a>
           </div>
         </article>
@@ -86,5 +91,5 @@ const selected = products
       <img src="https://doc.ehub.cz/b/f709cff7/04244f53.png" alt="BrainMarket.cz – nabídka produktů BrainMax" width="970" height="310" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/media/generated/prirodni-lekarna/byliny-6083d43d.webp'" />
     </a>
   )}
-  <p class="ad-disclosure">Doplňky stravy nejsou náhradou pestré stravy ani odborné zdravotní péče. Dostupnost a cenu ověřte u prodejce.</p>
+  <p class="ad-disclosure">Dostupnost, vhodnost a cenu ověřte u prodejce. Partnerské odkazy mohou přinést provizi.</p>
 </section>
