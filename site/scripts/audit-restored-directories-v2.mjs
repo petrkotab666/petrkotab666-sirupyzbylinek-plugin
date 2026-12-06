@@ -135,7 +135,7 @@ for (const relative of [
   'tinktury-pro-zvirata-2/t-zazivani-zvirat/index.html',
 ]) restoredHubs[relative] = { minCards: 1 };
 
-const legalParts = ['ochrana-osobnich-udaju', 'zasady-cookies', 'vylouceni-odpovednosti', 'obchodni-podminky'];
+const legalParts = ['ochrana-osobnich-udaju', 'zasady-ochrany-osobnich-udaju', 'zasady-cookies', 'vylouceni-odpovednosti', 'obchodni-podminky'];
 
 async function walk(directory) {
   const files = [];
