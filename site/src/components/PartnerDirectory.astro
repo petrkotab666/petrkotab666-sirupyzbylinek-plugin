@@ -1,0 +1,42 @@
+---
+const groups = [
+  { title: 'Bylinky a tradiční přírodní péče', items: [
+    ['Bylík.cz', 'Sušené bylinky, čaje a koření', 'fc69bdf3'],
+    ['Naděje – byliny', 'Bylinné výtažky a další přípravky', '48feaa4c'],
+    ['Dr. Popov', 'Bylinné kapky, čaje a masti', '00bf6577'],
+    ['Herbal-store.cz', 'Bylinky a přírodní produkty', 'efea1626'],
+    ['Green Idea', 'Bylinné oleje, masti a balzámy', '574c29b8'],
+    ['Přírodní lékárna', 'Produkty pro běžnou přírodní péči', '9399a567'],
+    ['BrainMarket', 'Výživa a potraviny', 'e9a1924a'],
+  ]},
+  { title: 'Vybavení pro domácí výrobu a pěstování', items: [
+    ['ZavařovacíSklo.cz', 'Lahve, sklenice a víčka', '4f262bbb'],
+    ['Barman.cz', 'Sklenice, džbány a vybavení pro nápoje', '6caa871c'],
+    ['Hnojík.cz', 'Péče o půdu a pěstování rostlin', '1da58c10'],
+    ['Dobré-knihy.cz', 'Knihy o bylinkách a domácích receptech', '1ec2df65'],
+    ['Concept.cz', 'Kuchyňské a domácí spotřebiče', 'b23975b5'],
+    ['Pottenpannen.cz', 'Nádobí a vybavení do kuchyně', 'ef1622c3'],
+  ]},
+  { title: 'Pro chovatele', items: [
+    ['Bezedná miska', 'Krmiva a chovatelské potřeby', 'e26bf9fd'],
+    ['PetExpert', 'Pojištění veterinární péče', 'ce2e382f'],
+    ['Dokonalá láska', 'Péče a potřeby pro psy a kočky', 'fe530349','2026-12-31'],
+    ['SakariPET.cz', 'Krmiva a chovatelské potřeby', '979d94bf','2026-12-31'],
+  ]}
+];
+const today = new Date().toISOString().slice(0,10);
+---
+<section class="section-wrap partner-directory" aria-label="Partnerské obchody">
+  <div class="section-heading centered-heading"><span>Reklama · affiliate partneři</span><h2>Oblíbené partnerské obchody</h2><p>Vybírejte přímo u našich partnerů. Aktuální ceny a podmínky určuje prodejce.</p></div>
+  {groups.map(group => <section><h3>{group.title}</h3><div class="partner-grid">{group.items.filter(item=>!item[3] || item[3]>=today).map(([name,description,id,expiry])=>
+    <a class="partner-card" href={`https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=${id}`} target="_blank" rel="nofollow sponsored noopener noreferrer" data-expiry={expiry}>
+      <strong>{name}</strong><span>{description}</span><b>Prohlédnout nabídku →</b>
+    </a>)}</div></section>)}
+  <p class="ad-disclosure">Při nákupu přes partnerský odkaz můžeme získat provizi. Cena pro vás se tím nemění.</p>
+</section>
+<script is:inline>
+document.querySelectorAll('.partner-card[data-expiry]').forEach(card=>{if(card.dataset.expiry<new Date().toISOString().slice(0,10))card.remove();});
+</script>
+<style>
+.partner-directory h3{margin:1.75rem 0 .8rem;font-size:1.2rem;color:#204e2e}.partner-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1rem}.partner-card{display:flex;flex-direction:column;gap:.45rem;padding:1.15rem;border:1px solid #dfe7d7;border-radius:16px;background:#fff;color:#25442c;text-decoration:none;box-shadow:0 4px 16px #284a2710}.partner-card:hover{border-color:#507345}.partner-card span{font-size:.92rem;color:#59695b}.partner-card b{margin-top:auto;color:#245531;font-size:.86rem}
+</style>

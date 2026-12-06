@@ -22,6 +22,7 @@ const {
   prev,
   next,
   noindex = false,
+  allowGoogleAds = false,
   structuredData = [],
 } = Astro.props;
 
@@ -58,6 +59,10 @@ const commonSchemas = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={metaDescription} />
+    <meta name="google-adsense-account" content="ca-pub-8640934719485609" />
+    {allowGoogleAds && !noindex && import.meta.env.PUBLIC_ADSENSE_ENABLED === 'true' && import.meta.env.PUBLIC_ADSENSE_CMP_READY === 'true' && (
+      <script is:inline async crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8640934719485609"></script>
+    )}
     <meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'} />
     <link rel="canonical" href={canonicalUrl} />
     {prev && <link rel="prev" href={new URL(prev, siteUrl)} />}

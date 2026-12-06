@@ -44,7 +44,21 @@ jobs:
         run: npm run prebuild
       - name: Build Astro site
         working-directory: site
+        env:
+          PUBLIC_ADSENSE_ENABLED: ${{ vars.PUBLIC_ADSENSE_ENABLED }}
+          PUBLIC_ADSENSE_CMP_READY: ${{ vars.PUBLIC_ADSENSE_CMP_READY }}
+          PUBLIC_ADSENSE_SLOT_HOME: ${{ vars.PUBLIC_ADSENSE_SLOT_HOME }}
+          PUBLIC_ADSENSE_SLOT_ARTICLE: ${{ vars.PUBLIC_ADSENSE_SLOT_ARTICLE }}
         run: npx astro build
+      - name: Verify advertising readiness
+        working-directory: site
+        run: |
+          set -euo pipefail
+          grep -Fxq 'google.com, pub-8640934719485609, DIRECT, f08c47fec0942fa0' dist/ads.txt
+          grep -Fq 'ca-pub-8640934719485609' dist/index.html
+          grep -Fq 'Zásady ochrany osobních údajů' dist/zasady-ochrany-osobnich-udaju/index.html
+          grep -Fq 'Barman.cz' dist/aktualni-slevy-a-vyhodne-nabidky-pro-bylinkare/index.html
+          grep -Fq 'Hnojík.cz' dist/aktualni-slevy-a-vyhodne-nabidky-pro-bylinkare/index.html
       - name: Generate legacy redirects
         working-directory: site
         run: node scripts/generate-legacy-redirects.mjs

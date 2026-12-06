@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import GoogleAd from '../components/GoogleAd.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import ContextAds from '../components/ContextAds.astro';
 import ProductFeed from '../components/ProductFeed.astro';
@@ -66,7 +67,7 @@ const sections = [
   },
 ] as const;
 ---
-<BaseLayout>
+<BaseLayout allowGoogleAds={true}>
   <section class="hero legacy-home-hero legacy-home-hero--original">
     <img
       class="home-hero-original-image"
@@ -121,6 +122,7 @@ const sections = [
     </section>
   )}
 
+  <GoogleAd placement="home" />
   <ContextAds topic="bylinky" heading="Tipy od našich partnerů" />
   <ProductFeed topic="bylinky" heading="Doporučené produkty z partnerských obchodů" />
 

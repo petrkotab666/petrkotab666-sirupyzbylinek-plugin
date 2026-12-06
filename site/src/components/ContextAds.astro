@@ -25,6 +25,21 @@ const campaigns = {
     href: 'https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=55880a67',
     cta: 'Prohlédnout nabídku',
   },
+  barman: {
+    icon: '🍹', title: 'Barman.cz – sklenice a vybavení k nápojům',
+    text: 'Sklenice, džbány a vybavení pro domácí sirupy a limonády.',
+    href: 'https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=6caa871c', cta: 'Prohlédnout nabídku',
+  },
+  concept: {
+    icon: '🍳', title: 'Concept.cz – kuchyňské spotřebiče',
+    text: 'Pomocníci pro přípravu domácích receptů.',
+    href: 'https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=b23975b5', cta: 'Prohlédnout nabídku',
+  },
+  hnojik: {
+    icon: '🌱', title: 'Hnojík.cz – péče o půdu a rostliny',
+    text: 'Pomocníci pro pěstování bylinek.',
+    href: 'https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=1da58c10', cta: 'Prohlédnout nabídku',
+  },
   sklo: {
     icon: '🫙',
     title: 'Lahve, sklenice a víčka',
@@ -79,11 +94,11 @@ const campaigns = {
 type CampaignKey = keyof typeof campaigns;
 
 const primaryByTopic: Record<string, CampaignKey[]> = {
-  recepty: ['sklo', 'bylik', 'knihy'],
-  napoje: ['sklo', 'bylik', 'knihy'],
+  recepty: ['sklo', 'bylik', 'concept'],
+  napoje: ['sklo', 'barman', 'bylik'],
   zavarovani: ['sklo', 'knihy', 'bylik'],
   sber: ['bylik', 'knihy', 'sklo'],
-  pestovani: ['bylik', 'knihy', 'sklo'],
+  pestovani: ['hnojik', 'knihy', 'bylik'],
   zdravi: ['brainmax', 'bylik', 'knihy'],
   vyziva: ['brainmax', 'bylik', 'knihy'],
   krasa: ['vivaco', 'bylik', 'knihy'],
