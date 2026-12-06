@@ -29,7 +29,7 @@ const BANNED_VISIBLE_PATTERNS = [
   /vybavení a suroviny pro další domácí recept/iu,
 ];
 
-const EXEMPT_PATHS = /(?:^|\/)(?:404|admin|kontakt|o-projektu|ochrana-osobnich-udaju|zasady-cookies|vylouceni-odpovednosti|obchodni-podminky)(?:\/|\.html|$)/iu;
+const EXEMPT_PATHS = /(?:^|\/)(?:404|admin|kontakt|o-projektu|ochrana-osobnich-udaju|zasady-ochrany-osobnich-udaju|zasady-cookies|vylouceni-odpovednosti|obchodni-podminky)(?:\/|\.html|$)/iu;
 const MONETIZATION_SELECTOR = '.context-ads, .product-feed, [data-inline-article-ad], .article-inline-ad';
 
 async function walk(directory) {

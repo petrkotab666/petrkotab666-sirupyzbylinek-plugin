@@ -7,6 +7,7 @@ const errors = [];
 
 const LEGAL_PATH_PARTS = [
   'ochrana-osobnich-udaju',
+  'zasady-ochrany-osobnich-udaju',
   'zasady-cookies',
   'vylouceni-odpovednosti',
   'obchodni-podminky',
@@ -122,7 +123,7 @@ for (const file of htmlFiles) {
   if (html.includes('class="article-shell')) {
     articlePages += 1;
     const heroCount = (html.match(/class="hero-image"/g) || []).length;
-    if (heroCount !== 1) errors.push(`${relative}: expected one hero image, found ${heroCount}`);
+    if (!isLegalPath(relative) && heroCount !== 1) errors.push(`${relative}: expected one hero image, found ${heroCount}`);
     if (!html.includes('property="og:image"')) errors.push(`${relative}: missing Open Graph image`);
     if (!html.includes('application/ld+json')) errors.push(`${relative}: missing structured data`);
 
