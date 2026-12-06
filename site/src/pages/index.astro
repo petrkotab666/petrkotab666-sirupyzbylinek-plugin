@@ -79,10 +79,15 @@ const sections = [
     />
     <div class="hero-copy">
       <span class="eyebrow">Vůně bylinek, chuť přírody</span>
-      <h1>Objevte kouzlo domácích bylinkových sirupů</h1>
-      <p>Recepty, sběr, sušení i tradiční inspirace přehledně na jednom místě.</p>
+      <h1>Objevte svět bylinek.<br />Od první snítky po domácí sirup.</h1>
+      <p>Praktické recepty na sirupy, čaje a limonády, průvodce sběrem i inspirace pro každé roční období.</p>
+      <form class="editorial-home-search" action="/hledat/" method="get" role="search">
+        <label class="sr-only" for="home-search">Najít bylinku, recept nebo článek</label>
+        <input id="home-search" type="search" name="q" placeholder="Např. bezový sirup, máta, meduňka…" required />
+        <button type="submit">Hledat</button>
+      </form>
       <div class="hero-actions">
-        <a class="button" href="/osvedcene-recepty/">Recepty a tipy</a>
+        <a class="button" href="/osvedcene-recepty/">Prohlédnout recepty <span aria-hidden="true">→</span></a>
         <a class="button secondary" href="/domu/sber-bylinek/">Průvodce sběrem</a>
       </div>
     </div>
@@ -92,7 +97,7 @@ const sections = [
     <div class="section-heading centered-heading">
       <span>Začněte tady</span>
       <h2>Vyberte si cestu do světa bylinek</h2>
-      <p>Každá část má vlastní rozcestník, obrazovou navigaci a navazující témata.</p>
+      <p>Co si dnes připravíte, vypěstujete nebo objevíte?</p>
     </div>
     <IllustratedDirectory items={sections} />
   </section>
@@ -109,20 +114,19 @@ const sections = [
     </div>
   </section>
 
-  <ContextAds topic="bylinky" heading="Oblíbené nabídky pro bylinkáře" />
-
   {latest.length > 0 && (
     <section class="section-wrap latest">
-      <div class="section-heading centered-heading"><span>Nově na webu</span><h2>Nejnovější články</h2><p>Nové recepty, rady a sezónní inspirace.</p></div>
+      <div class="section-heading editorial-latest-heading"><div><span class="editorial-kicker">Nově na webu</span><h2>Nejnovější z magazínu</h2><p>Recepty, rady a sezónní inspirace.</p></div><a class="editorial-more" href="/magazin/">Všechny články →</a></div>
       <div class="articles-grid">{latest.map((entry) => <ArticleCard entry={entry} />)}</div>
     </section>
   )}
 
+  <ContextAds topic="bylinky" heading="Tipy od našich partnerů" />
   <ProductFeed topic="bylinky" heading="Doporučené produkty z partnerských obchodů" />
 
   <section class="trust-strip">
     <div><strong>Praktické návody</strong><span>Postupy jsou rozdělené do jasných kroků a navazujících rozcestníků.</span></div>
     <div><strong>Bezpečnost na prvním místě</strong><span>Upozorňujeme na omezení, záměny rostlin a situace, kdy domácí péče nestačí.</span></div>
-    <div><strong>Rychlý a přehledný web</strong><span>Obsah zůstává snadno dostupný na počítači i v telefonu.</span></div>
+    <div><strong>Inspirace po celý rok</strong><span>Od jarního sběru až po zimní domácí tvoření.</span></div>
   </section>
 </BaseLayout>

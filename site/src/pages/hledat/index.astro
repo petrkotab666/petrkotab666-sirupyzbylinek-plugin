@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPublishedArticles, cleanDescription, topicLabel } from '../lib/articles';
+const articles = await getPublishedArticles();
+const entries = articles.map((entry) => ({
+  title: entry.data.title,
+  path: entry.data.path,
+  category: topicLabel(entry),
+  description: cleanDescription(entry.data.description, entry.body),
+}));
+const categories = [...new Set(entries.map(entry => entry.category))].sort((a,b) => a.localeCompare(b,'cs'));
+---
+<BaseLayout title="Hledat recepty a články | Sirupy z bylinek" description="Najděte recepty na domácí sirupy, články o sběru, pěstování, zpracování a bezpečném používání bylinek." noindex={true}>
+  <section class="editorial-search-page">
+    <div class="editorial-search-intro">
+      <span class="editorial-kicker">Bylinkový magazín</span>
+      <h1>Najděte, co vás zajímá</h1>
+      <p>Vyhledejte recept podle názvu bylinky nebo si vyberte téma.</p>
+    </div>
+    <form id="article-search-form" class="editorial-search-controls" role="search">
+      <div><label for="article-search-query">Co hledáte?</label><input id="article-search-query" name="q" type="search" placeholder="Např. levandule, domácí sirup…" /></div>
+      <div><label for="article-search-category">Téma</label><select id="article-search-category" name="tema"><option value="">Všechna témata</option>{categories.map(category => <option value={category}>{category}</option>)}</select></div>
+      <button type="submit">Vyhledat</button>
+    </form>
+    <p id="article-search-count" aria-live="polite">{entries.length} článků</p>
+    <noscript><p>Bez JavaScriptu jsou níže dostupné všechny články. V prohlížeči můžete použít hledání na stránce.</p></noscript>
+    <div id="article-search-empty" hidden><h2>Nic jsme nenašli</h2><p>Zkuste kratší výraz nebo jiné téma.</p><button id="article-search-reset" type="button">Zobrazit všechny články</button></div>
+    <div class="editorial-search-results" id="article-search-results">
+      {entries.map(entry => <article data-category={entry.category} data-search={entry.title+' '+entry.category+' '+entry.description}>
+        <span class="editorial-kicker">{entry.category}</span>
+        <h2><a href={entry.path}>{entry.title}</a></h2>
+        <p>{entry.description}</p>
+        <a class="editorial-more" href={entry.path}>Číst článek →</a>
+      </article>)}
+    </div>
+  </section>
+</BaseLayout>
+<script is:inline>
+  (() => {
+    const form = document.getElementById('article-search-form');
+    const query = document.getElementById('article-search-query');
+    const category = document.getElementById('article-search-category');
+    const rows = [...document.querySelectorAll('#article-search-results article')];
+    const count = document.getElementById('article-search-count');
+    const empty = document.getElementById('article-search-empty');
+    const reset = document.getElementById('article-search-reset');
+    const normalize = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+    const params = new URLSearchParams(location.search);
+    query.value = params.get('q') || '';
+    if (params.get('tema')) category.value = params.get('tema');
+    const filter = () => {
+      const terms = normalize(query.value).split(/\s+/).filter(Boolean);
+      let visible = 0;
+      rows.forEach(row => {
+        const haystack = normalize(row.dataset.search);
+        const matches = (!category.value || row.dataset.category === category.value) && terms.every(term => haystack.includes(term));
+        row.hidden = !matches;
+        if (matches) visible++;
+      });
+      count.textContent = visible + (visible === 1 ? ' článek' : visible >= 2 && visible <= 4 ? ' články' : ' článků');
+      empty.hidden = visible !== 0;
+    };
+    const sync = () => {
+      filter();
+      const p = new URLSearchParams();
+      if (query.value.trim()) p.set('q', query.value.trim());
+      if (category.value) p.set('tema', category.value);
+      history.replaceState(null,'',location.pathname+(p.toString()?'?'+p.toString():''));
+    };
+    form.addEventListener('submit', event => { event.preventDefault(); sync(); });
+    query.addEventListener('input', sync);
+    category.addEventListener('change', sync);
+    reset.addEventListener('click', () => { query.value=''; category.value=''; sync(); query.focus(); });
+    filter();
+  })();
+</script>

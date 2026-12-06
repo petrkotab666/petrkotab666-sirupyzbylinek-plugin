@@ -3,13 +3,13 @@ const pathname = Astro.url.pathname;
 const links = [
   { href: '/', label: 'Úvod' },
   { href: '/domu/sber-bylinek/', label: 'Sběr bylinek' },
-  { href: '/magazin/', label: 'Magazín' },
-  { href: '/bylinkova-herna/', label: 'Herna' },
   { href: '/osvedcene-recepty/', label: 'Recepty' },
+  { href: '/magazin/', label: 'Magazín' },
   { href: '/domu/prirodni-lekarna/', label: 'Přírodní lékárna' },
+  { href: '/bylinkova-herna/', label: 'Herna' },
   { href: '/aktualni-slevy-a-vyhodne-nabidky-pro-bylinkare/', label: 'Slevy' },
 ];
-const active = (href) => href === '/' ? pathname === '/' : pathname.startsWith(href);
+const active = (href: string) => href === '/' ? pathname === '/' : pathname.startsWith(href);
 const originalLogo = '/media/imported/prirodni-repelenty-proti-komarum-a-klistatum/sirupyzbylineklogo1-1-53a25adc.png';
 ---
 <header class="site-header">
@@ -23,6 +23,7 @@ const originalLogo = '/media/imported/prirodni-repelenty-proti-komarum-a-klistat
         height="476"
         decoding="async"
       />
+      <span class="editorial-brand-name"><strong>Sirupy z bylinek</strong><small>Recepty · příroda · inspirace</small></span>
     </a>
     <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-menu">
       <span class="sr-only">Otevřít menu</span><span aria-hidden="true">☰</span>
@@ -30,6 +31,7 @@ const originalLogo = '/media/imported/prirodni-repelenty-proti-komarum-a-klistat
     <nav id="main-menu" class="main-menu" aria-label="Hlavní navigace">
       {links.map((link) => <a href={link.href} aria-current={active(link.href) ? 'page' : undefined}>{link.label}</a>)}
     </nav>
+    <a class="header-search" href="/hledat/" aria-label="Vyhledat recept nebo článek"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><span>Hledat</span></a>
   </div>
 </header>
 <script is:inline>
@@ -40,6 +42,13 @@ const originalLogo = '/media/imported/prirodni-repelenty-proti-komarum-a-klistat
       const open = button.getAttribute('aria-expanded') === 'true';
       button.setAttribute('aria-expanded', String(!open));
       menu.classList.toggle('is-open', !open);
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') {
+        button.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+        button.focus();
+      }
     });
   }
 </script>
