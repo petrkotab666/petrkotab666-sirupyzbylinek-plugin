@@ -50,3 +50,4 @@ jobs:
           URL="https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/pages/projects/${CLOUDFLARE_PROJECT_NAME}/domains/${DOMAIN}"
           curl -fsS --max-time 30 "$URL" -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" -H 'Content-Type: application/json' -o /tmp/domain.json
           jq '{success, result: (.result | {name,status,validation_data,verification_data,zone_tag}), errors}' /tmp/domain.json
+# Safe retrigger after DNS cutover: 2026-12-07T07:55:00Z
