@@ -172,7 +172,11 @@ for (const file of htmlFiles) {
     checkedImages.add(clean);
   });
 
-  if (isSubstantivePage($, relativePath)) {
+  const editorialStatus = $('.article-shell').attr('data-editorial-status');
+  if (['archived','safety','legal'].includes(editorialStatus || '')) {
+    if ($(MONETIZATION_SELECTOR).length || $('main a[rel*="sponsored"]').length) errors.push(`${relativePath}: stažený, bezpečnostní nebo právní článek nesmí obsahovat reklamy`);
+  }
+  if (isSubstantivePage($, relativePath) && !['archived','safety','legal'].includes(editorialStatus || '')) {
     const ads = $('.context-ads a[href]');
     const products = $('.product-feed a[href]');
     if (!$('.context-ads').length || ads.length < 3) errors.push(`${relativePath}: chybí plnohodnotný reklamní blok se třemi prokliky`);

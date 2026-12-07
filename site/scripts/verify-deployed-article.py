@@ -136,7 +136,7 @@ def main() -> int:
     text_length = article_text_length(article)
     has_critical_notice = class_token_count(article, "critical-recipe-notice") > 0
     inline_count = class_token_count(article, "article-inline-ad")
-    if text_length >= 600 and not has_critical_notice and inline_count < 1:
+    if text_length >= 3500 and not has_critical_notice and inline_count < 1:
         errors.append(
             f"cultivation article has {text_length} text characters but no in-content advertising module"
         )

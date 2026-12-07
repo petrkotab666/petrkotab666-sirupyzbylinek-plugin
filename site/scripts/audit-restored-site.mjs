@@ -133,11 +133,11 @@ for (const file of allFiles.filter((target) => target.endsWith('.html'))) {
   const length = Number(article.attr('data-article-text-length') || 0);
   const inlineAds = $('.article-inline-ad').length;
   stats.inlineAdModules += inlineAds;
-  if (!critical && length >= 600) {
+  if (!critical && length >= 3500) {
     stats.longArticles += 1;
     if (inlineAds < 1) errors.push(`${relative}: článek střední nebo větší délky nemá další reklamu v obsahu`);
   }
-  if (!critical && length >= 3500) {
+  if (!critical && length >= 6500) {
     stats.veryLongArticles += 1;
     if (inlineAds < 2) errors.push(`${relative}: velmi dlouhý článek nemá druhý reklamní modul`);
   }

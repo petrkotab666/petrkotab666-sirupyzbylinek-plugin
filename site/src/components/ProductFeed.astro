@@ -17,12 +17,14 @@ interface Props {
   entry?: ArticleEntry;
   topic?: string;
   heading?: string;
+  limit?: number;
 }
 
 const {
   entry,
   topic: topicOverride,
   heading = 'Doporučené produkty související s tématem',
+  limit = 4,
 } = Astro.props;
 const topic = topicOverride || (entry ? topicKey(entry) : 'bylinky');
 const products = productsJson as Product[];
@@ -50,7 +52,7 @@ const selected = (topic === 'zvirata' ? [] : products)
   })
   .sort((a, b) => b.score - a.score || a.product.title.localeCompare(b.product.title, 'cs'))
   .filter((item, index, all) => item.score > 0 || all.every((candidate) => candidate.score === 0))
-  .slice(0, 4)
+  .slice(0, limit)
   .map((item) => item.product);
 ---
 <section class="product-feed" aria-label="Doporučené produkty z partnerského feedu">

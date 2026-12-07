@@ -127,7 +127,7 @@ for (const file of htmlFiles) {
     if (!html.includes('property="og:image"')) errors.push(`${relative}: missing Open Graph image`);
     if (!html.includes('application/ld+json')) errors.push(`${relative}: missing structured data`);
 
-    if (!isLegalPath(relative)) {
+    if (!isLegalPath(relative) && !/data-editorial-status="(?:archived|safety|legal)"/u.test(html)) {
       requireMonetization(relative, html);
       if (hasContextAds(html) && hasProductFeed(html)) fullyMonetizedArticlePages += 1;
     }

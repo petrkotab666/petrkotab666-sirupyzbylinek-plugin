@@ -246,7 +246,7 @@ for (const file of htmlFiles) {
     }
   });
 
-  if (isLegal) continue;
+  if (isLegal || ['archived','safety','legal'].includes($('.article-shell').attr('data-editorial-status') || '')) continue;
   const adBlocks = $('.article-shell .context-ads');
   const adLinks = $('.article-shell .context-ads a[rel*="sponsored"]');
   const productFeeds = $('.article-shell .product-feed');

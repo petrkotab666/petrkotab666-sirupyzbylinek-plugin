@@ -1,4 +1,8 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import editorialReview from '../data/editorial-review.json';
+
+const archivePaths = new Set(editorialReview.archivedPaths);
+const safetyPaths = new Set(editorialReview.safetyPaths);
 
 export type ArticleEntry = CollectionEntry<'articles'>;
 
@@ -155,9 +159,14 @@ export function isAuxiliaryPage(entry: ArticleEntry) {
   return false;
 }
 
+export function needsEditorialReview(entry: ArticleEntry) {
+  if (isLegalPage(entry)) return false;
+  return archivePaths.has(entry.data.path) || (!safetyPaths.has(entry.data.path) && stripMarkdown(entry.body || '').split(/\s+/u).filter(Boolean).length < 180);
+}
+
 export function isEditorialArticle(entry: ArticleEntry) {
-  if (isAuxiliaryPage(entry) || isLegalPage(entry)) return false;
-  return wordCount(entry) >= 120;
+  if (isAuxiliaryPage(entry) || isLegalPage(entry) || needsEditorialReview(entry) || safetyPaths.has(entry.data.path)) return false;
+  return wordCount(entry) >= 180;
 }
 
 export async function getPublishedArticles() {
@@ -219,7 +228,7 @@ export function articleImage(entry: ArticleEntry) {
 }
 
 export function isMonetizable(entry: ArticleEntry) {
-  return !isLegalPage(entry) && !isAuxiliaryPage(entry);
+  return !isLegalPage(entry) && !isAuxiliaryPage(entry) && !needsEditorialReview(entry) && !safetyPaths.has(entry.data.path);
 }
 
 export function articleUrl(entry: ArticleEntry, site: URL | string) {
