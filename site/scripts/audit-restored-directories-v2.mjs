@@ -196,7 +196,11 @@ for (const [relative, requirement] of Object.entries(restoredHubs)) {
   if ($('h1').length !== 1) errors.push(`${relative}: očekáván právě jeden H1, nalezeno ${$('h1').length}`);
   if (!$('.heritage-hub-hero__copy, .visual-section-hero-copy').length) errors.push(`${relative}: chybí jednotná centrovaná hlavička rozcestníku`);
   if (!$('.heritage-directory .section-heading.centered-heading, .restored-hub-section .section-heading.centered-heading').length) errors.push(`${relative}: chybí centrovaný nadpis obrazového rozcestníku`);
-  if (cards.length < requirement.minCards) errors.push(`${relative}: očekáváno nejméně ${requirement.minCards} obrazových karet, nalezeno ${cards.length}`);
+  const reviewState = $('[data-hub-editorial-state]').attr('data-hub-editorial-state');
+  const reviewLimited = (reviewState === 'empty' || reviewState === 'limited') && requirement.minCards === 1;
+  if (reviewState === 'empty' && (!$('.heritage-directory__review-note').length || !($('meta[name="robots"]').attr('content')||'').includes('noindex'))) errors.push(`${relative}: prázdná rubrika musí mít vysvětlení a noindex`);
+  if (reviewLimited && ($('.context-ads,.product-feed').length)) errors.push(`${relative}: rozpracovaná rubrika obsahuje reklamu`);
+  if (cards.length < requirement.minCards && !reviewLimited) errors.push(`${relative}: očekáváno nejméně ${requirement.minCards} obrazových karet, nalezeno ${cards.length}`);
 
   cards.each((index, node) => {
     const card = $(node);
@@ -211,8 +215,8 @@ for (const [relative, requirement] of Object.entries(restoredHubs)) {
     if (!$(`a[href="${href}"]`).length) errors.push(`${relative}: chybí povinný proklik ${href}`);
   }
 
-  if (!$('.context-ads').length) errors.push(`${relative}: obnovený rozcestník nemá reklamní blok`);
-  if (!$('.product-feed').length) errors.push(`${relative}: obnovený rozcestník nemá produktový feed`);
+  if (!reviewLimited && !$('.context-ads').length) errors.push(`${relative}: obnovený rozcestník nemá reklamní blok`);
+  if (!reviewLimited && !$('.product-feed').length) errors.push(`${relative}: obnovený rozcestník nemá produktový feed`);
 }
 
 const home = await requiredHtml('index.html');

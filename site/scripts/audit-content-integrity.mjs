@@ -176,7 +176,9 @@ for (const file of htmlFiles) {
   if (['archived','safety','legal'].includes(editorialStatus || '')) {
     if ($(MONETIZATION_SELECTOR).length || $('main a[rel*="sponsored"]').length) errors.push(`${relativePath}: stažený, bezpečnostní nebo právní článek nesmí obsahovat reklamy`);
   }
-  if (isSubstantivePage($, relativePath) && !['archived','safety','legal'].includes(editorialStatus || '')) {
+  const reviewHub = ['empty','limited'].includes($('[data-hub-editorial-state]').attr('data-hub-editorial-state')||'');
+  if (reviewHub && $(MONETIZATION_SELECTOR).length) errors.push(`${relativePath}: rozpracovaná rubrika obsahuje reklamu`);
+  if (isSubstantivePage($, relativePath) && !reviewHub && !['archived','safety','legal'].includes(editorialStatus || '')) {
     const ads = $('.context-ads a[href]');
     const products = $('.product-feed a[href]');
     if (!$('.context-ads').length || ads.length < 3) errors.push(`${relativePath}: chybí plnohodnotný reklamní blok se třemi prokliky`);

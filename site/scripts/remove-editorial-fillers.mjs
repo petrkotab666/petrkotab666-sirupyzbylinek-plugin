@@ -3,6 +3,8 @@ import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const CONTENT_DIR = path.join(ROOT, 'src/content/articles');
+const editorialManifest = JSON.parse(await readFile(path.join(ROOT,'src/data/editorial-review.json'),'utf8'));
+const reviewedPaths = new Set(editorialManifest.rewrittenPaths);
 
 const EDITORIAL_MARKERS = [
   'text byl doplneny tak aby neposobil jako kratka poznamka',
@@ -240,7 +242,7 @@ function isRepeatedJunk(block, frequency) {
   return (frequency.get(normalized) || 0) >= 4;
 }
 
-function cleanBody(body, blockFrequency) {
+function cleanBody(body, blockFrequency, reviewed = false) {
   const isTemplate = templateScore(body) >= 2;
   let blocks = blocksOf(body);
   blocks = removeRawPromotions(blocks);
@@ -248,7 +250,8 @@ function cleanBody(body, blockFrequency) {
   blocks = blocks.filter((block) => {
     const normalized = normalize(block);
     if (EDITORIAL_MARKERS.some((marker) => normalized.includes(marker))) return false;
-    if (isRepeatedJunk(block, blockFrequency)) return false;
+    const isRecipeList = /^(?:[-*+]\s+|\d+[.)]\s+)/u.test(block);
+    if (!(reviewed && isRecipeList) && isRepeatedJunk(block, blockFrequency)) return false;
     return true;
   });
   blocks = removeBrokenFeatureClusters(blocks);
@@ -320,7 +323,7 @@ for (const document of documents) {
   if (!originalFrontmatter) continue;
 
   const originalBlockCount = blocksOf(originalBody).length;
-  const body = cleanBody(originalBody, blockFrequency);
+  const body = cleanBody(originalBody, blockFrequency, reviewedPaths.has(field(originalFrontmatter, 'path')));
   removedBlocks += Math.max(0, originalBlockCount - blocksOf(body).length);
 
   let frontmatter = originalFrontmatter;

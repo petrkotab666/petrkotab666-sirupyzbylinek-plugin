@@ -52,7 +52,8 @@ const {
 
 const sourceEntries = await getCollection('articles', ({ data }) => !data.draft && data.path === canonical);
 const sourceEntry = sourceEntries[0];
-const OriginalContent = sourceEntry ? (await render(sourceEntry)).Content : null;
+const hubState = cards.length === 0 ? 'empty' : cards.length < 3 ? 'limited' : 'active';
+const OriginalContent = sourceEntry && hubState === 'active' ? (await render(sourceEntry)).Content : null;
 
 const generatedTextArtwork = (source = '') => /^\/obrazky\/.*\.svg(?:[?#].*)?$/iu.test(source);
 
@@ -80,6 +81,7 @@ const schema = {
   canonical={canonical}
   image={heroImage}
   structuredData={[schema]}
+  noindex={hubState === 'empty'}
 >
   <header class="heritage-hub-hero">
     {generatedTextArtwork(heroImage) ? (
@@ -97,12 +99,13 @@ const schema = {
     </div>
   </header>
 
-  <section class="heritage-directory section-wrap" aria-label={directoryTitle}>
+  <section class="heritage-directory section-wrap" aria-label={directoryTitle} data-hub-editorial-state={hubState}>
     <div class="section-heading centered-heading heritage-directory__heading">
       <span>Tematický rozcestník</span>
       <h2>{directoryTitle}</h2>
       <p>{directoryText}</p>
     </div>
+    {hubState === 'empty' && <div class="safety-box heritage-directory__review-note"><strong>Tato rubrika prochází odbornou a redakční revizí.</strong><p>Dosavadní návody zatím neobsahovaly dostatek ověřených informací. Podívejte se na <a href="/osvedcene-recepty/">přehled receptů</a> nebo <a href="/magazin/">bylinkový magazín</a>.</p></div>}
     <div class="heritage-directory__grid">
       {cards.map((card, index) => (
         <a class="heritage-directory__card" href={card.href}>
@@ -126,14 +129,14 @@ const schema = {
     </div>
   </section>
 
-  <ContextAds topic={adTopic} heading={adHeading} />
   {OriginalContent && (
     <section class="section-wrap heritage-original-content" data-original-imported-content={canonical}>
       <div class="article-content"><OriginalContent /></div>
     </section>
   )}
   <slot />
-  <ProductFeed topic={feedTopic} heading={feedHeading} />
+  {hubState === 'active' && <ContextAds topic={adTopic} heading={adHeading} />}
+  {hubState === 'active' && <ProductFeed topic={feedTopic} heading={feedHeading} limit={2} />}
 </BaseLayout>
 
 <style is:global>

@@ -3,6 +3,7 @@ import editorialReview from '../data/editorial-review.json';
 
 const archivePaths = new Set(editorialReview.archivedPaths);
 const safetyPaths = new Set(editorialReview.safetyPaths);
+const rewrittenPaths = new Set(editorialReview.rewrittenPaths);
 
 export type ArticleEntry = CollectionEntry<'articles'>;
 
@@ -160,13 +161,13 @@ export function isAuxiliaryPage(entry: ArticleEntry) {
 }
 
 export function needsEditorialReview(entry: ArticleEntry) {
-  if (isLegalPage(entry)) return false;
+  if (isLegalPage(entry) || rewrittenPaths.has(entry.data.path)) return false;
   return archivePaths.has(entry.data.path) || (!safetyPaths.has(entry.data.path) && stripMarkdown(entry.body || '').split(/\s+/u).filter(Boolean).length < 180);
 }
 
 export function isEditorialArticle(entry: ArticleEntry) {
   if (isAuxiliaryPage(entry) || isLegalPage(entry) || needsEditorialReview(entry) || safetyPaths.has(entry.data.path)) return false;
-  return wordCount(entry) >= 180;
+  return rewrittenPaths.has(entry.data.path) || wordCount(entry) >= 180;
 }
 
 export async function getPublishedArticles() {

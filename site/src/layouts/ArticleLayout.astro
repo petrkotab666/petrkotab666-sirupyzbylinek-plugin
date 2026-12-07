@@ -50,7 +50,7 @@ const breadcrumbSchema={ '@context':'https://schema.org','@type':'BreadcrumbList
 <BaseLayout title={`${title} | Sirupy z bylinek`} description={description} image={image} canonical={entry.data.path} type="article" published={date} modified={updated || date} structuredData={archived ? [breadcrumbSchema] : [articleSchema,breadcrumbSchema]} noindex={archived} allowGoogleAds={monetizable && articleTextLength >= 3500}>
   <article class:list={["article-shell",{"has-hero-image":Boolean(image)}]} data-article-text-length={articleTextLength} data-editorial-status={status}>
     <header class="article-header">
-      <div class="article-kicker">{category}</div><h1>{title}</h1>{!archived&&description&&<p class="article-lead">{description}</p>}
+      <div class="article-kicker">{category}</div><h1>{archived ? 'Archiv: ' + title : title}</h1>{!archived&&description&&<p class="article-lead">{description}</p>}
       <div class="article-meta"><a href="/o-projektu/">Redakce Sirupy z bylinek</a>{date&&<time datetime={date.toISOString()}>Publikováno {date.toLocaleDateString('cs-CZ')}</time>}{updated&&<time datetime={updated.toISOString()}>Aktualizováno {updated.toLocaleDateString('cs-CZ')}</time>}</div>
       <ArticleImage entry={entry} class="hero-image" loading="eager" fetchpriority="high" />
     </header>
