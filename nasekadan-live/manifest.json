@@ -1,85 +1,50 @@
 {
   "schema": 1,
-  "version": "20261208-ledovka-1957-v1",
+  "version": "20261208-jarmark-first-ledovka-normal-v1",
   "files": [],
   "patches": [
     {
-      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "<section id=\"aktualne-ledovka\">",
-      "new": "<section id=\"aktualne-ledovka\">\n<div class=\"alert\" id=\"aktualizace-20261208-1957\"><strong>AKTUALIZACE 8. prosince 2026 v 19:57 – večerní dopravní hlášení a noční náledí</strong><p>V dopravním přehledu e-Chomutovsko.cz, který přebírá data z Dopravniinfo.cz, se objevilo hlášení nehody na silnici v Chomutově s časovým údajem 19:02. Přehled dále uvádí omezení provozu na silnicích III/1987 a III/1985 v oblasti Okounova a Klášterce nad Ohří (16:56) a zdržení na D7 u kilometru 74 ve směru na Chomutov (17:40). Jde o časové údaje dopravních hlášení, nikoli potvrzené okamžiky vzniku událostí. Podrobnosti, příčinu, případná zranění ani dobu ukončení omezení se zatím nepodařilo ověřit.</p><p>Večerní krajská předpověď ČHMÚ vydaná v 17:28 počítá v noci s minimy −2 až +1 °C, na horách −3 až 0 °C. Zejména v západní části kraje a na horách může místy sněžit; ojediněle se může vyskytnout i mrznoucí mlha. Meteorologové varují před náledím na mokrých površích. Výstraha pro Kadaňsko a Chomutovsko nadále platí do středy 9. prosince v 9:00.</p><p class=\"note\"><a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://www.e-chomutovsko.cz/\" target=\"_blank\" rel=\"noopener\">Zdroj: e-Chomutovsko.cz – dopravní přehled s daty Dopravniinfo.cz</a> · <a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://www.mpocasi.cz/predpoved-pocasi/ustecky-kraj/\" target=\"_blank\" rel=\"noopener\">Večerní předpověď ČHMÚ pro Ústecký kraj</a>.</p></div>",
-      "count": 1
-    },
-    {
-      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "ČHMÚ prodloužil výstrahu před kluzkými povrchy pro Kadaňsko a Chomutovsko do středy 9. prosince v 9:00. Pozor na noční a ranní náledí.",
-      "new": "Výstraha před kluzkými povrchy platí do středy 9. prosince v 9:00. Večerní dopravní hlášení upozorňují na nehodu v Chomutově a omezení u Klášterce.",
-      "count": 4
-    },
-    {
-      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "2026-12-08T18:24:00+01:00",
-      "new": "2026-12-08T19:57:00+01:00",
-      "count": 2
-    },
-    {
-      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "AKTUALIZOVÁNO 18:24",
-      "new": "AKTUALIZOVÁNO 19:57",
-      "count": 1
-    },
-    {
-      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "8. 12. v 18:24</p>",
-      "new": "8. 12. v 19:57</p>",
+      "path": "index.html",
+      "old": "<section id=\"nk-ledovka-20261208\" class=\"wrap\" aria-label=\"Mimořádné upozornění – ledovka\" style=\"margin:18px auto 0\">\n<a href=\"/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html\" style=\"display:flex;flex-wrap:wrap;gap:16px;align-items:center;background:#fff2ef;border:2px solid #aa2525;border-left:9px solid #aa2525;border-radius:12px;padding:18px;color:#242424;text-decoration:none\">\n<img src=\"/ledovka-kadan-20261208-foto.jpg\" alt=\"Namrzlý chodník v Kadani\" style=\"width:118px;height:110px;object-fit:cover;border-radius:8px;flex-shrink:0\">\n<div style=\"flex:1;min-width:220px\"><strong style=\"display:block;color:#a21c1c;font-size:13px;letter-spacing:1px\">MIMOŘÁDNÉ UPOZORNĚNÍ • 8. PROSINCE • AKTUALIZOVÁNO 19:57</strong><h2 style=\"margin:7px 0;font-size:clamp(22px,3vw,34px);line-height:1.15;color:#811919\">POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících</h2><p style=\"margin:6px 0\">Výstraha ČHMÚ platí do středy 9. prosince v 9:00. Večerní hlášení: nehoda v Chomutově, omezení u Klášterce.</p><span style=\"display:inline-block;margin-top:8px;font-weight:800;text-decoration:underline;color:#9f2626\">ČÍST AKTUÁLNÍ INFORMACE →</span></div></a></section>",
+      "new": "<!-- NK_LEDOVKA_NORMAL_CHRONOLOGICAL_ORDER_20261208 -->",
       "count": 1
     },
     {
       "path": "index.html",
-      "old": "ČHMÚ prodloužil výstrahu před kluzkými povrchy pro Kadaňsko a Chomutovsko do středy 9. prosince v 9:00. Pozor na noční a ranní náledí.",
-      "new": "Výstraha před kluzkými povrchy platí do středy 9. prosince v 9:00. Večerní dopravní hlášení upozorňují na nehodu v Chomutově a omezení u Klášterce.",
+      "old": "<section class=\"wrap hero\" id=\"clanky\" data-auto-latest-hero=\"1\" data-latest-article-href=\"/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html\">\n    <article class=\"lead\">\n      <div class=\"photo\" role=\"img\" aria-label=\"KTK dnes vymění páteřní router. Internet může krátce vypadnout\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026-221baf4a9a.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat;height:auto;aspect-ratio:1200/630\"></div>\n      <div class=\"copy\">\n        <small>KADAŇ · PRAKTICKÉ INFORMACE · INTERNET · KTK · 8. 12. 2026 · 03:05</small>\n        <h1>KTK dnes vymění páteřní router. Internet může krátce vypadnout</h1>\n        <p>Kabelová televize Kadaň dnes mění páteřní router. Během úterý 8. prosince může internet krátce vypadnout, podle KTK nejvýše na dvě minuty.</p>\n        <a class=\"btn\" href=\"/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html\">Přečíst nejnovější článek →</a>\n      </div>\n    </article>\n    <aside class=\"current-aside\">\n      <p class=\"aside-label\">DALŠÍ AKTUÁLNÍ ČLÁNEK</p>\n      <p class=\"aside-date\">8. 12. 2026 v 00:15</p>\n      <h2>VIDEO: Vánoční kouzlo na Podlesí. Kadaňští školáci proměnili svou školu v adventní jarmark</h2>\n      <p>Vánoční jarmark na ZŠ Na Podlesí v Kadani 8. prosince 2026 nabídl dětské výrobky a společné adventní setkání. Podívejte se na naši videoreportáž.</p>\n      <a class=\"aside-button\" href=\"/clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html\">Přečíst článek →</a>\n      <div class=\"aside-links\"><a href=\"/clanky/\">Všechny články podle data</a></div>\n    </aside>\n  </section>",
+      "new": "<section class=\"wrap hero\" id=\"clanky\" data-auto-latest-hero=\"1\" data-latest-article-href=\"/clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html\">\n    <article class=\"lead\">\n      <div class=\"photo\" role=\"img\" aria-label=\"VIDEO: Vánoční kouzlo na Podlesí. Kadaňští školáci proměnili svou školu v adventní jarmark\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat;height:auto;aspect-ratio:1200/630\"></div>\n      <div class=\"copy\">\n        <small>KADAŇ · ŠKOLSTVÍ · ADVENT · 8. 12. 2026 · 19:53</small>\n        <h1>VIDEO: Vánoční kouzlo na Podlesí. Kadaňští školáci proměnili svou školu v adventní jarmark</h1>\n        <p>Vánoční jarmark na ZŠ Na Podlesí v Kadani 8. prosince 2026 nabídl dětské výrobky a společné adventní setkání. Podívejte se na naši videoreportáž.</p>\n        <a class=\"btn\" href=\"/clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html\">Přečíst nejnovější článek →</a>\n      </div>\n    </article>\n    <aside class=\"current-aside\">\n      <p class=\"aside-label\">DALŠÍ AKTUÁLNÍ ČLÁNEK</p>\n      <p class=\"aside-date\">8. 12. 2026 v 03:05</p>\n      <h2>KTK dnes vymění páteřní router. Internet může krátce vypadnout</h2>\n      <p>Kabelová televize Kadaň dnes mění páteřní router. Během úterý 8. prosince může internet krátce vypadnout, podle KTK nejvýše na dvě minuty.</p>\n      <a class=\"aside-button\" href=\"/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html\">Přečíst článek →</a>\n      <div class=\"aside-links\"><a href=\"/clanky/\">Všechny články podle data</a></div>\n    </aside>\n  </section>",
       "count": 1
     },
     {
-      "path": "index.html",
-      "old": "AKTUALIZOVÁNO 18:24",
-      "new": "AKTUALIZOVÁNO 19:57",
+      "path": "clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html",
+      "old": "2026-12-08T00:15:00+01:00",
+      "new": "2026-12-08T19:53:53+01:00",
       "count": 2
     },
     {
-      "path": "clanky/index.html",
-      "old": "ČHMÚ prodloužil výstrahu před kluzkými povrchy pro Kadaňsko a Chomutovsko do středy 9. prosince v 9:00. Pozor na noční a ranní náledí.",
-      "new": "Výstraha před kluzkými povrchy platí do středy 9. prosince v 9:00. Večerní dopravní hlášení upozorňují na nehodu v Chomutově a omezení u Klášterce.",
+      "path": "clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html",
+      "old": "<p class=\"tag\">KADAŇ · ŠKOLSTVÍ · ADVENT · 8. PROSINCE 2026 · 00:15 · AKTUALIZOVÁNO 19:53</p>",
+      "new": "<p class=\"tag\">KADAŇ · ŠKOLSTVÍ · ADVENT · 8. PROSINCE 2026 · 19:53</p>",
       "count": 1
     },
     {
       "path": "clanky/index.html",
-      "old": "AKTUALIZOVÁNO 18:24",
-      "new": "AKTUALIZOVÁNO 19:57",
-      "count": 1
-    },
-    {
-      "path": "index.html",
-      "old": "Výstraha ČHMÚ prodloužena do středy 9. prosince v 9:00. Pozor na noční a ranní náledí.",
-      "new": "Výstraha ČHMÚ platí do středy 9. prosince v 9:00. Večerní hlášení: nehoda v Chomutově, omezení u Klášterce.",
+      "old": "<article class=\"article-card hospital\" data-auto-article=\"ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"KTK dnes vymění páteřní router. Internet může krátce vypadnout\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026-221baf4a9a.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">8. 12. 2026 · 03:05 · KADAŇ · PRAKTICKÉ INFORMACE · INTERNET · KTK</span><h3>KTK dnes vymění páteřní router. Internet může krátce vypadnout</h3><p>Kabelová televize Kadaň dnes mění páteřní router. Během úterý 8. prosince může internet krátce vypadnout, podle KTK nejvýše na dvě minuty.</p><a class=\"read-more\" href=\"/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html\">Přečíst článek →</a></div>\n    </article>\n    <article class=\"article-card hospital\" data-auto-article=\"vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"VIDEO: Vánoční kouzlo na Podlesí. Kadaňští školáci proměnili svou školu v adventní jarmark\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">8. 12. 2026 · 00:15 · KADAŇ · ŠKOLSTVÍ · ADVENT · 8. PROSINCE 2026 · 00:15 · AKTUALIZOVÁNO 19:53</span><h3>VIDEO: Vánoční kouzlo na Podlesí. Kadaňští školáci proměnili svou školu v adventní jarmark</h3><p>Vánoční jarmark na ZŠ Na Podlesí v Kadani 8. prosince 2026 nabídl dětské výrobky a společné adventní setkání. Podívejte se na naši videoreportáž.</p><a class=\"read-more\" href=\"/clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html\">Přečíst článek →</a></div>\n    </article>",
+      "new": "<article class=\"article-card hospital\" data-auto-article=\"vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"VIDEO: Vánoční kouzlo na Podlesí. Kadaňští školáci proměnili svou školu v adventní jarmark\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">8. 12. 2026 · 19:53 · KADAŇ · ŠKOLSTVÍ · ADVENT</span><h3>VIDEO: Vánoční kouzlo na Podlesí. Kadaňští školáci proměnili svou školu v adventní jarmark</h3><p>Vánoční jarmark na ZŠ Na Podlesí v Kadani 8. prosince 2026 nabídl dětské výrobky a společné adventní setkání. Podívejte se na naši videoreportáž.</p><a class=\"read-more\" href=\"/clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html\">Přečíst článek →</a></div>\n    </article>\n    <article class=\"article-card hospital\" data-auto-article=\"ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"KTK dnes vymění páteřní router. Internet může krátce vypadnout\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026-221baf4a9a.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">8. 12. 2026 · 03:05 · KADAŇ · PRAKTICKÉ INFORMACE · INTERNET · KTK</span><h3>KTK dnes vymění páteřní router. Internet může krátce vypadnout</h3><p>Kabelová televize Kadaň dnes mění páteřní router. Během úterý 8. prosince může internet krátce vypadnout, podle KTK nejvýše na dvě minuty.</p><a class=\"read-more\" href=\"/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html\">Přečíst článek →</a></div>\n    </article>",
       "count": 1
     },
     {
       "path": "rss.xml",
-      "old": "ČHMÚ prodloužil výstrahu před kluzkými povrchy pro Kadaňsko a Chomutovsko do středy 9. prosince v 9:00. Pozor na noční a ranní náledí.",
-      "new": "Výstraha před kluzkými povrchy platí do středy 9. prosince v 9:00. Večerní dopravní hlášení upozorňují na nehodu v Chomutově a omezení u Klášterce.",
+      "old": "<item>\n      <title>KTK dnes vymění páteřní router. Internet může krátce vypadnout</title>\n      <description>Kabelová televize Kadaň dnes mění páteřní router. Během úterý 8. prosince může internet krátce vypadnout, podle KTK nejvýše na dvě minuty.</description>\n      <link>https://nasekadan.cz/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html</link>\n      <guid isPermaLink=\"true\">https://nasekadan.cz/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html</guid>\n      <pubDate>Tue, 08 Dec 2026 03:05:31 +0100</pubDate>\n      <category>KADAŇ</category>\n      <category>PRAKTICKÉ INFORMACE</category>\n      <category>INTERNET</category>\n      <ns1:image><ns1:url>https://nasekadan.cz/social/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026-221baf4a9a.png</ns1:url></ns1:image>\n      <ns2:lat>50.375984</ns2:lat>\n      <ns2:long>13.271307</ns2:long>\n    </item>\n\n    <item><title>VIDEO: Vánoční kouzlo na Podlesí. Kadaňští školáci proměnili svou školu v adventní jarmark</title><description>Vánoční jarmark na ZŠ Na Podlesí v Kadani 8. prosince 2026 nabídl dětské výrobky a společné adventní setkání. Podívejte se na naši videoreportáž.</description><link>https://nasekadan.cz/clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html</link><guid isPermaLink=\"true\">https://nasekadan.cz/clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html</guid><pubDate>Tue, 08 Dec 2026 00:15:00 +0100</pubDate><category>KADAŇ</category><category>ŠKOLSTVÍ</category><category>ADVENT</category><ns1:image><ns1:url>https://nasekadan.cz/social/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.png</ns1:url></ns1:image><ns2:lat>50.375984</ns2:lat><ns2:long>13.271307</ns2:long></item>",
+      "new": "<item><title>VIDEO: Vánoční kouzlo na Podlesí. Kadaňští školáci proměnili svou školu v adventní jarmark</title><description>Vánoční jarmark na ZŠ Na Podlesí v Kadani 8. prosince 2026 nabídl dětské výrobky a společné adventní setkání. Podívejte se na naši videoreportáž.</description><link>https://nasekadan.cz/clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html</link><guid isPermaLink=\"true\">https://nasekadan.cz/clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html</guid><pubDate>Tue, 08 Dec 2026 19:53:53 +0100</pubDate><category>KADAŇ</category><category>ŠKOLSTVÍ</category><category>ADVENT</category><ns1:image><ns1:url>https://nasekadan.cz/social/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.png</ns1:url></ns1:image><ns2:lat>50.375984</ns2:lat><ns2:long>13.271307</ns2:long></item>\n\n    <item>\n      <title>KTK dnes vymění páteřní router. Internet může krátce vypadnout</title>\n      <description>Kabelová televize Kadaň dnes mění páteřní router. Během úterý 8. prosince může internet krátce vypadnout, podle KTK nejvýše na dvě minuty.</description>\n      <link>https://nasekadan.cz/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html</link>\n      <guid isPermaLink=\"true\">https://nasekadan.cz/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html</guid>\n      <pubDate>Tue, 08 Dec 2026 03:05:31 +0100</pubDate>\n      <category>KADAŇ</category>\n      <category>PRAKTICKÉ INFORMACE</category>\n      <category>INTERNET</category>\n      <ns1:image><ns1:url>https://nasekadan.cz/social/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026-221baf4a9a.png</ns1:url></ns1:image>\n      <ns2:lat>50.375984</ns2:lat>\n      <ns2:long>13.271307</ns2:long>\n    </item>",
       "count": 1
     },
     {
-      "path": "rss.xml",
-      "old": "<lastBuildDate>Tue, 08 Dec 2026 18:24:00 +0100</lastBuildDate>",
-      "new": "<lastBuildDate>Tue, 08 Dec 2026 19:57:00 +0100</lastBuildDate>",
-      "count": 1
-    },
-    {
-      "path": "sitemap.xml",
-      "old": "<loc>https://nasekadan.cz/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html</loc><lastmod>2026-12-08T18:24:00+01:00</lastmod>",
-      "new": "<loc>https://nasekadan.cz/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html</loc><lastmod>2026-12-08T19:57:00+01:00</lastmod>",
+      "path": "clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html",
+      "old": "<div data-related-articles>",
+      "new": "<p class=\"note\">Původní pozvánka byla zveřejněna 8. prosince v 00:15. V 19:53 byla aktualizována na videoreportáž.</p><div data-related-articles>",
       "count": 1
     }
-  ]
+  ],
+  "deletes": []
 }
