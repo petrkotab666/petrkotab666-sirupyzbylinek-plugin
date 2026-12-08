@@ -1,60 +1,12 @@
 {
   "schema": 1,
-  "version": "20261208-ledovka-aktualne-v1",
+  "version": "20261208-ledovka-hlavni-upozorneni-v2",
   "files": [],
   "patches": [
     {
-      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "ČHMÚ prodloužil výstrahu. Kluzké silnice a chodníky hrozí až do úterní půlnoci",
-      "new": "POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet",
-      "count": 7
-    },
-    {
-      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "Pro celý Ústecký kraj platí nová výstraha ČHMÚ před kluzkými povrchy až do 9. prosince 00:00. Řidiči i chodci mají v Kadani počítat s namrzáním.",
-      "new": "Silnice, chodníky i schody v Kadani jsou namrzlé. Z terénu přicházejí zprávy o pádech chodců. Seniorům doporučujeme odložit zbytečné cesty. Situaci sledujeme.",
-      "count": 4
-    },
-    {
-      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "<p class=\"leadtext\"><strong>Český hydrometeorologický ústav vydal nový bulletin a prodloužil riziko kluzkých povrchů. Pro celý Ústecký kraj, tedy i Kadaň a její místní části, platí výstraha až do středy 9. prosince 00:00.</strong></p>",
-      "new": "<p class=\"leadtext\"><strong>Úterní ráno 8. prosince přineslo do Kadaně velmi nebezpečné podmínky. Silnice, chodníky i venkovní schody jsou namrzlé a podle hlášení z terénu lidé uklouzávají a padají. Zejména seniorům a lidem s omezenou pohyblivostí doporučujeme odložit všechny cesty, které nejsou nezbytně nutné.</strong></p>\n<section id=\"aktualne-ledovka\"><div class=\"alert\"><strong>PRŮBĚŽNĚ AKTUALIZUJEME — 8. prosince 2026</strong><p>Pokud nemusíte, raději nevycházejte. Nabídněte starším sousedům pomoc s nákupem nebo vyzvednutím léků. Zvýšenou opatrnost věnujte schodům, svažitým chodníkům, přechodům a vchodům do domů.</p></div><h2>Aktuální záběr z Kadaně</h2><p>Led může být velmi nenápadný a na první pohled připomínat pouze mokrý asfalt.</p><figure class=\"article-figure\"><img src=\"/ledovka-kadan-20261208-foto.jpg\" alt=\"Namrzlý chodník v Kadani 8. prosince 2026\" width=\"1056\" height=\"1408\" style=\"display:block;width:100%;height:auto;max-height:680px;object-fit:contain;background:#eef0f1\" loading=\"lazy\"><figcaption>Úterní ráno v Kadani. Foto: Naše Kadaň.</figcaption></figure><h2>V ulicích jsou vidět záchranáři a hasiči</h2><p>Redakce zaznamenala pohyb sanitek a hasičských vozidel. Důvody jednotlivých výjezdů ani počty případných zraněných zatím nejsou oficiálně potvrzeny. Aktuální dopravní situaci sledujte na <a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://dopravniinfo.cz/\" target=\"_blank\" rel=\"noopener\">Dopravniinfo.cz – přehled nehod a omezení</a>.</p><h2>Kdy se počasí zlepší?</h2><p>Během dne se očekává oteplení přibližně ke 4 °C a místy déšť. Ani teplota vzduchu nad nulou nemusí znamenat okamžité zlepšení stavu promrzlých chodníků. Ve středu se mohou objevit dešťové i sněhové srážky.</p><h2>Pomozte nám informovat ostatní</h2><p>Informace o nebezpečných úsecích a fotografie nám můžete poslat přes <a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://wa.me/420603206308\">WhatsApp 603 206 308</a>. Při pořizování záběrů neriskujte vlastní bezpečnost. Situaci průběžně sledujeme.</p></section>",
-      "count": 1
-    },
-    {
-      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "AKTUALIZOVÁNO 8. PROSINCE 2026 · 04:00",
-      "new": "PRŮBĚŽNĚ AKTUALIZUJEME · 8. PROSINCE 2026",
-      "count": 1
-    },
-    {
-      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "2026-12-08T04:00:20+01:00",
-      "new": "2026-12-08T09:45:00+01:00",
-      "count": 2
-    },
-    {
       "path": "index.html",
-      "old": "ČHMÚ prodloužil výstrahu. Kluzké silnice a chodníky hrozí až do úterní půlnoci",
-      "new": "POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet",
-      "count": 2
-    },
-    {
-      "path": "index.html",
-      "old": "Pro celý Ústecký kraj platí nová výstraha ČHMÚ před kluzkými povrchy až do 9. prosince 00:00. Řidiči i chodci mají v Kadani počítat s namrzáním.",
-      "new": "Silnice, chodníky i schody v Kadani jsou namrzlé. Z terénu přicházejí zprávy o pádech chodců. Seniorům doporučujeme odložit zbytečné cesty. Situaci sledujeme.",
-      "count": 1
-    },
-    {
-      "path": "clanky/index.html",
-      "old": "ČHMÚ prodloužil výstrahu. Kluzké silnice a chodníky hrozí až do úterní půlnoci",
-      "new": "POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet",
-      "count": 3
-    },
-    {
-      "path": "clanky/index.html",
-      "old": "Pro celý Ústecký kraj platí nová výstraha ČHMÚ před kluzkými povrchy až do 9. prosince 00:00. Řidiči i chodci mají v Kadani počítat s namrzáním.",
-      "new": "Silnice, chodníky i schody v Kadani jsou namrzlé. Z terénu přicházejí zprávy o pádech chodců. Seniorům doporučujeme odložit zbytečné cesty. Situaci sledujeme.",
+      "old": "<main>",
+      "new": "<main>\n<section id=\"nk-ledovka-20261208\" class=\"wrap\" aria-label=\"Mimořádné upozornění – ledovka\" style=\"margin:18px auto 0\">\n<a href=\"/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html\" style=\"display:flex;flex-wrap:wrap;gap:16px;align-items:center;background:#fff2ef;border:2px solid #aa2525;border-left:9px solid #aa2525;border-radius:12px;padding:18px;color:#242424;text-decoration:none\">\n<img src=\"/ledovka-kadan-20261208-foto.jpg\" alt=\"Namrzlý chodník v Kadani\" style=\"width:118px;height:110px;object-fit:cover;border-radius:8px;flex-shrink:0\">\n<div style=\"flex:1;min-width:220px\"><strong style=\"display:block;color:#a21c1c;font-size:13px;letter-spacing:1px\">MIMOŘÁDNÉ UPOZORNĚNÍ • 8. PROSINCE • PRŮBĚŽNĚ AKTUALIZUJEME</strong><h2 style=\"margin:7px 0;font-size:clamp(22px,3vw,34px);line-height:1.15;color:#811919\">POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících</h2><p style=\"margin:6px 0\">Silnice, chodníky i schody kloužou. Senioři a lidé s omezenou pohyblivostí by měli odložit zbytečné cesty.</p><span style=\"display:inline-block;margin-top:8px;font-weight:800;text-decoration:underline;color:#9f2626\">ČÍST AKTUÁLNÍ INFORMACE →</span></div></a></section>\n",
       "count": 1
     }
   ]
