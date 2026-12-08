@@ -1,12 +1,84 @@
 {
   "schema": 1,
-  "version": "20261208-ledovka-hlavni-upozorneni-v2",
+  "version": "20261208-ledovka-1110-region-v3",
   "files": [],
   "patches": [
     {
+      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
+      "old": "<section id=\"aktualne-ledovka\">",
+      "new": "<section id=\"aktualne-ledovka\">\n<div class=\"alert\" id=\"aktualizace-20261208-1110\"><strong>AKTUALIZACE 8. prosince 2026 v 11:10 – další nehody v regionu</strong><p><strong>Chomutov:</strong> Regionální server e-Chomutovsko.cz dnes v 9:06 zveřejnil vyjádření policejního mluvčího Davida Nováka ke třem ranním nehodám. Ve Školní ulici auto narazilo do domu, v Alešově do dopravní značky a v Čelakovského se střetla dvě auta. Podle mluvčího nebyl nikdo zraněn a řidiči nepřizpůsobili jízdu kluzké vozovce. V době zveřejnění zprávy byly všechny tři úseky průjezdné. <a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://www.e-chomutovsko.cz/zpravy/chomutov/106373-ledovka-v-chomutove-zamestnava-policisty-v-kratkem-case-se-staly-tri-nehody\" target=\"_blank\" rel=\"noopener\">Zdroj: e-Chomutovsko.cz – vyjádření policie</a>. Hlášení NDIC pro Čelakovského ulici platilo od 7:05 do 9:10; jde o jednu z uvedených tří nehod, nikoli další nehodu.</p><p><strong>Klášterec nad Ohří:</strong> Policie prostřednictvím NDIC hlásila střet dvou osobních vozů. Hlášení mělo platnost 7:15–8:15, nikoli ověřený čas nehody či ukončení zásahu. Příčina a případná zranění nejsou potvrzena. <a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://www.objizdka.cz/dopravni-nehody/ustecky-kraj/chomutov/klasterec-nad-ohri/nehoda/dopravni-nehoda-klasterec-nad-ohri-ndic-1000000005874/\" target=\"_blank\" rel=\"noopener\">Zdroj: dopravní hlášení NDIC – Klášterec</a>; <a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://www.objizdka.cz/dopravni-nehody/ustecky-kraj/chomutov/chomutov/nehoda/dopravni-nehoda-chomutov-ndic-1000000005869/\" target=\"_blank\" rel=\"noopener\">NDIC – Čelakovského ulice</a>.</p><p><strong>Silnice I/7:</strong> Podle krajského krizového portálu je dnes mezi Strážkami u Křimova a Spořicemi plánována údržba vozovky v čase 7:00–17:00 s omezením pravého jízdního pruhu; jeden pruh zůstává průjezdný. Nejde o potvrzenou uzavírku v důsledku ledovky. <a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://pkr.kr-ustecky.cz/pkr/dopravni-situace/?datum_vzniku__month=12&datum_vzniku__year=2026\" target=\"_blank\" rel=\"noopener\">Zdroj: Portál krizového řízení Ústeckého kraje</a>.</p><p><strong>Počasí:</strong> Ranní předpověď ČHMÚ pro Ústecký kraj z 5:38 počítá s odpoledním ústupem srážek, denními maximy 1 až 4 °C a nočními minimy −1 až +2 °C. Ve vyšších polohách může dále sněžit. Pozor na opětovné namrzání mokrých povrchů. Žlutá výstraha před kluzkými povrchy podle posledního dostupného bulletinu platí do půlnoci. <a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://www.mpocasi.cz/predpoved-pocasi/ustecky-kraj/\" target=\"_blank\" rel=\"noopener\">Předpověď ČHMÚ pro Ústecký kraj (Mpocasi.cz)</a>; <a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://www.chmi.cz/w/183-kadan\" target=\"_blank\" rel=\"noopener\">ČHMÚ – místní meteogram Kadaně</a>.</p></div>\n",
+      "count": 1
+    },
+    {
+      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
+      "old": "AKTUALIZOVÁNO 11:00",
+      "new": "AKTUALIZOVÁNO 11:10",
+      "count": 1
+    },
+    {
+      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
+      "old": "2026-12-08T11:00:00+01:00",
+      "new": "2026-12-08T11:10:00+01:00",
+      "count": 2
+    },
+    {
+      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
+      "old": "Silnice, chodníky i schody v Kadani jsou namrzlé. Z terénu přicházejí zprávy o pádech chodců. Seniorům doporučujeme odložit zbytečné cesty. Situaci sledujeme.",
+      "new": "Ledovka na Kadaňsku: dvě ranní nehody v Kadani, tři v Chomutově a hlášení nehody v Klášterci. Kluzké chodníky ohrožují chodce. Výstraha platí do půlnoci.",
+      "count": 4
+    },
+    {
       "path": "index.html",
-      "old": "<main>",
-      "new": "<main>\n<section id=\"nk-ledovka-20261208\" class=\"wrap\" aria-label=\"Mimořádné upozornění – ledovka\" style=\"margin:18px auto 0\">\n<a href=\"/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html\" style=\"display:flex;flex-wrap:wrap;gap:16px;align-items:center;background:#fff2ef;border:2px solid #aa2525;border-left:9px solid #aa2525;border-radius:12px;padding:18px;color:#242424;text-decoration:none\">\n<img src=\"/ledovka-kadan-20261208-foto.jpg\" alt=\"Namrzlý chodník v Kadani\" style=\"width:118px;height:110px;object-fit:cover;border-radius:8px;flex-shrink:0\">\n<div style=\"flex:1;min-width:220px\"><strong style=\"display:block;color:#a21c1c;font-size:13px;letter-spacing:1px\">MIMOŘÁDNÉ UPOZORNĚNÍ • 8. PROSINCE • PRŮBĚŽNĚ AKTUALIZUJEME</strong><h2 style=\"margin:7px 0;font-size:clamp(22px,3vw,34px);line-height:1.15;color:#811919\">POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících</h2><p style=\"margin:6px 0\">Silnice, chodníky i schody kloužou. Senioři a lidé s omezenou pohyblivostí by měli odložit zbytečné cesty.</p><span style=\"display:inline-block;margin-top:8px;font-weight:800;text-decoration:underline;color:#9f2626\">ČÍST AKTUÁLNÍ INFORMACE →</span></div></a></section>\n",
+      "old": "AKTUALIZOVÁNO 11:00",
+      "new": "AKTUALIZOVÁNO 11:10",
+      "count": 1
+    },
+    {
+      "path": "clanky/index.html",
+      "old": "AKTUALIZOVÁNO 11:00",
+      "new": "AKTUALIZOVÁNO 11:10",
+      "count": 1
+    },
+    {
+      "path": "index.html",
+      "old": "Silnice, chodníky i schody v Kadani jsou namrzlé. Z terénu přicházejí zprávy o pádech chodců. Seniorům doporučujeme odložit zbytečné cesty. Situaci sledujeme.",
+      "new": "Ledovka na Kadaňsku: dvě ranní nehody v Kadani, tři v Chomutově a hlášení nehody v Klášterci. Kluzké chodníky ohrožují chodce. Výstraha platí do půlnoci.",
+      "count": 1
+    },
+    {
+      "path": "clanky/index.html",
+      "old": "Silnice, chodníky i schody v Kadani jsou namrzlé. Z terénu přicházejí zprávy o pádech chodců. Seniorům doporučujeme odložit zbytečné cesty. Situaci sledujeme.",
+      "new": "Ledovka na Kadaňsku: dvě ranní nehody v Kadani, tři v Chomutově a hlášení nehody v Klášterci. Kluzké chodníky ohrožují chodce. Výstraha platí do půlnoci.",
+      "count": 1
+    },
+    {
+      "path": "index.html",
+      "old": "MIMOŘÁDNÉ UPOZORNĚNÍ • 8. PROSINCE • PRŮBĚŽNĚ AKTUALIZUJEME",
+      "new": "MIMOŘÁDNÉ UPOZORNĚNÍ • 8. PROSINCE • AKTUALIZOVÁNO 11:10",
+      "count": 1
+    },
+    {
+      "path": "rss.xml",
+      "old": "<title>ČHMÚ varuje před namrzáním. Kluzké silnice a chodníky hrozí až do pondělí</title>",
+      "new": "<title>POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet</title>",
+      "count": 1
+    },
+    {
+      "path": "rss.xml",
+      "old": "<description>Pro celý Ústecký kraj platí od 4. prosince 18:00 do 7. prosince 10:00 výstraha před namrzáním. Řidiči i chodci mají v Kadani počítat s kluzkými povrchy.</description>",
+      "new": "<description>Ledovka na Kadaňsku: dvě ranní nehody v Kadani, tři v Chomutově a hlášení nehody v Klášterci. Kluzké chodníky ohrožují chodce. Výstraha platí do půlnoci.</description>",
+      "count": 1
+    },
+    {
+      "path": "rss.xml",
+      "old": "https://nasekadan.cz/social/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026-724e4c19fb.png",
+      "new": "https://nasekadan.cz/social/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026-0ac2cdf435.png",
+      "count": 1
+    },
+    {
+      "path": "sitemap.xml",
+      "old": "<url><loc>https://nasekadan.cz/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html</loc></url>",
+      "new": "<url><loc>https://nasekadan.cz/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html</loc><lastmod>2026-12-08T11:10:00+01:00</lastmod></url>",
       "count": 1
     }
   ]
