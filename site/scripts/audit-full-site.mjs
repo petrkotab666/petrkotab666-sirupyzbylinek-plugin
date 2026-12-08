@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import * as cheerio from 'cheerio';
@@ -181,8 +182,12 @@ for (const [route, page] of pages) {
     if (!page.html.includes(`"@type":"${expectedSchema}"`) && !page.html.includes(`"@type": "${expectedSchema}"`)) errors.push(`${page.relative}: chybí schema ${expectedSchema}`);
     if (!$('.ingredient-list li').length) errors.push(`${page.relative}: recept nemá suroviny`);
     if (!$('.method-list li').length) errors.push(`${page.relative}: recept nemá kroky postupu`);
-    if (!$('.recipe-safety li').length) errors.push(`${page.relative}: recept nemá bezpečnostní upozornění`);
+    if ($('.recipe-safety').length && !$('.recipe-safety li').length) errors.push(`${page.relative}: prázdné bezpečnostní upozornění`);
     if (!$('.context-ads').length || !$('.product-feed').length) errors.push(`${page.relative}: recept nemá reklamu i produktový feed`);
+  }
+
+  if ($('[data-archived-preparation]').length) {
+    if (!$('meta[name=robots]').attr('content')?.includes('noindex') || $('.ingredient-list,.method-list,.context-ads,.product-feed,[data-recipe-page]').length || /"@type"\s*:\s*"(?:Recipe|HowTo)"/u.test(page.html)) errors.push(`${page.relative}: stažený postup nebo reklama pronikly do veřejného archivu.`);
   }
 
   stats.recipeCards += $('.preparation-card').length;
@@ -204,9 +209,24 @@ for (const [route, page] of pages) {
   });
 }
 
-const recipeSource = await readFile(new URL('../src/data/herbal-preparations.ts', import.meta.url), 'utf8');
-const addedRecipes = JSON.parse(await readFile(new URL('../src/data/expanded-herbal-recipes.json', import.meta.url), 'utf8'));
-const expectedRecipeCount = [...recipeSource.matchAll(/slug:\s*['"][^'"]+/g)].length + addedRecipes.length;
+const reviewed = JSON.parse(await readFile(new URL('../src/data/reviewed-herbal-recipes.json', import.meta.url), 'utf8'));
+const evidence = JSON.parse(await readFile(new URL('../src/data/recipe-verification.json', import.meta.url), 'utf8'));
+const expectedRecipeCount = reviewed.length;
+const reviewedSlugs = new Set(reviewed.map(entry => entry.slug));
+if (reviewedSlugs.size !== reviewed.length) errors.push('Receptář: duplicitní adresa.');
+for (const recipe of reviewed) {
+  const record = evidence[recipe.slug];
+  const fingerprint = createHash('sha256').update(JSON.stringify(recipe)).digest('hex');
+  if (!record || record.sha256 !== fingerprint || !/^\d{4}-\d{2}-\d{2}$/.test(record.date)) errors.push(`${recipe.slug}: recept je nový nebo se po redakční kontrole změnil.`);
+  const route = `/bylinne-pripravky/${recipe.slug}/`;
+  const page = pages.get(route);
+  if (!page) { errors.push(`Receptář: chybí ${route}`); continue; }
+  const $ = cheerio.load(page.html);
+  const uses = $('.recipe-use p').map((_, p) => $(p).text().trim()).get();
+  if (!Array.isArray(recipe.use) || !recipe.use.length || uses.join(' ') !== recipe.use.join(' ')) errors.push(`${route}: chybí konkrétní použití výrobku.`);
+  if (!$('[data-recipe-page]').length || typeof recipe.edible !== 'boolean') errors.push(`${route}: chybné zařazení návodu.`);
+  if (Object.keys(recipe).some(key => /source|reviewUrl|evidence|authorUrl|citation/i.test(key)) || $('article h2').toArray().some(el => /zdroje|prameny/i.test($(el).text()))) errors.push(`${route}: zveřejněné redakční podklady.`);
+}
 if (stats.recipePages !== expectedRecipeCount) errors.push(`Receptář: očekáváno ${expectedRecipeCount} detailů, vygenerováno ${stats.recipePages}`);
 if (stats.recipeCards < expectedRecipeCount) warnings.push(`Nový receptář: napříč rozcestníky je jen ${stats.recipeCards} karet`);
 

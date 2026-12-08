@@ -11,7 +11,7 @@ const meta = preparationCategories[recipe.category];
     <img src={`/obrazky/recepty/${recipe.slug}.svg`} alt={recipe.title} width="1200" height="675" loading="lazy" decoding="async" />
   </a>
   <div class="preparation-card-body">
-    <div class="preparation-card-meta"><span>{meta.shortTitle}</span><span>{recipe.prepMinutes} min</span></div>
+    <div class="preparation-card-meta"><span>{meta.shortTitle}</span>{recipe.prepMinutes && <span>{recipe.prepMinutes} min</span>}</div>
     <h3><a href={preparationPath(recipe)}>{recipe.title}</a></h3>
     <p>{recipe.description}</p>
     <div class="preparation-card-tags">{recipe.tags.slice(0, 3).map((tag) => <span>{tag}</span>)}</div>

@@ -1,49 +1,37 @@
 ---
-title: "Bezový sirup z květů: malá dávka pro čerstvou limonádu"
-description: "Praktický kuchyňský návrh na čerstvý bezový sirup s citronem. Výběr květů, postup přípravy a bezpečné chlazení."
+title: "Bezový sirup z květů s citronem"
+description: "Bezové květy a citron se den louhují ve sladkém základu. Hotový sirup patří do chladu a vedle limonády se hodí k ovoci i citronovému sorbetu."
 path: "/bezovy-sirup/"
 date: "2026-02-11"
 updated: "2026-12-08"
-image: "/media/imported/prirodni-repelenty-proti-komarum-a-klistatum/sirupyzbylineklogo1-1-53a25adc.png"
+image: "/obrazky/recepty.svg"
 category: "Domácí sirupy"
+recipe: true
 featured: false
 legacy: true
 draft: false
 sourceUrl: "https://www.sirupyzbylinek.cz/bezovy-sirup/"
 ---
 
-Květy bezu černého (Sambucus nigra) dávají letnímu nápoji typickou vůni. Pro domácí použití si připravte menší dávku, kterou rychle spotřebujete. Nejde o recept na dlouhodobě trvanlivý zavařovaný sirup.
+Na sirup patří květenství spolehlivě určeného bezu černého. Prohlédněte je, zkraťte zelené stopky a vyberte případné listy. Z výrazně navoněného základu se dobře připravuje pití pro více hostů. Samotné louhování zabere celý den, začněte proto den před tím, než budete chtít limonádu nabídnout.
 
-## Nejdříve bezpečně určete rostlinu
+## Suroviny
 
-Používejte pouze květy spolehlivě určeného bezu černého, určené pro potravinářské použití. Nepřidávejte zelené listy, větvičky, kůru ani nezralé plody. Pokud si nejste jistí druhem rostliny, nesbírejte ji. Vyhněte se znečištěným místům a nepoškozujte keř.
-
-## Suroviny na malou dávku
-
-- 5 menších čistých květenství bezu černého
-- 300 ml pitné vody
-- 200 g cukru
-- 20 ml citronové šťávy
+- 20 čerstvých květenství bezu černého s odstřiženými silnými stopkami
+- 2,5 kg bílého cukru
+- 1,5 litru vody
+- 2 nevoskované citrony
+- 85 g potravinářské kyseliny citronové
 
 ## Postup přípravy
 
-1. Květenství prohlédněte a odstraňte poškozené části, hmyz a co nejvíce zelených stopek.
-2. Ve vodě při zahřívání rozpusťte cukr. Hrnec odstavte.
-3. Očištěné květy vložte do horkého, již nevařícího základu. Zakryjte a nechte přibližně patnáct až dvacet minut rozvinout vůni.
-4. Květy přeceďte přes jemné čisté sítko a vmíchejte citronovou šťávu.
-5. Nápoj rychle ochlaďte v čisté nádobě a přemístěte do lednice.
+1. Vodu s cukrem zahřívejte v dostatečně velkém hrnci. Občas promíchejte. Až se cukr rozpustí, přiveďte základ k varu a hned odstavte.
+2. Z omytých citronů škrabkou stáhněte tenké proužky žluté kůry. Oloupané citrony nakrájejte na kolečka.
+3. Květy jemně propláchněte ve studené vodě a nechte okapat. Do horkého základu vložte květy, citronové plátky a kůru. Přidejte odváženou kyselinu citronovou, promíchejte, přikryjte a nechte 24 hodin louhovat.
+4. Přes čisté plátno položené na cedníku nechte sirup odkapat. Pomocí nálevky jej přelijte do čistých, předem sterilizovaných lahví, uzavřete a uchovávejte v lednici.
 
-## Jak připravit limonádu
+## Jak bezový sirup použít
 
-Začněte jednou lžící základu na 200 ml studené vody a ochutnejte. Při slabé vůni přidejte trochu dalšího sirupu. Perlivou vodu přilévejte těsně před podáváním. Na ozdobu se hodí omytý plátek citronu nebo lístek kuchyňské máty. Čerstvé ozdoby nedávejte do nádoby se skladovaným sirupem.
+Do sklenice nalijte trochu sirupu a dolijte vychlazenou perlivou vodou. Míru sladkosti si tak každý zvolí při podávání. Sirup můžete použít také samotný. Ovocný salát jím lehce pokapejte a zlehka promíchejte, aby zbylá šťáva na dně misky nepřebila chuť ovoce.
 
-## Uchování
-
-Cukr a citron samy o sobě nezajišťují bezpečnou trvanlivost. Sirup držte v lednici při nejvýše 4 °C a připravujte jen pro rychlou spotřebu. Pokud ho potřebujete na později, rozdělte do malých vhodných nádob a zmrazte. Při podezření na kažení dávku vyřaďte. Tento kuchyňský návrh není ověřený postup pro pokojovou konzervaci.
-
-Další čtení: [co sbírat v červnu](/co-sbirat-v-cervnu/) a [jak ředit domácí sirupy](/jak-na-limonady-ze-sirupu/).
-
-## Zdroje k určování a hygieně
-
-- [BOTANY.cz – bez černý](https://botany.cz/cs/sambucus-nigra/)
-- [FoodSafety.gov – bezpečné zacházení s potravinami](https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety)
+K citronovému sorbetu stačí přidat sirup při servírování. U vrstveného dezertu jej naopak použijte dříve. Navlhčete jím kousky piškotu před přidáním ovoce a krému, aby květovou vůni měla už spodní vrstva.

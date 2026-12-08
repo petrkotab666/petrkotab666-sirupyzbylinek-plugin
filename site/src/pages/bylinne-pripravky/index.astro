@@ -7,6 +7,8 @@ import {
   herbalPreparations,
   preparationCategories,
   preparationsByCategory,
+  categoryImage,
+  recipeCountLabel,
   type PreparationCategory,
 } from '../../data/herbal-preparations';
 
@@ -39,15 +41,15 @@ const schema = {
   </section>
 
   <section id="kategorie" class="preparation-category-directory">
-    <div class="section-heading centered-heading"><span>Hlavní rozcestník</span><h2>Vyberte si způsob zpracování</h2><p>V {categories.length} oblastech najdete celkem {herbalPreparations.length} podrobných receptů a návodů.</p></div>
+    <div class="section-heading centered-heading"><span>Hlavní rozcestník</span><h2>Vyberte si způsob zpracování</h2><p>Receptář má {categories.length} rubrik. Aktuálně je k dispozici {recipeCountLabel(herbalPreparations.length)}.</p></div>
     <div class="preparation-category-grid">
       {categories.map(([key, meta]) => {
         const recipes = preparationsByCategory(key);
-        const image = recipes[0] ? `/obrazky/recepty-sceny/${recipes[0].slug}.svg` : heroImage;
+        const image = categoryImage(key);
         return (
           <a class="preparation-category-card" href={meta.path}>
             <img src={image} alt={`Ilustrace kategorie ${meta.title}`} width="1200" height="675" loading="lazy" />
-            <div><span>{recipes.length} receptů</span><h2>{meta.title}</h2><p>{meta.description}</p><b>Otevřít rozcestník →</b></div>
+            <div><span>{recipes.length ? recipeCountLabel(recipes.length) : 'V redakční kontrole'}</span><h2>{meta.title}</h2><p>{meta.description}</p><b>Otevřít rozcestník →</b></div>
           </a>
         );
       })}

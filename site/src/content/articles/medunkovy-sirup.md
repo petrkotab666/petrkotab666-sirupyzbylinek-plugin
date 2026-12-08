@@ -1,44 +1,35 @@
 ---
-title: "Meduňkový sirup s jemnou citronovou chutí"
-description: "Domácí meduňkový sirup v malé dávce pro letní pití, s konkrétním množstvím listů, vody a cukru."
+title: "Meduňkový sirup na limonádu i zmrzlinu"
+description: "Na tento sirup stačí šest snítek meduňky, voda a cukr. Jemná citronová vůně se hodí do sodovky, ledového čaje i na kopeček vanilkové zmrzliny."
 path: "/medunkovy-sirup/"
 date: "2026-02-10"
-updated: "2026-12-07"
+updated: "2026-12-08"
 image: "/media/imported/medunkovy-sirup/sirupyuvod-78eb30cb.png"
 category: "Domácí sirupy"
+recipe: true
 featured: false
 legacy: true
 draft: false
 sourceUrl: "https://www.sirupyzbylinek.cz/medunkovy-sirup/"
 ---
 
-Meduňka má jemnější vůni než máta. Pro sirup vybírejte čerstvé, neuvadlé listy meduňky lékařské, ideálně z vlastní zahrádky. Při přípravě nepočítejte s žádnými léčebnými účinky: jde o sladké ochucovadlo.
+Když máte několik čerstvých snítek meduňky a chcete si jejich vůni přenést do studeného nápoje, připravte z nich malou dávku sirupu. Typická citronová vůně pochází přímo z listů. Do základní receptury se žádná citronová šťáva nepřidává.
 
-## Suroviny na malou dávku
+## Suroviny
 
-- 25 g čerstvé meduňky
-- 250 ml vody
-- 180 g cukru
-- 15 ml citronové šťávy
+- 6 snítek čerstvé meduňky lékařské
+- 240 ml vody
+- 240 ml krystalového cukru odměřeného podle objemu
 
 ## Postup přípravy
 
-1. Listy omyjte v pitné vodě a nechte okapat.
-2. Cukr rozpusťte ve vodě na mírném ohni. Jakmile je roztok čirý, vypněte plotýnku.
-3. Do teplého roztoku vložte meduňku a nechte ji pod pokličkou 15 minut.
-4. Sirup sceďte, přidejte citronovou šťávu, přelijte do čisté nádoby a ochlaďte.
+1. Snítky prohlédněte, opláchněte a nechte okapat. Do malého hrnce odměřte stejný objem cukru a vody.
+2. Za míchání přiveďte k varu. Přibližně po minutě by měl být cukr rozpuštěný. Hrnec odstavte.
+3. Do horkého rozvaru hned vložte meduňku. Hřbetem lžíce jemně přitlačte listy ke stěně hrnce. Nechte asi 15 minut louhovat.
+4. Sirup sceďte do čisté skleněné nádoby. Po zchlazení jej uchovávejte zakrytý v lednici.
 
-## Podávání a úprava chuti
+## Jak meduňkový sirup použít
 
-Zkuste 20 ml sirupu ve 200 ml perlivé vody. Plátek okurky vůni meduňky doplní, aniž nápoj příliš zesílí. Jestliže vám vyjde sirup málo aromatický, příště přidejte více čerstvých listů namísto prodlužování louhování.
+Nejjednodušší podání je do vychlazené sodovky. Přidejte trochu sirupu do sklenice, dolijte perlivou vodou a ochutnejte. Když chcete kyselejší nápoj s výraznějším citronem, použijte meduňkový sirup jako sladidlo do domácí citronády. V ledovém čaji se rozpustí i za studena.
 
-## Bezpečné skladování
-
-Přelijte do čisté nádoby, rychle ochlaďte a uložte do chladničky při nejvýše 4 °C. Připravujte malé dávky a spotřebujte nejlépe do 2–3 dnů; jde o konzervativní doporučení, nikoli laboratorně ověřenou trvanlivost. Pro delší skladování zvolte zmrazení v nádobě s dostatečnou rezervou. Při známkách kažení výrobek vyhoďte. Tento recept není ověřený postup pro zavařování při pokojové teplotě.
-
-### Zdroje k hygieně potravin
-
-- [FDA – bezpečná příprava čerstvého ovoce a zeleniny](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely)
-- [FoodSafety.gov – čistota a chlazení](https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety)
-
-Recept je redakční návrh na domácí přípravu. Zdroje vysvětlují zásady hygieny, nikoli ověření konkrétního receptu.
+K vanilkové zmrzlině ho použijte přímo z lednice. Lehce pokapejte kopeček až těsně před podáváním. Je to způsob, jak meduňku nabídnout i jako součást dezertu, bez přidávání dalších listů nebo tekutiny do samotné zmrzliny.

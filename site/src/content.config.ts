@@ -19,6 +19,7 @@ const articles = defineCollection({
     featured: z.boolean().default(false),
     legacy: z.boolean().default(false),
     draft: z.boolean().default(false),
+    recipe: z.boolean().default(false),
     sourceUrl: z.string().url().optional(),
   }),
 });

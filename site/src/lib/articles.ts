@@ -1,5 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import editorialReview from '../data/editorial-review.json';
+import { createHash } from 'node:crypto';
+import reviewedArticleDigests from '../data/reviewed-article-digests.json';
 
 const archivePaths = new Set(editorialReview.archivedPaths);
 const safetyPaths = new Set(editorialReview.safetyPaths);
@@ -161,8 +163,21 @@ export function isAuxiliaryPage(entry: ArticleEntry) {
 }
 
 export function needsEditorialReview(entry: ArticleEntry) {
-  if (isLegalPage(entry) || rewrittenPaths.has(entry.data.path)) return false;
-  return archivePaths.has(entry.data.path) || (!safetyPaths.has(entry.data.path) && stripMarkdown(entry.body || '').split(/\s+/u).filter(Boolean).length < 180);
+  if (isLegalPage(entry)) return false;
+  if (archivePaths.has(entry.data.path)) return true;
+  const body = entry.body || '';
+  const expected = (reviewedArticleDigests as Record<string, string>)[entry.data.path];
+  const isRecipe = expected || entry.data.recipe || /^#{2,4}\s+suroviny\b/imu.test(body);
+  if (isRecipe) {
+    if (!expected) return true;
+    const editorialText = [entry.data.title, entry.data.description, body]
+      .map((value) => value.replace(/\s+/gu, ' ').trim())
+      .join('\n');
+    const digest = createHash('sha256').update(editorialText).digest('hex');
+    return digest !== expected;
+  }
+  if (rewrittenPaths.has(entry.data.path)) return false;
+  return (!safetyPaths.has(entry.data.path) && stripMarkdown(entry.body || '').split(/\s+/u).filter(Boolean).length < 180);
 }
 
 export function isEditorialArticle(entry: ArticleEntry) {

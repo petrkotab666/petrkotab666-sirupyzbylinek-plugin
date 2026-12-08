@@ -51,7 +51,8 @@ const {
 } = Astro.props;
 
 const sourceEntries = await getCollection('articles', ({ data }) => !data.draft && data.path === canonical);
-const sourceEntry = sourceEntries[0];
+const legacyRecipeHub = /^\/(?:domaci-sirupy|tinktury|recepty-na-domaci-limonady|sirupy-a-recepty-pro-zvirata|tinktury-pro-zvirata-2)(?:\/|$)/u.test(canonical);
+const sourceEntry = legacyRecipeHub ? undefined : sourceEntries[0];
 const hubState = cards.length === 0 ? 'empty' : cards.length < 3 ? 'limited' : 'active';
 const OriginalContent = sourceEntry && hubState === 'active' ? (await render(sourceEntry)).Content : null;
 

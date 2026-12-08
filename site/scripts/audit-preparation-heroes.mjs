@@ -68,6 +68,7 @@ try {
 for (const slug of recipeDirectories) {
   const $ = await loadHtml(path.join('bylinne-pripravky', slug));
   if (!$) continue;
+  if ($('[data-archived-preparation]').length) continue;
   const src = $('.recipe-hero > img').attr('src') || '';
   if (src !== `/obrazky/recepty-sceny/${slug}.svg`) {
     errors.push(`bylinne-pripravky/${slug}: hero používá "${src}"`);

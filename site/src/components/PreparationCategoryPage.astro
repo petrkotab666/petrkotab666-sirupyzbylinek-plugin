@@ -7,6 +7,8 @@ import {
   preparationCategories,
   preparationsByCategory,
   preparationPath,
+  categoryImage,
+  recipeCountLabel,
   type PreparationCategory,
 } from '../data/herbal-preparations';
 
@@ -14,7 +16,7 @@ interface Props { category: PreparationCategory }
 const { category } = Astro.props;
 const meta = preparationCategories[category];
 const recipes = preparationsByCategory(category);
-const image = recipes[0] ? `/obrazky/recepty-sceny/${recipes[0].slug}.svg` : '/obrazky/bylinne-pripravky-hero.svg';
+const image = categoryImage(category);
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
@@ -39,24 +41,25 @@ const schema = {
   canonical={meta.path}
   image={image}
   structuredData={[schema]}
+  noindex={!recipes.length}
 >
-  <section class="preparation-category-hero">
+  <section class="preparation-category-hero" data-hub-editorial-state={recipes.length ? undefined : "empty"}>
     <div>
       <a href="/osvedcene-recepty/">Recepty a domácí výroba</a><p><a href="/recepty-podle-bylinek/">Hledat podle bylinky</a></p>
       <h1>{meta.title}</h1>
       <p>{meta.description}</p>
-      <span>{recipes.length} podrobných receptů</span>
+      <span>{recipeCountLabel(recipes.length)}</span>
     </div>
     <img src={image} alt={`Tematická ilustrace pro kategorii ${meta.title}`} width="1200" height="675" loading="eager" fetchpriority="high" />
   </section>
 
   <section class="category-recipe-section">
-    <div class="section-heading centered-heading"><span>Vyberte recept</span><h2>Postupy krok za krokem</h2><p>Každý recept obsahuje přesné suroviny, skladování a konkrétní bezpečnostní upozornění.</p></div>
+    {recipes.length ? <h2>Postupy krok za krokem</h2> : <div><h2>Návody procházejí kontrolou</h2><p>Pro tuto kategorii zatím nemáme recepturu, u které jsme ověřili postup i použití hotového výrobku.</p><a href="/bylinne-pripravky/">Procházet dostupné návody</a></div>}
     <div class="preparation-grid">{recipes.map((recipe) => <PreparationCard recipe={recipe} />)}</div>
   </section>
 
-  <ContextAds topic="recepty" heading={`Pomůcky a suroviny: ${meta.title}`} />
-  <ProductFeed topic="recepty" heading="Doporučené vybavení pro domácí výrobu" />
+  {recipes.length > 0 && <ContextAds topic="recepty" heading={`Pomůcky a suroviny: ${meta.title}`} />}
+  {recipes.length > 0 && <ProductFeed topic="recepty" heading="Doporučené vybavení pro domácí výrobu" />}
 </BaseLayout>
 
 <style>

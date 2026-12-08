@@ -172,7 +172,7 @@ for (const file of htmlFiles) {
     checkedImages.add(clean);
   });
 
-  const editorialStatus = $('.article-shell').attr('data-editorial-status');
+  const editorialStatus = $('.article-shell,[data-archived-preparation]').attr('data-editorial-status');
   if (['archived','safety','legal'].includes(editorialStatus || '')) {
     if ($(MONETIZATION_SELECTOR).length || $('main a[rel*="sponsored"]').length) errors.push(`${relativePath}: stažený, bezpečnostní nebo právní článek nesmí obsahovat reklamy`);
   }

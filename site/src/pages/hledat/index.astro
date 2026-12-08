@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getPublishedArticles, cleanDescription, topicLabel } from '../../lib/articles';
 import { herbalPreparations, preparationCategories, preparationPath } from '../../data/herbal-preparations';
 const articles = await getPublishedArticles();
-const entries = [...herbalPreparations.map(recipe=>({title:recipe.title,path:preparationPath(recipe),category:preparationCategories[recipe.category].title,description:recipe.description,keywords:[...recipe.tags,...recipe.ingredients].join(' '),kind:'Recept'})), ...articles.map((entry) => ({
+const entries = [...herbalPreparations.map(recipe=>({title:recipe.title,path:preparationPath(recipe),category:preparationCategories[recipe.category].title,description:recipe.description,keywords:[...recipe.tags,...recipe.ingredients,...recipe.use].join(' '),kind:'Recept'})), ...articles.map((entry) => ({
   title: entry.data.title,
   path: entry.data.path,
   category: topicLabel(entry),

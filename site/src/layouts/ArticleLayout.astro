@@ -21,15 +21,19 @@ import { criticalRecipeNotice } from '../lib/critical-safety';
 
 interface Props { entry: ArticleEntry }
 const { entry } = Astro.props;
-const { title, date, updated } = entry.data;
+const { date, updated } = entry.data;
 const category = topicLabel(entry);
-const description = cleanDescription(entry.data.description, entry.body);
 const image = displayArticleImage(entry);
 const canonicalUrl = articleUrl(entry, Astro.site || Astro.url.origin);
 const imageUrl = new URL(image, Astro.site || Astro.url.origin).href;
 const safetyWarnings = articleSafetyWarnings(entry);
 const criticalNotice = criticalRecipeNotice(entry);
 const archived = !criticalNotice && needsEditorialReview(entry);
+const archivedTopic = entry.data.title.split(':')[0].replace(/\s+(?:na bolest|na kašel|pro posílení|proti)\s+.*$/iu, '');
+const title = criticalNotice?.title || (archived ? `Archiv – ${archivedTopic}` : entry.data.title);
+const description = criticalNotice?.explanation || (archived
+  ? 'Tento článek prochází redakční kontrolou. V receptáři najdete dostupné návody podle druhu výrobku nebo konkrétní bylinky.'
+  : cleanDescription(entry.data.description, entry.body));
 const monetizable = isMonetizable(entry) && !criticalNotice && !archived;
 const status = criticalNotice ? 'safety' : archived ? 'archived' : isLegalPage(entry) ? 'legal' : 'published';
 const relatedHub = ({
@@ -50,14 +54,14 @@ const breadcrumbSchema={ '@context':'https://schema.org','@type':'BreadcrumbList
 <BaseLayout title={`${title} | Sirupy z bylinek`} description={description} image={image} canonical={entry.data.path} type="article" published={date} modified={updated || date} structuredData={archived ? [breadcrumbSchema] : [articleSchema,breadcrumbSchema]} noindex={archived} allowGoogleAds={monetizable && articleTextLength >= 3500}>
   <article class:list={["article-shell",{"has-hero-image":Boolean(image)}]} data-article-text-length={articleTextLength} data-editorial-status={status}>
     <header class="article-header">
-      <div class="article-kicker">{category}</div><h1>{archived ? 'Archiv: ' + title : title}</h1>{!archived&&description&&<p class="article-lead">{description}</p>}
+      <div class="article-kicker">{category}</div><h1>{title}</h1>{!archived&&!criticalNotice&&description&&<p class="article-lead">{description}</p>}
       <div class="article-meta"><a href="/o-projektu/">Redakce Sirupy z bylinek</a>{date&&<time datetime={date.toISOString()}>Publikováno {date.toLocaleDateString('cs-CZ')}</time>}{updated&&<time datetime={updated.toISOString()}>Aktualizováno {updated.toLocaleDateString('cs-CZ')}</time>}</div>
-      <ArticleImage entry={entry} class="hero-image" loading="eager" fetchpriority="high" />
+      <ArticleImage entry={entry} decorative={archived || Boolean(criticalNotice)} class="hero-image" loading="eager" fetchpriority="high" />
     </header>
     {archived ? (
       <section class="safety-box editorial-review-notice" aria-label="Redakční aktualizace"><strong>Článek je dočasně stažen k redakčnímu dopracování</strong><p>Původní text neobsahoval dostatek spolehlivých a konkrétních informací. Nechceme jej vydávat za hotový návod. Mezitím můžete pokračovat na jiné materiály k tématu.</p><p><a href={relatedHub[0]}>{relatedHub[1]} →</a></p><p><a href="/hledat/">Vyhledat další články a recepty →</a></p></section>
     ) : criticalNotice?(
-      <section class="critical-recipe-notice" aria-labelledby="critical-recipe-title"><span>Bezpečnostní oprava receptu</span><h2 id="critical-recipe-title">{criticalNotice.title}</h2><p>{criticalNotice.explanation}</p><div class="critical-recipe-links">{criticalNotice.alternatives.map((alternative)=><a href={alternative.href}>{alternative.label} <b aria-hidden="true">→</b></a>)}</div></section>
+      <section class="critical-recipe-notice" aria-labelledby="critical-recipe-title"><span>Bezpečnostní oprava receptu</span><h2 id="critical-recipe-title">Proč tento postup vynechat</h2><p>{criticalNotice.explanation}</p><div class="critical-recipe-links">{criticalNotice.alternatives.map((alternative)=><a href={alternative.href}>{alternative.label} <b aria-hidden="true">→</b></a>)}</div></section>
     ):(<>
       {safetyWarnings.length>0&&<aside class="safety-box safety-box--specific"><strong>Důležité upozornění k této bylince</strong><ul>{safetyWarnings.map((warning)=><li>{warning}</li>)}</ul></aside>}
       <div class="article-content"><slot />{showMiddleAd&&<InlineArticleAd entry={entry} placement="middle" />}{showLowerAd&&<InlineArticleAd entry={entry} placement="lower" />}</div>

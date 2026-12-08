@@ -1,3 +1,4 @@
+import reviewedRecipes from './reviewed-herbal-recipes.json';
 import expandedRecipes from './expanded-herbal-recipes.json';
 
 export type PreparationCategory = 'caje' | 'koupele' | 'masti' | 'oleje' | 'octy' | 'obklady' | 'kuchyne' | 'sirupy' | 'koreni' | 'pomazanky' | 'zalivky' | 'pecivo' | 'dzemy' | 'domacnost';
@@ -9,10 +10,13 @@ export interface HerbalPreparation {
   description: string;
   ingredients: string[];
   steps: string[];
-  prepMinutes: number;
+  prepMinutes?: number;
+  timing?: string;
+  use?: string[];
+  edible?: boolean;
   restMinutes?: number;
-  yield: string;
-  storage: string;
+  yield?: string;
+  storage?: string;
   safety: string[];
   tags: string[];
   featured?: boolean;
@@ -44,14 +48,14 @@ export const preparationCategories: Record<PreparationCategory, {
   masti: {
     title: 'Bylinné masti a balzámy',
     shortTitle: 'Masti a balzámy',
-    description: 'Zevní přípravky z olejových macerátů, vosku a šetrných bylin v malých domácích dávkách.',
+    description: 'Rubrika pro domácí péči o pokožku. U každé receptury posuzujeme složení, účel a podmínky uchování.',
     path: '/bylinne-masti-a-balzamy/',
     art: 'mast',
   },
   oleje: {
     title: 'Bylinné oleje a maceráty',
     shortTitle: 'Oleje a maceráty',
-    description: 'Olejové výluhy ze spolehlivě usušených bylin pro následnou výrobu balzámů a zevní péči.',
+    description: 'Každý návod uvádí, zda se hotový olej používá v kuchyni, nebo při zevní péči.',
     path: '/bylinne-oleje-a-maceraty/',
     art: 'olej',
   },
@@ -63,9 +67,9 @@ export const preparationCategories: Record<PreparationCategory, {
     art: 'sirup',
   },
   obklady: {
-    title: 'Obklady, kloktadla a bylinná pára',
+    title: 'Bylinné obklady a kloktadla',
     shortTitle: 'Obklady a kloktadla',
-    description: 'Krátkodobé zevní postupy z čerstvě připravených nálevů včetně ochrany před opařením a podrážděním.',
+    description: 'Rubrika pro obklady a kloktadla s doloženým způsobem použití.',
     path: '/bylinne-obklady-a-kloktadla/',
     art: 'zdravi',
   },
@@ -82,14 +86,14 @@ export const preparationCategories: Record<PreparationCategory, {
   zalivky: {"title":"Bylinkové omáčky a zálivky","shortTitle":"Omáčky a zálivky","description":"Studené dresinky a omáčky k salátům, zelenině a přílohám, určené k čerstvému použití.","path":"/bylinkove-omacky-a-zalivky/","art":"olej"},
   pecivo: {"title":"Bylinkové pečivo a sladkosti","shortTitle":"Pečivo a sladkosti","description":"Slané krekry, sušenky a další domácí pečené výrobky s aromatickými bylinkami.","path":"/bylinkove-pecivo-a-sladkosti/","art":"bylinky"},
   dzemy: {"title":"Ovocné džemy a pomazánky s bylinkami","shortTitle":"Džemy a ovocné pomazánky","description":"Malé ovocné dávky s bylinkami pro okamžitou spotřebu nebo lednici. Nejde o recepty pro skladování ve spíži.","path":"/bylinkove-dzemy-a-ovocne-pomazanky/","art":"sirup"},
-  domacnost: {"title":"Voňavé bylinné výrobky pro domácnost","shortTitle":"Vonné výrobky","description":"Vonné sáčky, suché potpourri a dekorace z usušených bylin bez koncentrovaných silic a bez spalování.","path":"/bylinne-vyrobky-pro-domacnost/","art":"bylinky"},
+  domacnost: {"title":"Voňavé bylinné výrobky pro domácnost","shortTitle":"Vonné výrobky","description":"Vonné sáčky a přírodní dekorace ze zahradních bylin do skříně, na látku i na papír.","path":"/bylinne-vyrobky-pro-domacnost/","art":"bylinky"},
 };
 
 const teaSafety = ['Začněte jedním šálkem a nemíchejte mnoho druhů najednou.', 'V těhotenství, při kojení, u dětí a při užívání léků ověřte vhodnost konkrétních bylin.'];
 const externalSafety = ['Pouze k zevnímu použití.', 'Nejprve vyzkoušejte na malé ploše kůže a nepoužívejte na hluboké, infikované nebo silně podrážděné rány.'];
 const honeySafety = ['Med se nepodává dětem mladším 12 měsíců.', 'Kyselé směsi mohou dráždit žaludek a zubní sklovinu; používejte je ředěné a v malém množství.'];
 
-export const herbalPreparations: HerbalPreparation[] = [
+const legacyPreparations: HerbalPreparation[] = [
   {
     slug: 'medunkovy-caj-pro-klidny-vecer', title: 'Meduňkový čaj pro klidný večer', category: 'caje',
     description: 'Jemný jednodruhový nálev z meduňky s krátkým louhováním, aby si zachoval svěží vůni.',
@@ -434,6 +438,25 @@ export const herbalPreparations: HerbalPreparation[] = [
   },
   ...(expandedRecipes as HerbalPreparation[]),
 ];
+
+// Only reviewed entries can supply a public recipe, including search and structured data.
+export type ReviewedPreparation = HerbalPreparation & { use: string[]; edible: boolean };
+export const herbalPreparations = reviewedRecipes as ReviewedPreparation[];
+const reviewedSlugs = new Set(herbalPreparations.map((recipe) => recipe.slug));
+export const archivedPreparations = legacyPreparations
+  .filter((recipe) => !reviewedSlugs.has(recipe.slug))
+  .map(({ slug, title, category }) => ({ slug, title, category }));
+
+export const preparationIllustrations = [...herbalPreparations, ...archivedPreparations];
+
+export function categoryImage(category: PreparationCategory) {
+  const first = preparationIllustrations.find((item) => item.category === category);
+  return first ? `/obrazky/recepty-sceny/${first.slug}.svg` : '/obrazky/bylinne-pripravky-hero.svg';
+}
+
+export function recipeCountLabel(count: number) {
+  return `${count} ${count === 1 ? 'návod' : count >= 2 && count <= 4 ? 'návody' : 'návodů'}`;
+}
 
 export function preparationsByCategory(category: PreparationCategory) {
   return herbalPreparations.filter((recipe) => recipe.category === category);
