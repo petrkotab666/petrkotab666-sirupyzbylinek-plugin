@@ -1,5 +1,5 @@
 {
-  "auditDate": "2026-12-07",
+  "auditDate": "2026-12-08",
   "criteria": "Redakční kontrola vykreslených článků: nedostatečný obsah, chybějící suroviny nebo postup, neověřené generické fermentační návody. Dočasné stažení je redakční rozhodnutí, nikoli minimální počet slov požadovaný Googlem.",
   "archivedPaths": [
     "/12-faktu-morsky-kolagen-inca-collagen/",
@@ -26,7 +26,6 @@
     "/bezova-fermentovana-limonada/",
     "/bezova-limonada-ze-sirupu/",
     "/bezovy-sirup-za-studena/",
-    "/bezovy-sirup/",
     "/borovicova-tinktura-na-kasel-a-klouby/",
     "/borovicovy-sirup-pro-zvirata-na-kasel/",
     "/borovicovy-sirup/",
@@ -111,9 +110,7 @@
     "/jak-na-water-kefir/",
     "/jak-pouzivat-cerstve-bylinky-v-kuchyni/",
     "/jak-pripravit-domaci-bylinkovy-ledovy-caj/",
-    "/jak-susit-lipovy-kvet/",
     "/jak-zalozit-bylinkovy-zahon/",
-    "/jake-bylinky-pestovat-doma/",
     "/jarni-linani-u-psa-jak-ho-zvladnout-prirozene-a-bez-stresu/",
     "/jarni-ocista-u-psu-a-kocek/",
     "/jedlovy-sirup-balzam-na-prudusky-a-plice/",
@@ -205,7 +202,6 @@
     "/mucenkovy-sirup-spanek-uzkost/",
     "/natrznikova-tinktura-na-strevni-potize/",
     "/nealko-bylinkove-koktejly/",
-    "/nebezpecne-byliny-pro-psy-a-kocky/",
     "/nejlepsi-bylinky-do-domacich-limonad/",
     "/nejlepsi-bylinky-na-spanek-a-uklidneni-prirodni-pomoc-pri-nespavosti-a-stresu/",
     "/nejlepsi-bylinky-pro-relaxaci/",
@@ -382,22 +378,29 @@
     "/vlastovicnikovy-sirup-ocista-metabolismus/"
   ],
   "rewrittenPaths": [
+    "/bezovy-sirup/",
     "/boruvkova-limonada/",
     "/boruvkovy-sirup-recept-na-zrak-a-traveni/",
     "/bylinkovy-kout-na-balkone-nebo-terase/",
     "/bylinky-pro-zacatecniky/",
+    "/bylinky-v-zime-na-parapetu/",
     "/co-sbirat-v-cervnu/",
+    "/jablecno-skoricova-limonada/",
     "/jahodova-limonada/",
     "/jahodovy-sirup-recept-na-osvezeni/",
     "/jak-na-limonady-ze-sirupu/",
     "/jak-skladovat-susene-bylinky/",
     "/jak-spravne-susit-bylinky/",
+    "/jak-susit-lipovy-kvet/",
+    "/jake-bylinky-pestovat-doma/",
     "/malinova-limonada/",
     "/matovy-sirup-recept/",
     "/medunkovy-sirup/",
     "/melounova-limonada/",
+    "/nebezpecne-byliny-pro-psy-a-kocky/",
     "/nejcastejsi-chyby-pri-pestovani-bylinek/",
     "/okurkova-limonada/",
+    "/vanocni-bylinkova-spizirna/",
     "/zazvorovy-sirup-s-citronem/"
   ]
 }

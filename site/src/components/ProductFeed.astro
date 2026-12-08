@@ -44,6 +44,17 @@ const keywordMap: Record<string, string[]> = {
 };
 
 const keywords = keywordMap[topic] || keywordMap.bylinky;
+const focusedPartners: Record<string, Array<{title:string; text:string; id:string}>> = {
+  napoje: [{title:'Barman.cz',text:'Džbány, sklenice a příslušenství k podávání.',id:'6caa871c'},{title:'ZavařovacíSklo.cz',text:'Lahve a sklenice pro domácí výrobu.',id:'4f262bbb'}],
+  recepty: [{title:'Pottenpannen.cz',text:'Kuchyňské nádobí a pomůcky.',id:'ef1622c3'},{title:'Concept.cz',text:'Kuchyňské spotřebiče a sušičky.',id:'b23975b5'}],
+  zavarovani: [{title:'ZavařovacíSklo.cz',text:'Sklenice, lahve a víčka.',id:'4f262bbb'},{title:'Pottenpannen.cz',text:'Nádobí pro domácí zpracování.',id:'ef1622c3'}],
+  pestovani: [{title:'Hnojík.cz',text:'Péče o půdu a pěstování.',id:'1da58c10'},{title:'Dobré-knihy.cz',text:'Zahradnické příručky a atlasy.',id:'1ec2df65'}],
+  sber: [{title:'Dobré-knihy.cz',text:'Atlasy rostlin a praktické příručky.',id:'1ec2df65'},{title:'Bylík.cz',text:'Sušené bylinky a koření.',id:'fc69bdf3'}],
+  repelenty: [{title:'Dobré-knihy.cz',text:'Příručky pro pobyt v přírodě.',id:'1ec2df65'}],
+  krasa: [{title:'Green Idea',text:'Kosmetika a produkty pro zevní péči.',id:'574c29b8'}]
+};
+const relatedPartners = entry ? (focusedPartners[topic] || []) : [];
+
 const selected = (topic === 'zvirata' ? [] : products)
   .map((product) => {
     const haystack = (product.search || `${product.title} ${product.brand || ''} ${product.category || ''}`).toLowerCase();
@@ -55,15 +66,19 @@ const selected = (topic === 'zvirata' ? [] : products)
   .slice(0, limit)
   .map((item) => item.product);
 ---
-<section class="product-feed" aria-label="Doporučené produkty z partnerského feedu">
+<section class="product-feed" aria-label="Doporučené partnerské produkty a obchody">
   <div class="ad-heading">
-    <span>Reklama · produktový feed</span>
+    <span>Reklama · partnerské nabídky</span>
     <strong>{heading}</strong>
   </div>
   {topic === 'zvirata' ? (
     <div class="context-ad-grid">
       <a class="context-ad-card" href="https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=e26bf9fd" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="context-ad-copy"><strong>Bezedná miska</strong><small>Chovatelské potřeby a krmiva</small></span><span class="context-ad-cta">Prohlédnout nabídku →</span></a>
       <a class="context-ad-card" href="https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=ce2e382f" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="context-ad-copy"><strong>PetExpert</strong><small>Pojištění veterinární péče</small></span><span class="context-ad-cta">Prohlédnout nabídku →</span></a>
+    </div>
+  ) : relatedPartners.length > 0 ? (
+    <div class="context-ad-grid">
+      {relatedPartners.slice(0, limit).map((partner) => <a class="context-ad-card" href={`https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=${partner.id}`} target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="context-ad-copy"><strong>{partner.title}</strong><small>{partner.text}</small></span><span class="context-ad-cta">Prohlédnout nabídku →</span></a>)}
     </div>
   ) : selected.length > 0 ? (
     <div class="product-feed-grid">
