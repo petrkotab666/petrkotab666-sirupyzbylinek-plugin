@@ -1,66 +1,72 @@
 {
   "schema": 1,
-  "version": "20261208-ledovka-1139-region-v4",
+  "version": "20261208-ledovka-1643-bezpecnost-v5",
   "files": [],
   "patches": [
     {
       "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "<div class=\"alert\" id=\"aktualizace-20261208-1110\">",
-      "new": "<div class=\"alert\" id=\"aktualizace-20261208-1139\"><strong>AKTUALIZACE 8. prosince 2026 v 11:39 – nové nehody a obnovený průjezd Novou kolonií</strong><p>Podle zprávy e-Chomutovsko.cz z 11:20 policie potvrdila, že <strong>Nová kolonie v Kadani je po střetu dvou aut opět průjezdná a ošetřená posypem.</strong> Další kolize byly popsány v ulicích Strmá, Klášterecká, Vrchlického a na Královském vrchu; ze Zeyerovy ulice přišlo upozornění na ledovku.</p><p><strong>Klášterec nad Ohří:</strong> v 10:20 byla nahlášena havárie nákladního vozidla, které skončilo na boku mimo silnici. Podle policejního mluvčího bez zranění; vozovka byla zledovatělá a silničáři zajišťovali vyproštění. Ve Spořicích se střetl automobil s traktorem.</p><p><strong>Vernéřov:</strong> v 10:17 nahlásil nehodu automatický systém eCall. Podle mluvčí hasičů byl zásah brzy ukončen. Uvedené hodiny jsou časy oznámení, nikoli nutně okamžiky nehod. U ostatních kolizí nejsou zranění potvrzena; možné překryvy s dřívějšími hlášeními zatím nevylučujeme.</p><p><a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://www.e-chomutovsko.cz/zpravy/kadan/106374-ledovka-paralyzuje-dopravu-na-chomutovsku-nejvice-nehod-hlasi-kadan\" target=\"_blank\" rel=\"noopener\">Zdroj: e-Chomutovsko.cz, 8. 12. v 11:20 – vyjádření policie a hasičů</a>. <a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://vystrahy-cr.chmi.cz/\" target=\"_blank\" rel=\"noopener\">Výstrahy ČHMÚ</a>.</p></div>\n<div class=\"alert\" id=\"aktualizace-20261208-1110\">",
+      "old": "<section id=\"aktualne-ledovka\">",
+      "new": "<section id=\"aktualne-ledovka\">\n<div class=\"alert\" id=\"aktualizace-20261208-1643\"><strong>AKTUALIZACE 8. prosince 2026 v 16:43 – nebezpečný led také na vodních plochách</strong><p>Povodí Ohře důrazně nedoporučuje vstup na zamrzlé rybníky a nádrže v Ústeckém kraji. Podle vyjádření mluvčí podniku Dany Zikešové pro ČTK, zveřejněného ve 13:29, není led všude stejně silný. Na velkých nádržích jeho celistvost narušuje také kolísání hladiny. Podnik zatím tloušťku ledu neměří a policie v této sezoně s měřením ještě nezačala. Ani pro vodní plochy na Kadaňsku nemáme potvrzenou bezpečnou tloušťku ledu. Na led proto nevstupujte.</p><p><strong>Silnice a chodníky:</strong> podle dostupného bulletinu ČHMÚ platí výstraha před kluzkými povrchy do středy 9. prosince 00:00. Ranní krajská předpověď pro noc počítá s teplotami −1 až +2 °C a místy se sněžením na západě a jihozápadě kraje, v nižších polohách také s deštěm se sněhem. Bezpečnou schůdnost všech chodníků v Kadani zatím nelze potvrdit.</p><p><strong>Na středu 9. prosince:</strong> krajský krizový portál uvádí plánovanou údržbu silnice I/7 mezi Horou Svatého Šebestiána (Pohraniční) a Křimovem, km 97–89, od 7:00 do 17:00. Omezení pravého pruhu, jeden pruh průjezdný. Nejde o potvrzený následek ledovky.</p><p><a href=\"https://www.metro.cz/kraje/ustecky-kraj/led-v-usteckem-kraji-uz-nekde-vznikl-povodi-ohre-ale-varuje-pred-vstupem.A261208_150041_metro-usti-zpravy_air\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline;font-weight:bold\">Zdroj: ČTK / Metro.cz, vyjádření Povodí Ohře z 8. prosince</a> · <a href=\"https://www.mpocasi.cz/predpoved-pocasi/ustecky-kraj/\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline;font-weight:bold\">Předpověď ČHMÚ pro Ústecký kraj</a> · <a href=\"https://pkr.kr-ustecky.cz/pkr/dopravni-situace/\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline;font-weight:bold\">Krajský přehled dopravních omezení</a>.</p></div>",
       "count": 1
     },
     {
       "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "Ledovka na Kadaňsku: dvě ranní nehody v Kadani, tři v Chomutově a hlášení nehody v Klášterci. Kluzké chodníky ohrožují chodce. Výstraha platí do půlnoci.",
-      "new": "Ledovka na Kadaňsku: další nehody v Kadani, Nová kolonie opět průjezdná po posypu, v Klášterci havaroval nákladní vůz. Výstraha platí do půlnoci.",
+      "old": "Ledovka na Kadaňsku: další nehody v Kadani, Nová kolonie opět průjezdná po posypu, v Klášterci havaroval nákladní vůz. Výstraha platí do půlnoci.",
+      "new": "Ledovka na Kadaňsku: výstraha platí do půlnoci, Povodí Ohře varuje před vstupem na zamrzlé vodní plochy. Večer a v noci nadále opatrně.",
       "count": 4
     },
     {
       "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "AKTUALIZOVÁNO 11:10",
-      "new": "AKTUALIZOVÁNO 11:39",
+      "old": "AKTUALIZOVÁNO 11:39",
+      "new": "AKTUALIZOVÁNO 16:43",
       "count": 1
     },
     {
       "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "2026-12-08T11:10:00+01:00",
-      "new": "2026-12-08T11:39:00+01:00",
+      "old": "2026-12-08T11:39:00+01:00",
+      "new": "2026-12-08T16:43:00+01:00",
       "count": 2
     },
     {
       "path": "index.html",
-      "old": "Ledovka na Kadaňsku: dvě ranní nehody v Kadani, tři v Chomutově a hlášení nehody v Klášterci. Kluzké chodníky ohrožují chodce. Výstraha platí do půlnoci.",
-      "new": "Ledovka na Kadaňsku: další nehody v Kadani, Nová kolonie opět průjezdná po posypu, v Klášterci havaroval nákladní vůz. Výstraha platí do půlnoci.",
+      "old": "Ledovka na Kadaňsku: další nehody v Kadani, Nová kolonie opět průjezdná po posypu, v Klášterci havaroval nákladní vůz. Výstraha platí do půlnoci.",
+      "new": "Ledovka na Kadaňsku: výstraha platí do půlnoci, Povodí Ohře varuje před vstupem na zamrzlé vodní plochy. Večer a v noci nadále opatrně.",
       "count": 1
     },
     {
       "path": "index.html",
-      "old": "AKTUALIZOVÁNO 11:10",
-      "new": "AKTUALIZOVÁNO 11:39",
+      "old": "AKTUALIZOVÁNO 11:39",
+      "new": "AKTUALIZOVÁNO 16:43",
       "count": 2
     },
     {
       "path": "clanky/index.html",
-      "old": "Ledovka na Kadaňsku: dvě ranní nehody v Kadani, tři v Chomutově a hlášení nehody v Klášterci. Kluzké chodníky ohrožují chodce. Výstraha platí do půlnoci.",
-      "new": "Ledovka na Kadaňsku: další nehody v Kadani, Nová kolonie opět průjezdná po posypu, v Klášterci havaroval nákladní vůz. Výstraha platí do půlnoci.",
+      "old": "Ledovka na Kadaňsku: další nehody v Kadani, Nová kolonie opět průjezdná po posypu, v Klášterci havaroval nákladní vůz. Výstraha platí do půlnoci.",
+      "new": "Ledovka na Kadaňsku: výstraha platí do půlnoci, Povodí Ohře varuje před vstupem na zamrzlé vodní plochy. Večer a v noci nadále opatrně.",
       "count": 1
     },
     {
       "path": "clanky/index.html",
-      "old": "AKTUALIZOVÁNO 11:10",
-      "new": "AKTUALIZOVÁNO 11:39",
+      "old": "AKTUALIZOVÁNO 11:39",
+      "new": "AKTUALIZOVÁNO 16:43",
       "count": 1
     },
     {
       "path": "rss.xml",
-      "old": "Ledovka na Kadaňsku: dvě ranní nehody v Kadani, tři v Chomutově a hlášení nehody v Klášterci. Kluzké chodníky ohrožují chodce. Výstraha platí do půlnoci.",
-      "new": "Ledovka na Kadaňsku: další nehody v Kadani, Nová kolonie opět průjezdná po posypu, v Klášterci havaroval nákladní vůz. Výstraha platí do půlnoci.",
+      "old": "Ledovka na Kadaňsku: další nehody v Kadani, Nová kolonie opět průjezdná po posypu, v Klášterci havaroval nákladní vůz. Výstraha platí do půlnoci.",
+      "new": "Ledovka na Kadaňsku: výstraha platí do půlnoci, Povodí Ohře varuje před vstupem na zamrzlé vodní plochy. Večer a v noci nadále opatrně.",
+      "count": 1
+    },
+    {
+      "path": "rss.xml",
+      "old": "<lastBuildDate>Tue, 08 Dec 2026 10:00:00 +0100</lastBuildDate>",
+      "new": "<lastBuildDate>Tue, 08 Dec 2026 16:43:00 +0100</lastBuildDate>",
       "count": 1
     },
     {
       "path": "sitemap.xml",
-      "old": "<loc>https://nasekadan.cz/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html</loc><lastmod>2026-12-08T11:10:00+01:00</lastmod>",
-      "new": "<loc>https://nasekadan.cz/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html</loc><lastmod>2026-12-08T11:39:00+01:00</lastmod>",
+      "old": "<loc>https://nasekadan.cz/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html</loc><lastmod>2026-12-08T11:39:00+01:00</lastmod>",
+      "new": "<loc>https://nasekadan.cz/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html</loc><lastmod>2026-12-08T16:43:00+01:00</lastmod>",
       "count": 1
     }
   ]
