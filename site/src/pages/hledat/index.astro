@@ -1,13 +1,15 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getPublishedArticles, cleanDescription, topicLabel } from '../../lib/articles';
+import { herbalPreparations, preparationCategories, preparationPath } from '../../data/herbal-preparations';
 const articles = await getPublishedArticles();
-const entries = articles.map((entry) => ({
+const entries = [...herbalPreparations.map(recipe=>({title:recipe.title,path:preparationPath(recipe),category:preparationCategories[recipe.category].title,description:recipe.description,keywords:[...recipe.tags,...recipe.ingredients].join(' '),kind:'Recept'})), ...articles.map((entry) => ({
   title: entry.data.title,
   path: entry.data.path,
   category: topicLabel(entry),
   description: cleanDescription(entry.data.description, entry.body),
-}));
+  keywords:'',kind:'Článek',
+}))];
 const categories = [...new Set(entries.map(entry => entry.category))].sort((a,b) => a.localeCompare(b,'cs'));
 ---
 <BaseLayout title="Hledat recepty a články | Sirupy z bylinek" description="Najděte recepty na domácí sirupy, články o sběru, pěstování, zpracování a bezpečném používání bylinek." noindex={true}>
@@ -22,15 +24,15 @@ const categories = [...new Set(entries.map(entry => entry.category))].sort((a,b)
       <div><label for="article-search-category">Téma</label><select id="article-search-category" name="tema"><option value="">Všechna témata</option>{categories.map(category => <option value={category}>{category}</option>)}</select></div>
       <button type="submit">Vyhledat</button>
     </form>
-    <p id="article-search-count" aria-live="polite">{entries.length} článků</p>
+    <p id="article-search-count" aria-live="polite">{entries.length} výsledků</p>
     <noscript><p>Bez JavaScriptu jsou níže dostupné všechny články. V prohlížeči můžete použít hledání na stránce.</p></noscript>
     <div id="article-search-empty" hidden><h2>Nic jsme nenašli</h2><p>Zkuste kratší výraz nebo jiné téma.</p><button id="article-search-reset" type="button">Zobrazit všechny články</button></div>
     <div class="editorial-search-results" id="article-search-results">
-      {entries.map(entry => <article data-category={entry.category} data-search={entry.title+' '+entry.category+' '+entry.description}>
+      {entries.map(entry => <article data-category={entry.category} data-search={entry.title+' '+entry.category+' '+entry.description+' '+entry.keywords}>
         <span class="editorial-kicker">{entry.category}</span>
         <h2><a href={entry.path}>{entry.title}</a></h2>
         <p>{entry.description}</p>
-        <a class="editorial-more" href={entry.path}>Číst článek →</a>
+        <a class="editorial-more" href={entry.path}>{entry.kind === 'Recept' ? 'Otevřít recept' : 'Číst článek'} →</a>
       </article>)}
     </div>
   </section>
@@ -56,7 +58,7 @@ const categories = [...new Set(entries.map(entry => entry.category))].sort((a,b)
         row.hidden = !matches;
         if (matches) visible++;
       });
-      count.textContent = visible + (visible === 1 ? ' článek' : visible >= 2 && visible <= 4 ? ' články' : ' článků');
+      count.textContent = visible + (visible === 1 ? ' výsledek' : visible >= 2 && visible <= 4 ? ' výsledky' : ' výsledků');
       empty.hidden = visible !== 0;
     };
     const sync = () => {

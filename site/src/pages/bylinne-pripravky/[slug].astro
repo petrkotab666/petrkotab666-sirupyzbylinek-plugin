@@ -23,7 +23,8 @@ const related = herbalPreparations.filter((item) => item.category === recipe.cat
 const totalMinutes = recipe.prepMinutes + (recipe.restMinutes || 0);
 const duration = (minutes: number) => `PT${Math.max(1, minutes)}M`;
 const canonical = preparationPath(recipe);
-const schema = {
+const edible = ['caje','kuchyne','octy','sirupy','koreni','pomazanky','zalivky','pecivo','dzemy'].includes(recipe.category) && recipe.slug !== 'koprivovy-ocet-na-vlasy';
+const schema = edible ? {
   '@context': 'https://schema.org',
   '@type': 'Recipe',
   name: recipe.title,
@@ -38,7 +39,7 @@ const schema = {
   recipeInstructions: recipe.steps.map((step, index) => ({ '@type': 'HowToStep', position: index + 1, text: step })),
   keywords: recipe.tags.join(', '),
   author: { '@type': 'Organization', name: 'Sirupy z bylinek' },
-};
+} : { '@context':'https://schema.org','@type':'HowTo',name:recipe.title,description:recipe.description,image:new URL(heroImage,Astro.site||Astro.url.origin).href,totalTime:duration(totalMinutes),supply:recipe.ingredients.map(name=>({'@type':'HowToSupply',name})),step:recipe.steps.map((text,index)=>({'@type':'HowToStep',position:index+1,text})) };
 const breadcrumb = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -58,12 +59,12 @@ const breadcrumb = {
   type="article"
   structuredData={[schema, breadcrumb]}
 >
-  <article class="recipe-detail" data-recipe-page>
+  <article class="recipe-detail" data-recipe-page data-recipe-kind={edible ? "food" : "nonfood"}>
     <header class="recipe-hero">
       <div class="recipe-hero-copy">
         <a class="recipe-category-link" href={category.path}>{category.title}</a>
         <h1>{recipe.title}</h1>
-        <p>{recipe.description}</p>
+        <p>{recipe.description}</p><p><a href="/o-projektu/">Redakce Sirupy z bylinek</a> · {edible ? "Kuchyňský recept" : "Nepotravinářský návod"}</p>
         <dl class="recipe-facts">
           <div><dt>Příprava</dt><dd>{recipe.prepMinutes} minut</dd></div>
           {recipe.restMinutes && <div><dt>Odležení</dt><dd>{Math.round(recipe.restMinutes / 60)} hodin</dd></div>}
@@ -73,7 +74,6 @@ const breadcrumb = {
       <img src={heroImage} alt={`Tematická ilustrace k receptu ${recipe.title}`} width="1200" height="675" loading="eager" fetchpriority="high" />
     </header>
 
-    <ContextAds topic="recepty" heading={`Vybavení pro recept: ${recipe.title}`} />
 
     <div class="recipe-columns">
       <section class="recipe-panel" aria-labelledby="ingredients-title">
@@ -95,10 +95,14 @@ const breadcrumb = {
 
     <aside class="recipe-method-note">
       <strong>Domácí recept není léčivý přípravek</strong>
-      <p>Postup je určen pro běžné kuchyňské nebo zevní domácí použití. Neřeší diagnózu ani nenahrazuje doporučení lékaře, lékárníka nebo veterináře.</p>
+      <p>Postup je určen pro {edible ? 'běžné kuchyňské použití' : recipe.category === 'domacnost' ? 'dekorativní použití v domácnosti; není k jídlu' : 'běžné zevní domácí použití; není k jídlu'}. Neřeší diagnózu ani nenahrazuje doporučení lékaře, lékárníka nebo veterináře.</p>
     </aside>
 
-    <ProductFeed topic="recepty" heading="Suroviny, sklenice a pomůcky pro domácí výrobu" />
+    {recipe.tip && <section class="recipe-panel" style="margin:1.5rem 0"><h2>Praktický tip</h2><p>{recipe.tip}</p></section>}
+    {recipe.sources?.length && <section class="recipe-panel" style="margin:1.5rem 0"><h2>Zdroje a poznámka k receptu</h2><p>Jde o redakční návrh domácí přípravy, nikoli laboratorně nebo prakticky testovaný recept. Uvedené zdroje dokládají použití surovin a obecné zásady bezpečného zpracování.</p><ul>{recipe.sources.map(source=><li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></li>)}</ul></section>}
+    <p><a href="/recepty-podle-bylinek/">Další výrobky podle konkrétní bylinky →</a></p>
+    <ContextAds topic={edible ? "recepty" : recipe.category === "domacnost" ? "bylinky" : "krasa"} heading={`Pomůcky a suroviny: ${category.shortTitle}`} />
+    <ProductFeed topic={edible ? "recepty" : recipe.category === "domacnost" ? "bylinky" : "krasa"} limit={2} heading="Nabídky našich partnerů" />
 
     {related.length > 0 && (
       <section class="related-preparations">

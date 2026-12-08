@@ -1,0 +1,910 @@
+[
+  {
+    "slug": "bazalkovy-sirup-s-citronem",
+    "title": "Bazalkový sirup s citronem",
+    "category": "sirupy",
+    "description": "Svěží kuchyňský sirup z bazalky pravé (Ocimum basilicum). Hodí se k jahodám a do perlivé vody, s kratším louhováním pro zachování jemné vůně.",
+    "ingredients": [
+      "25 g čerstvých listů kuchyňské bazalky",
+      "250 ml vody",
+      "180 g cukru",
+      "20 ml citronové šťávy"
+    ],
+    "steps": [
+      "Listy opláchněte, osušte a odstraňte poškozené části; vyhněte se hrubým stonkům.",
+      "V hrnci rozpusťte cukr ve vodě za mírného zahřívání, potom hrnec odstavte.",
+      "Do horkého, již nevařícího základu vložte bazalku a nechte pod pokličkou 8–10 minut.",
+      "Přeceďte přes jemné sítko, přidejte citronovou šťávu a rychle ochlaďte. Přelijte do čisté lahve."
+    ],
+    "prepMinutes": 20,
+    "yield": "přibližně 350 ml",
+    "storage": "Rychle zchlaďte a uložte do čisté uzavřené nádoby v lednici při nejvýše 4 °C. Připravte jen malé množství k brzké spotřebě, nejlépe do 2–3 dnů; nejde o ověřený konzervační postup. Přebytek lze zmrazit.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Nejde o sirup pro skladování při pokojové teplotě."
+    ],
+    "tags": [
+      "bazalka",
+      "sirup",
+      "citron"
+    ],
+    "tip": "Na jednu sklenici nejdříve použijte 15 ml sirupu a 200 ml studené vody. Bazalka je výrazná; když necháte listy dlouho vařit, vůně může ztěžknout a chuť zhořknout. Pro ovocnou verzi přidejte čerstvou jahodu až při servírování.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "sirup-z-citronove-travy",
+    "title": "Sirup z citronové trávy",
+    "category": "sirupy",
+    "description": "Citronová tráva (Cymbopogon citratus) dodává čistou citrusovou vůni. Používáme měkkou spodní část stonku, kterou po louhování odstraníme.",
+    "ingredients": [
+      "1 potravinářský stonek citronové trávy (asi 20 g očištěné části)",
+      "300 ml vody",
+      "200 g cukru",
+      "10 ml citronové šťávy"
+    ],
+    "steps": [
+      "Stonek omyjte, odstraňte tvrdé vnější vrstvy a spodní světlou část nakrájejte na kousky.",
+      "Kousky lehce rozmáčkněte plochou nože, zalijte vodou a mírně povařte asi 5 minut.",
+      "Odstavte, zakryjte na 5 minut, potom tekutinu pečlivě přeceďte. Vlákna stonku v nápoji nenechávejte.",
+      "Do výluhu vmíchejte cukr, krátce zahřejte do rozpuštění a po odstavení přidejte citron. Rychle zchlaďte."
+    ],
+    "prepMinutes": 25,
+    "yield": "asi 400 ml",
+    "storage": "Rychle zchlaďte a uložte do čisté uzavřené nádoby v lednici při nejvýše 4 °C. Připravte jen malé množství k brzké spotřebě, nejlépe do 2–3 dnů; nejde o ověřený konzervační postup. Přebytek lze zmrazit.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Citronovou trávu nezaměňujte s esenciálním olejem ani s okrasnými druhy trav."
+    ],
+    "tags": [
+      "citronová tráva",
+      "sirup",
+      "citron"
+    ],
+    "tip": "Citronová tráva dobře doplní mango nebo limetku. Pro jemnou limonádu zkuste nejprve jednu lžíci do 250 ml vody. Stonek po přípravě nejezte, je vláknitý.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      },
+      {
+        "label": "Illinois Extension – citronová tráva v kuchyni",
+        "url": "https://extension.illinois.edu/herbs/lemon-grass"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "sirup-z-citronove-verbeny",
+    "title": "Sirup z citronové verbeny",
+    "category": "sirupy",
+    "description": "Vonné listy citronové verbeny (Aloysia citrodora), také aloisie citronová, se hodí k aromatizaci nápojů. Použijte rostlinu určenou pro kuchyň, nikoli jiný druh sporýše.",
+    "ingredients": [
+      "8–10 čerstvých listů citronové verbeny",
+      "250 ml vody",
+      "150 g cukru",
+      "1 lžička citronové šťávy"
+    ],
+    "steps": [
+      "Listy omyjte a jemně promněte mezi prsty. Cukr rozpusťte ve vodě v malém hrnci.",
+      "Po odstavení přidejte listy, zakryjte a nechte 5–7 minut louhovat. Ochutnejte malou zchladlou kapku.",
+      "Listy vyjměte jemným sítkem, přimíchejte citronovou šťávu a sirup rychle ochlaďte.",
+      "Přelijte do čisté nádoby, označte datem přípravy a uložte v lednici."
+    ],
+    "prepMinutes": 18,
+    "yield": "asi 320 ml",
+    "storage": "Rychle zchlaďte a uložte do čisté uzavřené nádoby v lednici při nejvýše 4 °C. Připravte jen malé množství k brzké spotřebě, nejlépe do 2–3 dnů; nejde o ověřený konzervační postup. Přebytek lze zmrazit.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Nepřipravujte koncentrované léčebné výtažky a nepoužívejte éterický olej."
+    ],
+    "tags": [
+      "citronová verbena",
+      "aloisie",
+      "sirup"
+    ],
+    "tip": "Verbena má často výraznější citrusovou vůni než meduňka. Pokud se vám zdá příliš silná, zřeďte sirup až ve sklenici; příště použijte méně listů. Vhodná je i lžička do čerstvého ovocného salátu.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      },
+      {
+        "label": "Herb Society of America – kulinární využití citronové verbeny",
+        "url": "https://www.herbsocietypioneer.org/aloysia-citriodora/"
+      }
+    ]
+  },
+  {
+    "slug": "estragonova-korenici-smes",
+    "title": "Estragonová kořenicí směs k bramborám",
+    "category": "koreni",
+    "description": "Francouzský estragon (Artemisia dracunculus) má anýzové aroma. Směs bez přidané soli dodá chuť pečené zelenině a bramborám.",
+    "ingredients": [
+      "2 lžičky sušeného estragonu",
+      "2 lžičky sušené petrželové natě",
+      "1 lžička sušené pažitky",
+      "½ lžičky mletého černého pepře"
+    ],
+    "steps": [
+      "Připravte suchou misku, lžičku a kořenku. Ověřte, že všechny byliny jsou zcela suché.",
+      "Estragon a petržel krátce rozdrobte prsty, přidejte pažitku a pepř.",
+      "Promíchejte, část přesuňte do čisté kořenky a označte datem i názvem.",
+      "Při pečení přidejte směs až ke konci, aby jemné listy nepřipálily."
+    ],
+    "prepMinutes": 7,
+    "yield": "asi 6 lžiček",
+    "storage": "Uložte do suché těsnící kořenky, označte datem a chraňte před světlem a párou ze sporáku. Spotřebujte podle vůně a trvanlivosti původních surovin; při vlhkosti, zatuchnutí či plísni směs vyřaďte.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Estragon používejte jen jako běžné kuchyňské koření, nikoli jako koncentrovaný výtažek."
+    ],
+    "tags": [
+      "estragon",
+      "petržel",
+      "pažitka",
+      "koření"
+    ],
+    "tip": "Začněte půl lžičkou na porci brambor. Směs můžete před podáváním rozmíchat v jogurtu. Sůl přidávejte samostatně, takže ji lze snadno přizpůsobit stravě.",
+    "sources": [
+      {
+        "label": "National Center for Home Food Preservation – sušení bylin",
+        "url": "https://nchfp.uga.edu/how/dry/herbs-specialty-foods/herbs/"
+      },
+      {
+        "label": "University of Minnesota Extension – kuchyňské bylinky a jejich využití",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "korenici-smes-se-saturejkou",
+    "title": "Saturejková směs k luštěninám",
+    "category": "koreni",
+    "description": "Suchá směs se saturejkou zahradní (Satureja hortensis), majoránkou a tymiánem. Chuťově se hodí k fazolím, čočce i pečené zelenině.",
+    "ingredients": [
+      "3 lžičky sušené saturejky",
+      "2 lžičky sušené majoránky",
+      "1 lžička sušeného tymiánu",
+      "½ lžičky sladké mleté papriky"
+    ],
+    "steps": [
+      "Zcela suché byliny přeberte a odstraňte tvrdé stonky.",
+      "Saturejku a tymián lehce podrťte v hmoždíři. Nezpracovávejte na prach, aby směs lépe voněla.",
+      "Vmíchejte majoránku a papriku; uchovávejte v uzavřené suché kořence.",
+      "Do uvařených luštěnin přidejte malou dávku na konci přípravy a ochutnejte."
+    ],
+    "prepMinutes": 8,
+    "yield": "asi 7 lžiček",
+    "storage": "Uložte do suché těsnící kořenky, označte datem a chraňte před světlem a párou ze sporáku. Spotřebujte podle vůně a trvanlivosti původních surovin; při vlhkosti, zatuchnutí či plísni směs vyřaďte.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení."
+    ],
+    "tags": [
+      "saturejka",
+      "majoránka",
+      "tymián",
+      "koření"
+    ],
+    "tip": "Na 400 g uvařené čočky zkuste jednu lžičku směsi. Přidáte-li ji do pomazánky, nechte chvíli rozvonět v hotové studené směsi. Suchou kořenku neotvírejte přímo nad párou.",
+    "sources": [
+      {
+        "label": "National Center for Home Food Preservation – sušení bylin",
+        "url": "https://nchfp.uga.edu/how/dry/herbs-specialty-foods/herbs/"
+      },
+      {
+        "label": "University of Minnesota Extension – kuchyňské bylinky a jejich využití",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs"
+      }
+    ]
+  },
+  {
+    "slug": "koprova-sul-s-koriandrem",
+    "title": "Koprová sůl s koriandrem",
+    "category": "koreni",
+    "description": "Malá kořenka na okurkový salát nebo vařené brambory; koprová nať a koriandrová semena vytvářejí odlišnou chuť od obyčejné bylinkové soli.",
+    "ingredients": [
+      "40 g jemné soli",
+      "2 lžičky zcela sušené koprové natě",
+      "1 lžička koriandrových semen"
+    ],
+    "steps": [
+      "Koriandrová semena nasucho podrťte v hmoždíři.",
+      "Koprovou nať rozdrobte v prstech a vmíchejte do soli.",
+      "Přidejte podrcený koriandr, důkladně promíchejte a nasypte do suché kořenky.",
+      "Kořenku označte a používejte suchou lžičku."
+    ],
+    "prepMinutes": 6,
+    "yield": "asi 45 g",
+    "storage": "Uložte do suché těsnící kořenky, označte datem a chraňte před světlem a párou ze sporáku. Spotřebujte podle vůně a trvanlivosti původních surovin; při vlhkosti, zatuchnutí či plísni směs vyřaďte.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Při omezení sodíku používejte střídmě; kopr i koriandr patří mezi miříkovité."
+    ],
+    "tags": [
+      "kopr",
+      "koriandr",
+      "sůl"
+    ],
+    "tip": "Přisypte špetku do hotového okurkového salátu, ne do celé mísy najednou. Směs obsahuje sůl, a proto ji používejte jako dochucení místo dalšího solení.",
+    "sources": [
+      {
+        "label": "National Center for Home Food Preservation – sušení bylin",
+        "url": "https://nchfp.uga.edu/how/dry/herbs-specialty-foods/herbs/"
+      },
+      {
+        "label": "University of Minnesota Extension – kuchyňské bylinky a jejich využití",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs"
+      }
+    ]
+  },
+  {
+    "slug": "tvarohova-pomazanka-s-pazitkou",
+    "title": "Tvarohová pomazánka s pažitkou",
+    "category": "pomazanky",
+    "description": "Čerstvá pomazánka na žitný chléb; pažitka (Allium schoenoprasum) dodává cibulovou chuť bez nutnosti přidávat syrovou cibuli.",
+    "ingredients": [
+      "150 g měkkého pasterovaného tvarohu",
+      "40 g bílého jogurtu",
+      "12 g čerstvé pažitky",
+      "1 lžička citronové šťávy",
+      "pepř a špetka soli podle chuti"
+    ],
+    "steps": [
+      "Pažitku opláchněte, osušte a nasekejte na jemná kolečka.",
+      "V misce utřete tvaroh s jogurtem do hladké konzistence.",
+      "Vmíchejte pažitku a citron, ochutnejte a případně lehce osolte.",
+      "Podávejte na čerstvém chlebu. Část na později ihned uzavřete do čisté nádoby."
+    ],
+    "prepMinutes": 10,
+    "yield": "2–3 porce",
+    "storage": "Podávejte čerstvé, případný zbytek ihned uložte do lednice do 4 °C a spotřebujte nejlépe tentýž nebo následující den. Mimo chladničku nenechávejte déle než 2 hodiny, v horku nad 32 °C nejvýše hodinu.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Obsahuje mléko. Pažitka a další cibuloviny nejsou vhodné pro psy a kočky."
+    ],
+    "tags": [
+      "pažitka",
+      "pomazánka",
+      "tvaroh"
+    ],
+    "tip": "Použijte kuchyňské nůžky pro rovnoměrné kousky; velká množství pažitky mohou působit štiplavě. Řidší variantu vytvoříte přidáním další lžíce jogurtu, nikoli vodou.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "jogurtovy-dip-s-koprem",
+    "title": "Jogurtový dip s koprem a okurkou",
+    "category": "pomazanky",
+    "description": "Hustý studený dip k pečeným bramborám a zelenině s čerstvým koprem a nastrouhanou okurkou.",
+    "ingredients": [
+      "180 g bílého pasterovaného hustého jogurtu",
+      "80 g salátové okurky",
+      "1 lžíce jemně nasekaného kopru",
+      "1 lžička citronové šťávy",
+      "špetka soli"
+    ],
+    "steps": [
+      "Okurku omyjte, nastrouhejte a lehce vymačkejte přebytečnou vodu.",
+      "Kopr opláchněte, osušte a nasekejte. Tvrdé stonky nepřidávejte.",
+      "Smíchejte s jogurtem a okurkou, dochuťte citronem a podle potřeby solí.",
+      "Před servírováním krátce vychlaďte. Zbylou část nevracejte z použité servírovací misky do zásoby."
+    ],
+    "prepMinutes": 12,
+    "yield": "asi 250 g",
+    "storage": "Podávejte čerstvé, případný zbytek ihned uložte do lednice do 4 °C a spotřebujte nejlépe tentýž nebo následující den. Mimo chladničku nenechávejte déle než 2 hodiny, v horku nad 32 °C nejvýše hodinu.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Obsahuje mléko; zohledněte alergii na miříkovité."
+    ],
+    "tags": [
+      "kopr",
+      "okurka",
+      "jogurt",
+      "dip"
+    ],
+    "tip": "Když je dip příliš řídký, příště vymačkejte okurku důkladněji. K zelenině použijte tužší konzistenci, do salátu ji naopak můžete naředit lžící jogurtu.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      }
+    ]
+  },
+  {
+    "slug": "cizrnovy-dip-s-kerblikem",
+    "title": "Cizrnový dip s kerblíkem",
+    "category": "pomazanky",
+    "description": "Kerblík třebule (Anthriscus cerefolium) má jemné anýzové aroma. V této pomazánce se spojuje s cizrnou a citronem.",
+    "ingredients": [
+      "200 g konzervované cizrny, scezené",
+      "1 lžíce olivového oleje",
+      "2 lžíce vody",
+      "1 lžíce citronové šťávy",
+      "2 lžíce nasekaného čerstvého kuchyňského kerblíku",
+      "špetka soli"
+    ],
+    "steps": [
+      "Cizrnu slijte a opláchněte. Kerblík použijte pouze z potravinářského prodeje nebo jasně označené vlastní výsadby.",
+      "Cizrnu rozmixujte s vodou, olejem a citronem. Podle konzistence přidávejte vodu po lžičkách.",
+      "Omytý a osušený kerblík jemně nasekejte a vmíchejte až nakonec, aby nezaniklo jeho aroma.",
+      "Podávejte se zeleninou, pečivem nebo jako náplň sendviče."
+    ],
+    "prepMinutes": 12,
+    "yield": "asi 250 g",
+    "storage": "Podávejte čerstvé, případný zbytek ihned uložte do lednice do 4 °C a spotřebujte nejlépe tentýž nebo následující den. Mimo chladničku nenechávejte déle než 2 hodiny, v horku nad 32 °C nejvýše hodinu.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Kerblík nesbírejte podle tohoto receptu ve volné přírodě – příbuzné rostliny mohou být jedovaté."
+    ],
+    "tags": [
+      "kerblík",
+      "cizrna",
+      "dip"
+    ],
+    "tip": "Kerblík je jemnější než petržel a nejlépe vynikne v již hotovém studeném pokrmu. Pokud jej nemáte, připravte jinou variantu s petrželí, ale nesnažte se jej nahradit neznámou rostlinou z louky.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      },
+      {
+        "label": "University of Minnesota Extension – kuchyňské bylinky a jejich využití",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "estragonova-horcicna-zalivka",
+    "title": "Estragonová hořčičná zálivka",
+    "category": "zalivky",
+    "description": "Vinaigrette s estragonem, hořčicí a octem. Je určená k okamžitému ochucení listových salátů, nikoli k dlouhé maceraci čerstvých bylin v oleji.",
+    "ingredients": [
+      "2 lžíce olivového oleje",
+      "1 lžíce vinného octa",
+      "1 lžička plnotučné hořčice",
+      "1 lžička čerstvého nasekaného estragonu",
+      "špetka pepře"
+    ],
+    "steps": [
+      "Estragon omyjte, osušte a nasekejte na jemné kousky.",
+      "V misce nejprve prošlehejte ocet s hořčicí.",
+      "Za míchání pomalu přilijte olej, aby vznikla krátkodobě spojená zálivka.",
+      "Vmíchejte estragon a pepř, ihned přidejte k čerstvému salátu."
+    ],
+    "prepMinutes": 6,
+    "yield": "asi 50 ml",
+    "storage": "Podávejte čerstvé, případný zbytek ihned uložte do lednice do 4 °C a spotřebujte nejlépe tentýž nebo následující den. Mimo chladničku nenechávejte déle než 2 hodiny, v horku nad 32 °C nejvýše hodinu.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Obsahuje hořčici. Směs s čerstvými bylinami v oleji není trvanlivá při pokojové teplotě."
+    ],
+    "tags": [
+      "estragon",
+      "hořčice",
+      "zálivka"
+    ],
+    "tip": "Pokud se emulze oddělí, krátce ji znovu prošlehejte. Estragon má výrazné aroma; při použití sušeného stačí přibližně třetina uvedeného množství. Kyselost upravte vodou po lžičkách.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      }
+    ]
+  },
+  {
+    "slug": "koriandrova-zalivka-s-limetkou",
+    "title": "Koriandrová zálivka s limetkou",
+    "category": "zalivky",
+    "description": "Čerstvé koriandrové listy (Coriandrum sativum) a limetka vytvářejí lehkou zálivku k fazolím, rýži nebo pečené zelenině.",
+    "ingredients": [
+      "10 g čerstvé koriandrové natě",
+      "25 ml limetkové šťávy",
+      "30 ml olivového oleje",
+      "1 lžíce vody",
+      "špetka soli"
+    ],
+    "steps": [
+      "Koriandr omyjte a osušte; jemné stonky lze ponechat.",
+      "Limetkovou šťávu smíchejte s vodou a solí.",
+      "Koriandr jemně nasekejte nebo krátce rozmixujte se šťávou; olej přidejte nakonec.",
+      "Ochutnejte, podle kyselosti případně přidejte vodu a ihned použijte."
+    ],
+    "prepMinutes": 7,
+    "yield": "asi 70 ml",
+    "storage": "Podávejte čerstvé, případný zbytek ihned uložte do lednice do 4 °C a spotřebujte nejlépe tentýž nebo následující den. Mimo chladničku nenechávejte déle než 2 hodiny, v horku nad 32 °C nejvýše hodinu.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Čerstvou zálivku nenechávejte dlouhodobě stát v oleji při pokojové teplotě."
+    ],
+    "tags": [
+      "koriandr",
+      "limetka",
+      "zálivka"
+    ],
+    "tip": "Někomu chuť koriandru připomíná mýdlo. V takovém případě připravte samostatnou petrželovou variantu. Zálivkou dochucujte již hotovou zeleninu, aby se zachovala svěží vůně.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      }
+    ]
+  },
+  {
+    "slug": "oreganova-citronova-zalivka",
+    "title": "Oreganová zálivka s citronem",
+    "category": "zalivky",
+    "description": "Středomořská kuchyňská zálivka ze sušeného oregana, citronu a olivového oleje k rajčatům nebo luštěninovému salátu.",
+    "ingredients": [
+      "2 lžíce olivového oleje",
+      "1 lžíce citronové šťávy",
+      "½ lžičky sušeného oregana",
+      "1 lžička vody",
+      "pepř a špetka soli"
+    ],
+    "steps": [
+      "Oregano lehce promněte mezi prsty, aby se rozvonělo.",
+      "V misce smíchejte citronovou šťávu, vodu a koření.",
+      "Přidejte olej a prošlehejte malou metličkou.",
+      "Nechte krátce odstát v lednici, před podáváním znovu promíchejte."
+    ],
+    "prepMinutes": 6,
+    "yield": "asi 50 ml",
+    "storage": "Podávejte čerstvé, případný zbytek ihned uložte do lednice do 4 °C a spotřebujte nejlépe tentýž nebo následující den. Mimo chladničku nenechávejte déle než 2 hodiny, v horku nad 32 °C nejvýše hodinu.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení."
+    ],
+    "tags": [
+      "oregano",
+      "citron",
+      "zálivka"
+    ],
+    "tip": "Sušené oregano je výraznější než čerstvé, proto půl lžičky na tuto malou dávku obvykle stačí. Zálivku přidejte na zeleninu až těsně před jídlem.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      }
+    ]
+  },
+  {
+    "slug": "rozmarynove-krekry",
+    "title": "Rozmarýnové krekry",
+    "category": "pecivo",
+    "description": "Tenké domácí krekry s rozmarýnem lékařským, bez kypřidla. Jsou praktické jako slaná svačina k pomazánkám.",
+    "ingredients": [
+      "150 g hladké pšeničné mouky",
+      "55 ml vody",
+      "30 ml olivového oleje",
+      "1 lžička jemně nasekaného sušeného rozmarýnu",
+      "¼ lžičky soli"
+    ],
+    "steps": [
+      "Troubu předehřejte na 180 °C a plech vyložte pečicím papírem.",
+      "Mouku, sůl a rozmarýn promíchejte. Přilijte olej a vodu, vypracujte těsto; podle potřeby přidejte pár kapek vody.",
+      "Těsto rozválejte mezi dvěma listy papíru na tloušťku přibližně 2 mm. Horní papír odstraňte, těsto nakrájejte a propíchejte vidličkou.",
+      "Pečte přibližně 12–16 minut do zlatých okrajů a křupavého středu. Po vychladnutí oddělte jednotlivé kousky."
+    ],
+    "prepMinutes": 30,
+    "yield": "asi 20 krek­rů",
+    "storage": "Dobře dopečené suché krekry nechte zcela vychladnout a uložte do suché uzavíratelné dózy. Pro nejlepší kvalitu je snězte během několika dnů.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Obsahuje lepek. Nejezte syrové těsto."
+    ],
+    "tags": [
+      "rozmarýn",
+      "pečivo",
+      "krekry"
+    ],
+    "tip": "Rozmarýn nakrájejte opravdu jemně, aby tvrdé jehličky nekazily křupavou strukturu. Pokud se okraje pečou rychleji, vyjměte zlaté kusy dříve. Podávejte například s čerstvým tvarohovým dipem.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "levandulove-maslove-susenky",
+    "title": "Levandulové máslové sušenky",
+    "category": "pecivo",
+    "description": "Křehké sušenky s velmi malým množstvím potravinářské levandule lékařské. Přidává vůni, nemá chutnat jako parfém.",
+    "ingredients": [
+      "120 g hladké pšeničné mouky",
+      "80 g změklého másla",
+      "40 g moučkového cukru",
+      "¼ lžičky jemně drcených sušených potravinářských květů levandule"
+    ],
+    "steps": [
+      "Levanduli krátce promněte s cukrem, aby se rozptýlila rovnoměrně.",
+      "Máslo utřete s cukrem a vmíchejte mouku. Zpracujte na kompaktní těsto, zbytečně dlouho nehněťte.",
+      "Těsto vyválejte na tloušťku asi 5 mm, vykrojte malé tvary a před pečením 15 minut chlaďte.",
+      "Pečte na papíru při 170 °C přibližně 12–16 minut do lehce zlatých okrajů. Nechte úplně vychladnout."
+    ],
+    "prepMinutes": 35,
+    "yield": "asi 16 sušenek",
+    "storage": "Vychladlé suché sušenky uchovejte v čisté uzavřené dóze v suchu, pro nejlepší kvalitu je spotřebujte během několika dnů.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Obsahuje lepek a mléko. Používejte jen potravinářskou levanduli, ne aromatické oleje."
+    ],
+    "tags": [
+      "levandule",
+      "sušenky",
+      "pečivo"
+    ],
+    "tip": "Začněte přesně čtvrtinou lžičky. Levandule se v jemném máslovém těstě výrazně projeví. Pokud chcete více svěžesti, přidejte špetku nastrouhané kůry z citronu vhodného ke konzumaci kůry.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      }
+    ]
+  },
+  {
+    "slug": "pazitkove-slane-muffiny",
+    "title": "Pažitkové slané muffiny se sýrem",
+    "category": "pecivo",
+    "description": "Malé slané muffiny s pažitkou a sýrem jako rychlé občerstvení. Vůně čerstvé pažitky se doplňuje s jemným těstem.",
+    "ingredients": [
+      "150 g hladké mouky",
+      "1½ lžičky kypřicího prášku",
+      "1 vejce",
+      "100 ml pasterovaného mléka",
+      "35 ml rostlinného oleje",
+      "60 g strouhaného sýra",
+      "2 lžíce nasekané pažitky"
+    ],
+    "steps": [
+      "Troubu předehřejte na 180 °C a připravte 6 formiček.",
+      "Mouku s kypřicím práškem promíchejte. Vedle rozšlehejte vejce, mléko a olej.",
+      "Tekutou směs krátce vmíchejte do mouky, přidejte sýr a omytou nasekanou pažitku. Těsto rozdělte do formiček.",
+      "Pečte asi 20–25 minut do propečení, zlatých vršků a čisté špejle po vpichu. Syrové těsto neochutnávejte."
+    ],
+    "prepMinutes": 35,
+    "yield": "6 muffinů",
+    "storage": "Po upečení rychle zchlaďte. Zbylé muffiny uložte do lednice do 4 °C do 2 hodin a spotřebujte nejlépe do 2 dnů, nebo zamrazte.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Obsahuje vejce, mléko a lepek. Pažitku a pokrm nedávejte psům ani kočkám."
+    ],
+    "tags": [
+      "pažitka",
+      "sýr",
+      "muffiny"
+    ],
+    "tip": "Muffinové těsto nepřemíchávejte, jinak může být tuhé. Při použití výrazného sýra nemusíte přidávat další sůl. Větší formičky mohou potřebovat delší pečení, proto kontrolujte střed.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      }
+    ]
+  },
+  {
+    "slug": "jahodova-pomazanka-s-bazalkou",
+    "title": "Jahodová ovocná pomazánka s bazalkou",
+    "category": "dzemy",
+    "description": "Rychlá hustší ovocná směs do jogurtu a na toast, která využívá bazalku jako jemné dochucení. Bez tvrzení o trvanlivosti domácí zavařeniny.",
+    "ingredients": [
+      "300 g zralých jahod",
+      "70 g cukru",
+      "1 lžíce citronové šťávy",
+      "4 omyté listy bazalky"
+    ],
+    "steps": [
+      "Jahody omyjte před odstraněním kalíšků, přeberte a nakrájejte. Poškozené nebo plesnivé plody nepoužívejte.",
+      "V menším hrnci smíchejte jahody, cukr a citron. Za míchání přiveďte k mírnému varu.",
+      "Vařte přibližně 8–12 minut, až ovoce změkne a část tekutiny se odpaří. Podle chuti rozmačkejte část plodů.",
+      "Odstavte, přidejte jemně nasekanou bazalku a rychle ochlaďte v mělké čisté nádobě."
+    ],
+    "prepMinutes": 20,
+    "yield": "asi 250 g",
+    "storage": "Rychle zchlaďte a uložte do čisté uzavřené nádoby v lednici při nejvýše 4 °C. Připravte jen malé množství k brzké spotřebě, nejlépe do 2–3 dnů; nejde o ověřený konzervační postup. Přebytek lze zmrazit.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Obsah není vhodný k zavařování podle tohoto postupu; uchovávejte v chladu."
+    ],
+    "tags": [
+      "bazalka",
+      "jahody",
+      "ovocná pomazánka"
+    ],
+    "tip": "Bazalku přidejte až po vaření, aby zůstalo její typické aroma. Pomazánka nemusí ztuhnout jako klasický džem s pektinem. Je-li příliš řídká, podávejte jako ovocný přeliv.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "svestkova-pomazanka-s-tymianem",
+    "title": "Švestková ovocná pomazánka s tymiánem",
+    "category": "dzemy",
+    "description": "Mírně kořeněná ovocná směs ze švestek a tymiánu k pečivu nebo sýrům. Malá dávka pro čerstvou spotřebu.",
+    "ingredients": [
+      "300 g vypeckovaných švestek",
+      "60 g cukru",
+      "1 lžíce vody",
+      "1 malá snítka čerstvého tymiánu",
+      "1 lžička citronové šťávy"
+    ],
+    "steps": [
+      "Švestky omyjte, vypeckujte a nakrájejte na malé kousky. Tymián opláchněte.",
+      "Švestky v hrnci zahřejte s vodou, cukrem a citronem; míchejte, aby se nepřichytily.",
+      "Vařte na mírném ohni asi 12–15 minut. Tymián přidejte až poslední 2 minuty a poté vyjměte celou snítku.",
+      "Po změknutí část švestek rozmačkejte a směs rychle ochlaďte."
+    ],
+    "prepMinutes": 25,
+    "yield": "asi 250 g",
+    "storage": "Rychle zchlaďte a uložte do čisté uzavřené nádoby v lednici při nejvýše 4 °C. Připravte jen malé množství k brzké spotřebě, nejlépe do 2–3 dnů; nejde o ověřený konzervační postup. Přebytek lze zmrazit.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Nezavařujte podle tohoto nevalidovaného receptu pro skladování při pokojové teplotě."
+    ],
+    "tags": [
+      "tymián",
+      "švestky",
+      "ovocná pomazánka"
+    ],
+    "tip": "Tymián stačí přidat krátce, jeho silná chuť by při dlouhém varu překryla švestky. Vychlazenou směs podávejte po lžičkách například k tvarohu nebo jako přílohu k pečenému sýru.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      }
+    ]
+  },
+  {
+    "slug": "malinova-pomazanka-s-medunkou",
+    "title": "Malinová ovocná pomazánka s meduňkou",
+    "category": "dzemy",
+    "description": "Čerstvá sladkokyselá malinová pomazánka s citronovou vůní meduňky, vhodná do snídaňových misek.",
+    "ingredients": [
+      "250 g čerstvých malin",
+      "60 g cukru",
+      "2 lžičky citronové šťávy",
+      "6 listů čerstvé meduňky"
+    ],
+    "steps": [
+      "Maliny opatrně opláchněte, vyřaďte poškozené a plesnivé kusy.",
+      "V hrnci je smíchejte s cukrem a citronovou šťávou, zahřejte a míchejte.",
+      "Na mírném ohni vařte přibližně 6–10 minut; pro jemnější konzistenci lze část směsi přecedit.",
+      "Po odstavení vmíchejte nasekanou omytou meduňku, rychle zchlaďte a uložte v lednici."
+    ],
+    "prepMinutes": 18,
+    "yield": "asi 230 g",
+    "storage": "Rychle zchlaďte a uložte do čisté uzavřené nádoby v lednici při nejvýše 4 °C. Připravte jen malé množství k brzké spotřebě, nejlépe do 2–3 dnů; nejde o ověřený konzervační postup. Přebytek lze zmrazit.",
+    "safety": [
+      "Používejte pouze spolehlivě určené potravinářské bylinky, nikoli okrasné rostliny nebo koncentrované silice.",
+      "Respektujte individuální alergie a případná dietní omezení.",
+      "Jde o chlazenou ovocnou směs, nikoli trvanlivou konzervu."
+    ],
+    "tags": [
+      "meduňka",
+      "maliny",
+      "ovocná pomazánka"
+    ],
+    "tip": "Maliny obsahují drobná semena. Pokud je přecedíte, vznikne řidší ovocná omáčka. Meduňku přidávejte v malém množství až na konci, protože dlouhý var její vůni oslabí.",
+    "sources": [
+      {
+        "label": "FDA – bezpečná příprava čerstvých rostlinných surovin",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      },
+      {
+        "label": "FoodSafety.gov – hygiena a chlazení",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      }
+    ]
+  },
+  {
+    "slug": "levandulovy-vonny-sacek",
+    "title": "Levandulový vonný sáček do skříně",
+    "category": "domacnost",
+    "description": "Jednoduchý suchý textilní sáček naplněný levandulí. Nevyžaduje syntetickou parfemaci, koncentrované silice ani zahřívání.",
+    "ingredients": [
+      "15 g dokonale sušených levandulových květů",
+      "1 čistý hustě tkaný bavlněný sáček přibližně 8 × 10 cm",
+      "šňůrka nebo stuha"
+    ],
+    "steps": [
+      "Prohlédněte suché květy; měkké, zatuchlé nebo plesnivé části nepoužívejte.",
+      "Květy nasypte do sáčku jen zhruba do dvou třetin objemu.",
+      "Sáček pevně zavřete a zkontrolujte, že náplň nepropadává švy. Označte ho jako nejedlý.",
+      "Pověste do suché skříně tak, aby jej nemohly otevřít děti ani zvířata."
+    ],
+    "prepMinutes": 7,
+    "yield": "1 sáček",
+    "storage": "Uchovávejte pouze v suchém prostředí. Pokud vůně zeslábne, náplň vyměňte. Navlhlý nebo plesnivý obsah vyřaďte.",
+    "safety": [
+      "Nejedlé – výrobek označte a uchovávejte mimo dosah malých dětí a zvířat.",
+      "Nepokládejte na topení, do blízkosti svíček ani otevřeného ohně. Při podráždění vůní výrobek odstraňte."
+    ],
+    "tags": [
+      "levandule",
+      "vonný sáček",
+      "dekorace"
+    ],
+    "tip": "Po naplnění sáček jemně promněte, když chcete uvolnit trochu vůně. Nemusíte přidávat esenciální olej. Neslibuje ochranu proti molům ani dezinfekci; jde o dekorativní vonný výrobek.",
+    "sources": [
+      {
+        "label": "National Center for Home Food Preservation – sušení bylin",
+        "url": "https://nchfp.uga.edu/how/dry/herbs-specialty-foods/herbs/"
+      },
+      {
+        "label": "University of Minnesota Extension – kuchyňské bylinky a jejich využití",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "rozmarynovo-citrusove-potpourri",
+    "title": "Rozmarýnovo-citrusové potpourri",
+    "category": "domacnost",
+    "description": "Suchá aromatická dekorace z rozmarýnu a předem usušené pomerančové kůry. Je určena pouze k pasivnímu provonění prostoru.",
+    "ingredients": [
+      "10 g zcela suchých rozmarýnových snítek",
+      "20 g dokonale usušené pomerančové kůry",
+      "malá stabilní miska nebo prodyšný uzavřený sáček"
+    ],
+    "steps": [
+      "Připravte suchou misku. Zkontrolujte, že citrusová kůra je zcela suchá i uvnitř; pokud si nejste jistí, nepoužijte ji.",
+      "Rozmarýn rozdělte na menší snítky a kůru na malé kousky.",
+      "Rozložte do dekorativní misky nebo bezpečně uzavřete v prodyšném sáčku.",
+      "Umístěte na suché místo bez přímého slunce, zdrojů tepla a dosahu zvířat."
+    ],
+    "prepMinutes": 8,
+    "yield": "1 malá dekorace",
+    "storage": "Dekoraci kontrolujte, zejména ve vlhku. Při ztrátě vůně obnovte suché přísady; při vlhkosti nebo plísni celý obsah vyhoďte.",
+    "safety": [
+      "Nejedlé – výrobek označte a uchovávejte mimo dosah malých dětí a zvířat.",
+      "Nepokládejte na topení, do blízkosti svíček ani otevřeného ohně. Při podráždění vůní výrobek odstraňte."
+    ],
+    "tags": [
+      "rozmarýn",
+      "pomeranč",
+      "potpourri"
+    ],
+    "tip": "Pro přípravu nejsou vhodné čerstvé pomerančové slupky v uzavřené nádobě, mohou snadno zplesnivět. Hotovou dekoraci nezapalujte ani nepoužívejte jako náplň difuzéru.",
+    "sources": [
+      {
+        "label": "National Center for Home Food Preservation – sušení bylin",
+        "url": "https://nchfp.uga.edu/how/dry/herbs-specialty-foods/herbs/"
+      },
+      {
+        "label": "University of Minnesota Extension – kuchyňské bylinky a jejich využití",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs"
+      }
+    ]
+  },
+  {
+    "slug": "medunkovo-matovy-vonny-sacek",
+    "title": "Meduňkovo-mátový vonný sáček",
+    "category": "domacnost",
+    "description": "Suchá směs jemných listů meduňky a máty pro látkový sáček do skříňky. Náplň se snadno obměňuje podle sezóny.",
+    "ingredients": [
+      "8 g zcela sušené meduňky",
+      "7 g zcela sušené máty",
+      "1 čistý textilní sáček s pevným švem"
+    ],
+    "steps": [
+      "Listy zkontrolujte: musí být suché a křehké, bez plísně a cizích příměsí.",
+      "Meduňku a mátu jen lehce rozdrobte, aby se prášek nesypal látkou.",
+      "Směs vložte do sáčku, dobře ho zavřete a připojte štítek nejedlé.",
+      "Uložte na suché bezpečné místo. Pokud je vůně nepříjemná, výrobek nepoužívejte."
+    ],
+    "prepMinutes": 6,
+    "yield": "1 sáček",
+    "storage": "Sáček nevystavujte vlhkosti. Vyměňte náplň po vyprchání aroma nebo ihned při známkách kažení.",
+    "safety": [
+      "Nejedlé – výrobek označte a uchovávejte mimo dosah malých dětí a zvířat.",
+      "Nepokládejte na topení, do blízkosti svíček ani otevřeného ohně. Při podráždění vůní výrobek odstraňte."
+    ],
+    "tags": [
+      "meduňka",
+      "máta",
+      "vonný sáček"
+    ],
+    "tip": "Máta bývá výraznější než meduňka. Pokud chcete jemnější vůni, použijte méně máty. Byliny se nemusejí namáčet ani pokapávat silicemi. Sáček nepoužívejte jako hračku ani jako polštářek pro malé děti či domácí zvířata.",
+    "sources": [
+      {
+        "label": "National Center for Home Food Preservation – sušení bylin",
+        "url": "https://nchfp.uga.edu/how/dry/herbs-specialty-foods/herbs/"
+      },
+      {
+        "label": "University of Minnesota Extension – kuchyňské bylinky a jejich využití",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs"
+      }
+    ]
+  }
+]

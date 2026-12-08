@@ -32,14 +32,14 @@ const schema = {
     <div>
       <span>Rozšířený bylinkový receptář</span>
       <h1>Co všechno lze šetrně připravit z bylinek</h1>
-      <p>Čaje, koupele, masti, balzámy, olejové maceráty, octy, oxymely, obklady i kuchyňské výrobky. Každý recept uvádí přesný postup, skladování a omezení.</p>
-      <a href="#kategorie">Vybrat kategorii <b aria-hidden="true">↓</b></a>
+      <p>Čaje, koupele, balzámy, maceráty, kuchyňské sirupy, koření, pomazánky, pečivo, ovocné pomazánky i vonné výrobky pro domácnost. Vybírejte podle druhu výrobku nebo konkrétní bylinky.</p>
+      <a href="#kategorie">Vybrat kategorii <b aria-hidden="true">↓</b></a><a href="/recepty-podle-bylinek/">Vybrat konkrétní bylinku →</a>
     </div>
     <img src={heroImage} alt="Čaj, mast, lahvička a bylinky jako přehled domácích bylinných přípravků" width="1200" height="900" loading="eager" />
   </section>
 
   <section id="kategorie" class="preparation-category-directory">
-    <div class="section-heading centered-heading"><span>Hlavní rozcestník</span><h2>Vyberte si způsob zpracování</h2><p>V sedmi oblastech najdete celkem {herbalPreparations.length} nových receptů.</p></div>
+    <div class="section-heading centered-heading"><span>Hlavní rozcestník</span><h2>Vyberte si způsob zpracování</h2><p>V {categories.length} oblastech najdete celkem {herbalPreparations.length} podrobných receptů a návodů.</p></div>
     <div class="preparation-category-grid">
       {categories.map(([key, meta]) => {
         const recipes = preparationsByCategory(key);

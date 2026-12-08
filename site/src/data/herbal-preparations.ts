@@ -1,4 +1,6 @@
-export type PreparationCategory = 'caje' | 'koupele' | 'masti' | 'oleje' | 'octy' | 'obklady' | 'kuchyne';
+import expandedRecipes from './expanded-herbal-recipes.json';
+
+export type PreparationCategory = 'caje' | 'koupele' | 'masti' | 'oleje' | 'octy' | 'obklady' | 'kuchyne' | 'sirupy' | 'koreni' | 'pomazanky' | 'zalivky' | 'pecivo' | 'dzemy' | 'domacnost';
 
 export interface HerbalPreparation {
   slug: string;
@@ -14,6 +16,8 @@ export interface HerbalPreparation {
   safety: string[];
   tags: string[];
   featured?: boolean;
+  tip?: string;
+  sources?: { label: string; url: string }[];
 }
 
 export const preparationCategories: Record<PreparationCategory, {
@@ -72,6 +76,13 @@ export const preparationCategories: Record<PreparationCategory, {
     path: '/bylinky-v-kuchyni-recepty/',
     art: 'bylinky',
   },
+  sirupy: {"title":"Kuchyňské bylinné sirupy","shortTitle":"Sirupy","description":"Aromatické sirupy z běžných jedlých bylin pro nápoje a dezerty. Malé dávky do lednice, nikoli neověřené zavařování.","path":"/kuchynske-bylinne-sirupy/","art":"sirup"},
+  koreni: {"title":"Bylinkové kořenicí směsi a soli","shortTitle":"Koření a soli","description":"Suché směsi z kuchyňských bylin pro zeleninu, polévky, brambory a domácí dárky.","path":"/bylinkove-korenici-smesi/","art":"bylinky"},
+  pomazanky: {"title":"Bylinkové pomazánky a dipy","shortTitle":"Pomazánky a dipy","description":"Čerstvé tvarohové, luštěninové a jogurtové pomazánky s konkrétními množstvími a chladicím režimem.","path":"/bylinkove-pomazanky-a-dipy/","art":"bylinky"},
+  zalivky: {"title":"Bylinkové omáčky a zálivky","shortTitle":"Omáčky a zálivky","description":"Studené dresinky a omáčky k salátům, zelenině a přílohám, určené k čerstvému použití.","path":"/bylinkove-omacky-a-zalivky/","art":"olej"},
+  pecivo: {"title":"Bylinkové pečivo a sladkosti","shortTitle":"Pečivo a sladkosti","description":"Slané krekry, sušenky a další domácí pečené výrobky s aromatickými bylinkami.","path":"/bylinkove-pecivo-a-sladkosti/","art":"bylinky"},
+  dzemy: {"title":"Ovocné džemy a pomazánky s bylinkami","shortTitle":"Džemy a ovocné pomazánky","description":"Malé ovocné dávky s bylinkami pro okamžitou spotřebu nebo lednici. Nejde o recepty pro skladování ve spíži.","path":"/bylinkove-dzemy-a-ovocne-pomazanky/","art":"sirup"},
+  domacnost: {"title":"Voňavé bylinné výrobky pro domácnost","shortTitle":"Vonné výrobky","description":"Vonné sáčky, suché potpourri a dekorace z usušených bylin bez koncentrovaných silic a bez spalování.","path":"/bylinne-vyrobky-pro-domacnost/","art":"bylinky"},
 };
 
 const teaSafety = ['Začněte jedním šálkem a nemíchejte mnoho druhů najednou.', 'V těhotenství, při kojení, u dětí a při užívání léků ověřte vhodnost konkrétních bylin.'];
@@ -421,6 +432,7 @@ export const herbalPreparations: HerbalPreparation[] = [
     prepMinutes: 12, restMinutes: 240, yield: '1 forma kostek', storage: 'V mrazáku do 2 měsíců v uzavřeném obalu.',
     safety: ['Citronovou kůru použijte jen z plodu vhodného ke konzumaci i s kůrou.'], tags: ['máta', 'meduňka', 'led'],
   },
+  ...(expandedRecipes as HerbalPreparation[]),
 ];
 
 export function preparationsByCategory(category: PreparationCategory) {

@@ -14,6 +14,13 @@ const categoryPaths = [
   'bylinne-octy-a-oxymely',
   'bylinne-obklady-a-kloktadla',
   'bylinky-v-kuchyni-recepty',
+  'kuchynske-bylinne-sirupy',
+  'bylinkove-korenici-smesi',
+  'bylinkove-pomazanky-a-dipy',
+  'bylinkove-omacky-a-zalivky',
+  'bylinkove-pecivo-a-sladkosti',
+  'bylinkove-dzemy-a-ovocne-pomazanky',
+  'bylinne-vyrobky-pro-domacnost',
 ];
 
 async function loadHtml(relativePath) {

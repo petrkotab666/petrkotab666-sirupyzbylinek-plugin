@@ -177,7 +177,8 @@ for (const [route, page] of pages) {
   const recipePage = $('[data-recipe-page]');
   if (recipePage.length) {
     stats.recipePages += 1;
-    if (!page.html.includes('"@type":"Recipe"') && !page.html.includes('"@type": "Recipe"')) errors.push(`${page.relative}: recept nemá Recipe schema`);
+    const expectedSchema = recipePage.attr('data-recipe-kind') === 'nonfood' ? 'HowTo' : 'Recipe';
+    if (!page.html.includes(`"@type":"${expectedSchema}"`) && !page.html.includes(`"@type": "${expectedSchema}"`)) errors.push(`${page.relative}: chybí schema ${expectedSchema}`);
     if (!$('.ingredient-list li').length) errors.push(`${page.relative}: recept nemá suroviny`);
     if (!$('.method-list li').length) errors.push(`${page.relative}: recept nemá kroky postupu`);
     if (!$('.recipe-safety li').length) errors.push(`${page.relative}: recept nemá bezpečnostní upozornění`);
@@ -203,8 +204,11 @@ for (const [route, page] of pages) {
   });
 }
 
-if (stats.recipePages !== 42) errors.push(`Nový receptář: očekáváno 42 detailů receptů, vygenerováno ${stats.recipePages}`);
-if (stats.recipeCards < 42) warnings.push(`Nový receptář: napříč rozcestníky je jen ${stats.recipeCards} karet`);
+const recipeSource = await readFile(new URL('../src/data/herbal-preparations.ts', import.meta.url), 'utf8');
+const addedRecipes = JSON.parse(await readFile(new URL('../src/data/expanded-herbal-recipes.json', import.meta.url), 'utf8'));
+const expectedRecipeCount = [...recipeSource.matchAll(/slug:\s*['"][^'"]+/g)].length + addedRecipes.length;
+if (stats.recipePages !== expectedRecipeCount) errors.push(`Receptář: očekáváno ${expectedRecipeCount} detailů, vygenerováno ${stats.recipePages}`);
+if (stats.recipeCards < expectedRecipeCount) warnings.push(`Nový receptář: napříč rozcestníky je jen ${stats.recipeCards} karet`);
 
 for (const [src, count] of heroUsage) {
   if (count > 12 && src.startsWith('/obrazky/') && !src.startsWith('/obrazky/clanky/')) {

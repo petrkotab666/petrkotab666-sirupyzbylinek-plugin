@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ContextAds from '../../components/ContextAds.astro';
+import ProductFeed from '../../components/ProductFeed.astro';
+import { herbalPreparations, preparationCategories, preparationPath } from '../../data/herbal-preparations';
+import { getPublishedArticles, topicKey } from '../../lib/articles';
+const definitions = [["Bazalka","bazalka","bazalk"],["Bez černý","bez","bezov|bezink"],["Citronová tráva","citronová tráva","citronov[a-z]*[- ]trav"],["Citronová verbena (aloisie)","citronová verbena","verb[eé]n|aloisi"],["Estragon","estragon","estragon"],["Fenykl","fenykl","fenykl"],["Heřmánek","heřmánek","hermank"],["Jitrocel","jitrocel","jitrocel"],["Kerblík","kerblík","kerblik"],["Kopr","kopr","kopr(?!iv)"],["Kopřiva","kopřiva","kopriv"],["Koriandr","koriandr","koriandr"],["Levandule","levandule","levandul"],["Lípa","lípa","lipov|lipa|lipov[ey]"],["Majoránka","majoránka","majorank"],["Máta","máta","matov|mata|maty|matou"],["Meduňka","meduňka","medunk"],["Měsíček","měsíček","mesick"],["Oregano","oregano","oregan|dobromysl"],["Pažitka","pažitka","pazitk"],["Petržel","petržel","petrzel"],["Rozmarýn","rozmarýn","rozmaryn"],["Růže","růže","ruzov|ruze"],["Saturejka","saturejka","saturejk"],["Smrk","smrk","smrk"],["Šalvěj","šalvěj","salvej"],["Šípek","šípek","sipkov|sipek|sipku"],["Tymián","tymián","tymian"],["Zázvor","zázvor","zazvor"],["Anýz","anýz","anyz"],["Kardamom","kardamom","kardamom"],["Libeček","libeček","libeck"],["Mateřídouška","mateřídouška","materidousk"],["Křen","křen","krenov|kren"],["Medvědí česnek","medvědí česnek","medvedi[- ]cesnek|medvedi-sirup"],["Pampeliška","pampeliška","pampelisk|smetank"],["Rakytník","rakytník","rakytnik"],["Černý rybíz","černý rybíz","cernorybiz|cerneho-rybizu"],["Ostružiník","ostružiník","ostruzin"],["Maliník","maliník","malinov|malinik"],["Borůvka","borůvka","boruvk"],["Jahodník","jahodník","jahodov|jahodnik"]];
+const normalize=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/gu,'').toLowerCase();
+const articleEntries=(await getPublishedArticles()).filter(e=>['recepty','napoje','zavarovani','krasa'].includes(topicKey(e)));
+const groups=definitions.map(([name,tag,stem])=>{
+ const matcher=new RegExp('(?:^|[^a-z])(?:'+normalize(stem)+')','u');
+ const matches=herbalPreparations.filter(r=>r.tags.some(t=>normalize(t)===normalize(tag))||matcher.test(normalize(r.title+' '+r.ingredients.join(' '))));
+ const entries=articleEntries.filter(e=>matcher.test(normalize(e.data.title+' '+e.data.path)));
+ return {name,tag,recipes:[...matches.map(r=>({name:r.title,href:preparationPath(r),type:preparationCategories[r.category].shortTitle})),...entries.map(e=>({name:e.data.title,href:e.data.path,type:'Článek / recept'}))]};
+}).filter(group=>group.recipes.length).sort((a,b)=>a.name.localeCompare(b.name,'cs'));
+const recipeCount=new Set(groups.flatMap(g=>g.recipes.map(r=>r.href))).size;
+---
+<BaseLayout title="Recepty podle bylinek A–Z | Sirupy z bylinek" description="Abecední receptář podle rostlin: sirupy, čaje, koření, pomazánky, pečivo, masti, vonné výrobky a další návody." canonical="/recepty-podle-bylinek/">
+ <section class="herb-catalog">
+  <header><span class="editorial-kicker">Receptář A–Z</span><h1>Co vyrobit z konkrétní bylinky?</h1><p>Najděte všechny dostupné recepty a návody podle názvu rostliny. Aktuálně {groups.length} skupin bylinek a plodů, {recipeCount} různých odkazovaných receptů a článků. U směsí může jeden recept patřit k více bylinkám.</p><p><a href="/bylinne-pripravky/">Všechny výrobky podle způsobu zpracování →</a> · <a href="/hledat/">Vyhledat ve všech článcích a receptech →</a></p></header>
+  <div class="herb-catalog-search"><label for="herb-filter">Filtrovat podle bylinky</label><input id="herb-filter" type="search" placeholder="např. estragon, bazalka, kerblík…"/><p id="herb-result-count" aria-live="polite">{groups.length} skupin</p></div>
+  <div class="herb-catalog-grid">{groups.map(group=><section class="herb-catalog-item" data-herb={group.name+' '+group.tag}><h2>{group.name}</h2><p>{group.recipes.length} {group.recipes.length===1?'návod':group.recipes.length<5?'návody':'návodů'}</p><ul>{group.recipes.map(r=><li><a href={r.href}>{r.name}</a><small>{r.type}</small></li>)}</ul></section>)}</div>
+  <p>Recepty zde nejsou návodem k určování divokých rostlin ani k léčbě. U méně běžných bylin používejte spolehlivě určenou surovinu určenou pro daný druh použití.</p>
+ </section>
+ <ContextAds topic="bylinky" heading="Suroviny a pomůcky pro domácí výrobu"/>
+ <ProductFeed topic="bylinky" limit={2} heading="Doporučené nabídky našich partnerů"/>
+</BaseLayout>
+<script is:inline>
+ const input=document.querySelector('#herb-filter'); const count=document.querySelector('#herb-result-count'); const items=[...document.querySelectorAll('[data-herb]')]; const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+ input?.addEventListener('input',()=>{let visible=0;const q=norm(input.value);for(const item of items){item.hidden=!norm(item.dataset.herb).includes(q);if(!item.hidden)visible++}count.textContent=visible+(visible===1?' skupina':visible>=2&&visible<=4?' skupiny':' skupin');});
+</script>
+<style>.herb-catalog{width:min(1180px,calc(100% - 2rem));margin:2.5rem auto}.herb-catalog header{padding:clamp(1.5rem,4vw,3rem);background:#edf3df;border-radius:24px}.herb-catalog h1{font-size:clamp(2rem,4vw,3.8rem);color:#174c2b;margin:.55rem 0}.herb-catalog-search{margin:1.7rem 0}.herb-catalog-search label{display:block;font-weight:800;margin-bottom:.6rem}.herb-catalog-search input{font:inherit;width:min(500px,100%);padding:.8rem;border:1px solid #8da480;border-radius:12px;background:white;color:#1b3c23}.herb-catalog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem;align-items:start}.herb-catalog-item{padding:1.2rem;background:#fffdf7;border:1px solid #dfe7d7;border-radius:18px}.herb-catalog-item[hidden]{display:none}.herb-catalog-item h2{color:#174c2b;margin:.1rem 0;font-size:1.4rem}.herb-catalog-item p{margin:.4rem 0;color:#526455}.herb-catalog-item ul{list-style:none;padding:0;margin:.8rem 0 0}.herb-catalog-item li{padding:.55rem 0;border-top:1px solid #e6ecdf}.herb-catalog-item a{color:#245b32;text-decoration:underline;text-underline-offset:3px}.herb-catalog-item small{display:block;color:#69756a;margin-top:.2rem}</style>
