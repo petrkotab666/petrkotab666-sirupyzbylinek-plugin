@@ -1,1 +1,61 @@
-{"schema":1,"version":"20261208-podlesi-jarmark-v1","files":[{"path":"clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html","sha256":"8d19e481ff89d7142f438eee36d3951949c9f5ce58582504b4e9cdd2ea4c269a"},{"path":"social/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.png","sha256":"ae9e8d298374ad6e1fda014be366f4709c9a93ed9754b3f3d14fbdd91c9d6441"}],"patches":[{"path":"rss.xml","old":"<atom:link href=\"https://nasekadan.cz/rss.xml\" rel=\"self\" type=\"application/rss+xml\" />","new":"<atom:link href=\"https://nasekadan.cz/rss.xml\" rel=\"self\" type=\"application/rss+xml\" />\n    <item><title>Vánoční kouzlo dnes ovládne školu Na Podlesí. Děti zvou Kadaňáky na tradiční jarmark</title><description><![CDATA[Dnes, 8. prosince, od 15 do 17 hodin zve ZŠ Na Podlesí v Kadani na vánoční jarmark. Čekají vás dětské výrobky, koledy, vystoupení a soutěž o nejlepší cukroví.]]></description><link>https://nasekadan.cz/clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html</link><guid isPermaLink=\"true\">https://nasekadan.cz/clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html</guid><pubDate>Tue, 08 Dec 2026 00:15:00 +0100</pubDate><category>KADAŇ</category><category>ŠKOLSTVÍ</category><category>ADVENT</category><szn:image><szn:url>https://nasekadan.cz/social/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.png</szn:url></szn:image><geo:lat>50.375984</geo:lat><geo:long>13.271307</geo:long></item>\n","count":1},{"path":"sitemap.xml","old":"</urlset>","new":"  <url><loc>https://nasekadan.cz/clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html</loc></url>\n</urlset>","count":1},{"path":"news-sitemap.xml","old":"<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\">","new":"<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\">\n  <url><loc>https://nasekadan.cz/clanky/vanocni-jarmark-zs-na-podlesi-kadan-8-prosince-2026.html</loc><news:news><news:publication><news:name>Naše Kadaň</news:name><news:language>cs</news:language></news:publication><news:publication_date>2026-12-08T00:15:00+01:00</news:publication_date><news:title>Vánoční kouzlo dnes ovládne školu Na Podlesí. Děti zvou Kadaňáky na tradiční jarmark</news:title></news:news></url>","count":1}]}
+{
+  "schema": 1,
+  "version": "20261208-ledovka-aktualne-v1",
+  "files": [],
+  "patches": [
+    {
+      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
+      "old": "ČHMÚ prodloužil výstrahu. Kluzké silnice a chodníky hrozí až do úterní půlnoci",
+      "new": "POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet",
+      "count": 7
+    },
+    {
+      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
+      "old": "Pro celý Ústecký kraj platí nová výstraha ČHMÚ před kluzkými povrchy až do 9. prosince 00:00. Řidiči i chodci mají v Kadani počítat s namrzáním.",
+      "new": "Silnice, chodníky i schody v Kadani jsou namrzlé. Z terénu přicházejí zprávy o pádech chodců. Seniorům doporučujeme odložit zbytečné cesty. Situaci sledujeme.",
+      "count": 4
+    },
+    {
+      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
+      "old": "<p class=\"leadtext\"><strong>Český hydrometeorologický ústav vydal nový bulletin a prodloužil riziko kluzkých povrchů. Pro celý Ústecký kraj, tedy i Kadaň a její místní části, platí výstraha až do středy 9. prosince 00:00.</strong></p>",
+      "new": "<p class=\"leadtext\"><strong>Úterní ráno 8. prosince přineslo do Kadaně velmi nebezpečné podmínky. Silnice, chodníky i venkovní schody jsou namrzlé a podle hlášení z terénu lidé uklouzávají a padají. Zejména seniorům a lidem s omezenou pohyblivostí doporučujeme odložit všechny cesty, které nejsou nezbytně nutné.</strong></p>\n<section id=\"aktualne-ledovka\"><div class=\"alert\"><strong>PRŮBĚŽNĚ AKTUALIZUJEME — 8. prosince 2026</strong><p>Pokud nemusíte, raději nevycházejte. Nabídněte starším sousedům pomoc s nákupem nebo vyzvednutím léků. Zvýšenou opatrnost věnujte schodům, svažitým chodníkům, přechodům a vchodům do domů.</p></div><h2>Aktuální záběr z Kadaně</h2><p>Led může být velmi nenápadný a na první pohled připomínat pouze mokrý asfalt.</p><figure class=\"article-figure\"><img src=\"/ledovka-kadan-20261208-foto.jpg\" alt=\"Namrzlý chodník v Kadani 8. prosince 2026\" width=\"1056\" height=\"1408\" style=\"display:block;width:100%;height:auto;max-height:680px;object-fit:contain;background:#eef0f1\" loading=\"lazy\"><figcaption>Úterní ráno v Kadani. Foto: Naše Kadaň.</figcaption></figure><h2>V ulicích jsou vidět záchranáři a hasiči</h2><p>Redakce zaznamenala pohyb sanitek a hasičských vozidel. Důvody jednotlivých výjezdů ani počty případných zraněných zatím nejsou oficiálně potvrzeny. Aktuální dopravní situaci sledujte na <a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://dopravniinfo.cz/\" target=\"_blank\" rel=\"noopener\">Dopravniinfo.cz – přehled nehod a omezení</a>.</p><h2>Kdy se počasí zlepší?</h2><p>Během dne se očekává oteplení přibližně ke 4 °C a místy déšť. Ani teplota vzduchu nad nulou nemusí znamenat okamžité zlepšení stavu promrzlých chodníků. Ve středu se mohou objevit dešťové i sněhové srážky.</p><h2>Pomozte nám informovat ostatní</h2><p>Informace o nebezpečných úsecích a fotografie nám můžete poslat přes <a style=\"color:#9f2626;text-decoration:underline;font-weight:bold\" href=\"https://wa.me/420603206308\">WhatsApp 603 206 308</a>. Při pořizování záběrů neriskujte vlastní bezpečnost. Situaci průběžně sledujeme.</p></section>",
+      "count": 1
+    },
+    {
+      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
+      "old": "AKTUALIZOVÁNO 8. PROSINCE 2026 · 04:00",
+      "new": "PRŮBĚŽNĚ AKTUALIZUJEME · 8. PROSINCE 2026",
+      "count": 1
+    },
+    {
+      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
+      "old": "2026-12-08T04:00:20+01:00",
+      "new": "2026-12-08T09:45:00+01:00",
+      "count": 2
+    },
+    {
+      "path": "index.html",
+      "old": "ČHMÚ prodloužil výstrahu. Kluzké silnice a chodníky hrozí až do úterní půlnoci",
+      "new": "POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet",
+      "count": 2
+    },
+    {
+      "path": "index.html",
+      "old": "Pro celý Ústecký kraj platí nová výstraha ČHMÚ před kluzkými povrchy až do 9. prosince 00:00. Řidiči i chodci mají v Kadani počítat s namrzáním.",
+      "new": "Silnice, chodníky i schody v Kadani jsou namrzlé. Z terénu přicházejí zprávy o pádech chodců. Seniorům doporučujeme odložit zbytečné cesty. Situaci sledujeme.",
+      "count": 1
+    },
+    {
+      "path": "clanky/index.html",
+      "old": "ČHMÚ prodloužil výstrahu. Kluzké silnice a chodníky hrozí až do úterní půlnoci",
+      "new": "POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet",
+      "count": 3
+    },
+    {
+      "path": "clanky/index.html",
+      "old": "Pro celý Ústecký kraj platí nová výstraha ČHMÚ před kluzkými povrchy až do 9. prosince 00:00. Řidiči i chodci mají v Kadani počítat s namrzáním.",
+      "new": "Silnice, chodníky i schody v Kadani jsou namrzlé. Z terénu přicházejí zprávy o pádech chodců. Seniorům doporučujeme odložit zbytečné cesty. Situaci sledujeme.",
+      "count": 1
+    }
+  ]
+}
