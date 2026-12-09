@@ -35,6 +35,7 @@ const description = criticalNotice?.explanation || (archived
   ? 'Tento článek prochází redakční kontrolou. V receptáři najdete dostupné návody podle druhu výrobku nebo konkrétní bylinky.'
   : cleanDescription(entry.data.description, entry.body));
 const monetizable = isMonetizable(entry) && !criticalNotice && !archived;
+const hasPartnerProducts = entry.data.partnerProducts.length > 0;
 const status = criticalNotice ? 'safety' : archived ? 'archived' : isLegalPage(entry) ? 'legal' : 'published';
 const relatedHub = ({
   sber: ['/domu/sber-bylinek/', 'Průvodce sběrem bylinek'],
@@ -66,9 +67,10 @@ const breadcrumbSchema={ '@context':'https://schema.org','@type':'BreadcrumbList
       {safetyWarnings.length>0&&<aside class="safety-box safety-box--specific"><strong>Důležité upozornění k této bylince</strong><ul>{safetyWarnings.map((warning)=><li>{warning}</li>)}</ul></aside>}
       <div class="article-content"><slot />{showMiddleAd&&<InlineArticleAd entry={entry} placement="middle" />}{showLowerAd&&<InlineArticleAd entry={entry} placement="lower" />}</div>
     </>)}
+    {monetizable&&hasPartnerProducts&&<ProductFeed entry={entry} limit={2} />}
     {monetizable&&<ContextAds entry={entry} placement="primary" />}
     {monetizable && articleTextLength >= 3500 && <GoogleAd placement="article" />}
-    {monetizable&&<ProductFeed entry={entry} limit={2} />}
+    {monetizable&&!hasPartnerProducts&&<ProductFeed entry={entry} limit={2} />}
     <aside class="safety-box"><strong>Bezpečnost na prvním místě</strong><p>Bylinky mohou ovlivňovat léky a nejsou vhodné pro každého. Zvláštní opatrnost je nutná u dětí, těhotných a kojících žen, chronicky nemocných a zvířat.</p></aside>
   </article>
   <script is:inline>

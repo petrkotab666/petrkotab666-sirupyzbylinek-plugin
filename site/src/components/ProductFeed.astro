@@ -11,6 +11,7 @@ interface Product {
   price?: string;
   link: string;
   search?: string;
+  description?: string;
 }
 
 interface Props {
@@ -28,6 +29,8 @@ const {
 } = Astro.props;
 const topic = topicOverride || (entry ? topicKey(entry) : 'bylinky');
 const products = productsJson as Product[];
+const partnerProducts: Product[] = entry?.data.partnerProducts || [];
+const hasPartnerProducts = partnerProducts.length > 0;
 
 const keywordMap: Record<string, string[]> = {
   zdravi: ['imunit', 'vitamin', 'mineral', 'probiot', 'omega', 'zinek', 'selen', 'horcik', 'spanek'],
@@ -55,7 +58,7 @@ const focusedPartners: Record<string, Array<{title:string; text:string; id:strin
 };
 const relatedPartners = entry ? (focusedPartners[topic] || []) : [];
 
-const selected = (topic === 'zvirata' ? [] : products)
+const selected = hasPartnerProducts ? partnerProducts.slice(0, limit) : (topic === 'zvirata' ? [] : products)
   .map((product) => {
     const haystack = (product.search || `${product.title} ${product.brand || ''} ${product.category || ''}`).toLowerCase();
     const score = keywords.reduce((total, keyword) => total + (haystack.includes(keyword) ? 1 : 0), 0);
@@ -69,19 +72,19 @@ const selected = (topic === 'zvirata' ? [] : products)
 <section class="product-feed" aria-label="Doporučené partnerské produkty a obchody">
   <div class="ad-heading">
     <span>Reklama · partnerské nabídky</span>
-    <strong>{heading}</strong>
+    <strong>{hasPartnerProducts ? 'Doporučujeme od našich partnerů' : heading}</strong>
   </div>
-  {topic === 'zvirata' ? (
+  {!hasPartnerProducts && topic === 'zvirata' ? (
     <div class="context-ad-grid">
       <a class="context-ad-card" href="https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=e26bf9fd" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="context-ad-copy"><strong>Bezedná miska</strong><small>Chovatelské potřeby a krmiva</small></span><span class="context-ad-cta">Prohlédnout nabídku →</span></a>
       <a class="context-ad-card" href="https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=ce2e382f" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="context-ad-copy"><strong>PetExpert</strong><small>Pojištění veterinární péče</small></span><span class="context-ad-cta">Prohlédnout nabídku →</span></a>
     </div>
-  ) : relatedPartners.length > 0 ? (
+  ) : !hasPartnerProducts && relatedPartners.length > 0 ? (
     <div class="context-ad-grid">
       {relatedPartners.slice(0, limit).map((partner) => <a class="context-ad-card" href={`https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=${partner.id}`} target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="context-ad-copy"><strong>{partner.title}</strong><small>{partner.text}</small></span><span class="context-ad-cta">Prohlédnout nabídku →</span></a>)}
     </div>
   ) : selected.length > 0 ? (
-    <div class="product-feed-grid">
+    <div class:list={['product-feed-grid', { 'product-feed-grid--selected': hasPartnerProducts }]}>
       {selected.map((product) => (
         <article class="product-card">
           <a href={product.link} target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label={product.title}>
@@ -97,7 +100,8 @@ const selected = (topic === 'zvirata' ? [] : products)
           </a>
           <div class="product-card-body">
             <h3><a href={product.link} target="_blank" rel="nofollow sponsored noopener noreferrer">{product.title}</a></h3>
-            <strong class="product-price">{product.price || 'Cena u prodejce'}</strong>
+            {product.description && <p class="product-description">{product.description}</p>}
+            {!hasPartnerProducts && <strong class="product-price">{product.price || 'Cena u prodejce'}</strong>}
             <a class="product-button" href={product.link} target="_blank" rel="nofollow sponsored noopener noreferrer">Zobrazit nabídku</a>
           </div>
         </article>
@@ -110,3 +114,22 @@ const selected = (topic === 'zvirata' ? [] : products)
   )}
   <p class="ad-disclosure">Dostupnost, vhodnost a cenu ověřte u prodejce. Partnerské odkazy mohou přinést provizi.</p>
 </section>
+<style>
+  .product-feed-grid--selected {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .product-description {
+    margin: 0 0 1rem;
+    color: var(--muted);
+    font-size: .9rem;
+    line-height: 1.5;
+  }
+  .product-feed-grid--selected .product-button {
+    margin-top: auto;
+  }
+  @media (max-width: 560px) {
+    .product-feed-grid--selected {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
