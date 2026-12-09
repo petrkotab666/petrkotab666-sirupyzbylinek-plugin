@@ -21,6 +21,12 @@ const articles = defineCollection({
     draft: z.boolean().default(false),
     recipe: z.boolean().default(false),
     sourceUrl: z.string().url().optional(),
+    partnerProducts: z.array(z.object({
+      title: z.string(),
+      image: z.string().url(),
+      link: z.string().url(),
+      description: z.string().optional(),
+    })).default([]),
   }),
 });
 
