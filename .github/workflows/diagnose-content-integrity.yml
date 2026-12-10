@@ -50,17 +50,33 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git config user.name 'sirupyzbylinek-diagnostic-bot'
-          git config user.email 'actions@users.noreply.github.com'
-          git pull --rebase origin main
-          mkdir -p .diagnostics
-          cp /tmp/content-integrity.log .diagnostics/content-integrity.log
-          cp /tmp/content-integrity-exit-code.txt .diagnostics/content-integrity-exit-code.txt
-          git add .diagnostics/content-integrity.log .diagnostics/content-integrity-exit-code.txt
-          if ! git diff --cached --quiet; then
-            git commit -m 'Uložit diagnostiku obsahového auditu [skip ci]'
-            git push origin HEAD:main
-          fi
+          # Prebuild changes tracked source files. Publish only the two reports
+          # from a separate clean worktree, preserving the build checkout.
+          report_worktree=''
+          trap 'if [ -n "$report_worktree" ]; then git worktree remove "$report_worktree" >/dev/null 2>&1 || true; fi' EXIT
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin main
+            report_base="$(git rev-parse FETCH_HEAD)"
+            report_worktree="$(mktemp -d "${RUNNER_TEMP}/sirupy-diagnostics.XXXXXX")"
+            git worktree add --detach "$report_worktree" "$report_base"
+            mkdir -p "$report_worktree/.diagnostics"
+            cp /tmp/content-integrity.log "$report_worktree/.diagnostics/content-integrity.log"
+            cp /tmp/content-integrity-exit-code.txt "$report_worktree/.diagnostics/content-integrity-exit-code.txt"
+            git -C "$report_worktree" add -- .diagnostics/content-integrity.log .diagnostics/content-integrity-exit-code.txt
+            if git -C "$report_worktree" diff --cached --quiet; then
+              echo 'Content integrity diagnostics are already current.'
+              exit 0
+            fi
+            git -C "$report_worktree" -c user.name='sirupyzbylinek-diagnostic-bot' -c user.email='actions@users.noreply.github.com' commit -m 'Uložit diagnostiku obsahového auditu [skip ci]'
+            if git -C "$report_worktree" push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Report push failed (attempt ${attempt}/3); retrying from the latest main without forcing an update."
+            git worktree remove "$report_worktree"
+            report_worktree=''
+          done
+          echo 'Could not persist content integrity diagnostics after three attempts.' >&2
+          exit 1
       - name: Fail when integrity audit failed
         shell: bash
         run: |
