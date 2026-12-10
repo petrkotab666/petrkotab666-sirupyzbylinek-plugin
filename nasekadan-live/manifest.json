@@ -1,24 +1,808 @@
 {
   "schema": 1,
-  "version": "20261210-zastupitelstvo-live-v1",
-  "files": [
-    {
-      "path": "clanky/zive-zastupitelstvo-kadan-10-prosince-2026.html",
-      "sha256": "afff95693660161c55c397fd7443c807e995c07cfd5361de759038fef2f809f4"
-    }
-  ],
+  "version": "20261210-adsense-editorial-v1",
+  "files": [],
   "patches": [
     {
       "path": "index.html",
-      "old": "<main>",
-      "new": "<main>\n<section id=\"nk-zastupitelstvo-banner-20261210\" class=\"wrap\" aria-label=\"Dnešní zastupitelstvo\" style=\"margin:14px auto\"><a href=\"/clanky/zive-zastupitelstvo-kadan-10-prosince-2026.html\" style=\"display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:#8f2230;color:#fff;text-decoration:none;padding:17px 20px;border-radius:12px;box-shadow:0 3px 14px #0002\"><span><strong style=\"font-size:1.12em\">● ONLINE | Dnešní zastupitelstvo Kadaně</strong><br><span style=\"font-size:.92em\">10. prosince od 15:00 · rozpočet, nemocnice, investice</span></span><strong style=\"border:1px solid #fff9;border-radius:6px;padding:8px 13px\">Sledovat přenos →</strong></a></section>",
-      "count": 1
+      "old": "Na úvodní stránce zůstává vždy několik nejnovějších článků. Nové texty se řadí od nejnovějšího a starší se přesouvají do přehledného archivu, takže žádný článek nezmizí.",
+      "new": "Zprávy, vlastní reportáže a praktické informace z Kadaně a okolí. Starší texty najdete v archivu článků.",
+      "count": 1,
+      "sha256_before": "5e11c91afe22f7a119ff9eab90de41215bd51bfd65e480cfcb7eaa1cf05c68bb",
+      "sha256_after": "763aa5908e1db4492d533fec28524e4e203a1c53505a746b66fd5bd81287fa3f"
     },
     {
-      "path": "clanky/kadan-zastupitelstvo-10-prosince-2026-rozpocet-2027.html",
-      "old": "<h2>Výdaje města mají převýšit příjmy o více než 109 milionů korun</h2>",
-      "new": "<p><strong><a href=\"/clanky/zive-zastupitelstvo-kadan-10-prosince-2026.html\">Sledujte dnes od 15:00 oficiální přenos zastupitelstva na NašeKadaň.cz →</a></strong></p>\n<h2>Výdaje města mají převýšit příjmy o více než 109 milionů korun</h2>",
-      "count": 1
+      "path": "clanky/index.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "eb87c7d4396b2ca5f0eb5a2ac68ec9a991dd2bac67100968c81bfa885c817710",
+      "sha256_after": "ef4b6a65834e6bc9cf7b38d4339a25e8129af89250f129b0080daeb466d5f3ed"
+    },
+    {
+      "path": "clanky/index.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "ef4b6a65834e6bc9cf7b38d4339a25e8129af89250f129b0080daeb466d5f3ed",
+      "sha256_after": "f61ee30d161fc3fd2481d9e4121aa05dfa101f4a12db027bdf238eae86e2458e"
+    },
+    {
+      "path": "clanky/strana-10.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "9e5bdd6063da0b2cdcd946817dc6e211e599a42e0f4786bb85838179127e4680",
+      "sha256_after": "ad72b9b9bba4f441b09f45f22a1a6730487505ba49b7e02a5ccd752115d572a9"
+    },
+    {
+      "path": "clanky/strana-10.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "ad72b9b9bba4f441b09f45f22a1a6730487505ba49b7e02a5ccd752115d572a9",
+      "sha256_after": "9d3b07f5560667d0ec6aceaf8e90e36f962fd45b0b671f8d702f4a3f3997bde1"
+    },
+    {
+      "path": "clanky/strana-11.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "f2ac928246f14153f2d2785f11e7cb81fe861313834b10828479011fff543fe9",
+      "sha256_after": "6713797a85f9225e7cf7bc1def2fd8ac07dae318616a5939c96bb5b0799876d9"
+    },
+    {
+      "path": "clanky/strana-11.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "6713797a85f9225e7cf7bc1def2fd8ac07dae318616a5939c96bb5b0799876d9",
+      "sha256_after": "d1977f86b7bd2b9313b8c108f9a9a55ee336a739eb3d5774ef05d8c75fe44462"
+    },
+    {
+      "path": "clanky/strana-12.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "04a0701949ad52dda7e32621c5a65907a975cb10dc111cba6f8de5d037f66667",
+      "sha256_after": "56041de6caf999aa3ce1dd16b7dab1a36c35d174f62671d8fe1bd9c7ba55e475"
+    },
+    {
+      "path": "clanky/strana-12.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "56041de6caf999aa3ce1dd16b7dab1a36c35d174f62671d8fe1bd9c7ba55e475",
+      "sha256_after": "413cc9878af12280d027ecbfb888beb65df04dbcd6f2e0bc08351593e8cd7103"
+    },
+    {
+      "path": "clanky/strana-13.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "ac2c0a59435347a3e0522c429ce19f9ec21ce11db03aafa53f1b1dd8aa6c7784",
+      "sha256_after": "fa7823b894d72e972c71652db3a0294ea2b8c72a78e2b8e2d1c6d8864273c5ab"
+    },
+    {
+      "path": "clanky/strana-13.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "fa7823b894d72e972c71652db3a0294ea2b8c72a78e2b8e2d1c6d8864273c5ab",
+      "sha256_after": "eff853fea7c2a1a118db1ee1d9a219f4623e84af295e9984bbd2fc3cad5efffb"
+    },
+    {
+      "path": "clanky/strana-14.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "7e58f7c5b7b2f296d9eed7a0ecfcd500ad14ac9d5bd9e4543f719e47fa9f8507",
+      "sha256_after": "3d700534f83cb9fc22949bb9f61da4b3d8b08be6732983a3e1a8de0271fc4beb"
+    },
+    {
+      "path": "clanky/strana-14.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "3d700534f83cb9fc22949bb9f61da4b3d8b08be6732983a3e1a8de0271fc4beb",
+      "sha256_after": "6edf1508fd66d617bb644ee79c56e12fd80e826028c70328b64218aaad991a6a"
+    },
+    {
+      "path": "clanky/strana-15.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "34c6d0a9d79a357df090b27f001f67ab94d0b56a92a8c296b4cf740f8781e1b9",
+      "sha256_after": "ba80c28e745a7c2cef146bd9ea62972bba06a4800c3a5e2241a9e5b87edefeeb"
+    },
+    {
+      "path": "clanky/strana-15.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "ba80c28e745a7c2cef146bd9ea62972bba06a4800c3a5e2241a9e5b87edefeeb",
+      "sha256_after": "9841badcfb5b547b78bdca67d3ee3c0b531224eec611f26058d39592016d7e2c"
+    },
+    {
+      "path": "clanky/strana-16.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "3b3924d04e33f31fb32f1712f4c178865b2dff82a0418e8c0b657797aed05f61",
+      "sha256_after": "176b27412130d31b95027a3c21fe0b9de2a2c1b9cd09d0f06395574c7436e7ef"
+    },
+    {
+      "path": "clanky/strana-16.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "176b27412130d31b95027a3c21fe0b9de2a2c1b9cd09d0f06395574c7436e7ef",
+      "sha256_after": "471a6b9264693bf4e3fdf6a9f4e2b3de4ddb754d76ffa4e2f6d8490d4f4ffa93"
+    },
+    {
+      "path": "clanky/strana-17.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "aed71fa932ce283de0dafd707ee120426b069761de34c7ac10f96c1a1d2bcbf4",
+      "sha256_after": "23e559ab4f4d0a652b786193b12ad573c7449223ac6a30a497f50cdd17e73150"
+    },
+    {
+      "path": "clanky/strana-17.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "23e559ab4f4d0a652b786193b12ad573c7449223ac6a30a497f50cdd17e73150",
+      "sha256_after": "fa6a198323f7317dc9c19321f1882c294c8c325072cdfe68acf826f4dd823b14"
+    },
+    {
+      "path": "clanky/strana-18.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "17de565dc2c59dda75294a0d07e55b211782075b9915af85e4af80fbbd3fdc35",
+      "sha256_after": "2d1c7c9a65d5bc851fcb79177f924837b66cd35560c082744d38f722a7e37224"
+    },
+    {
+      "path": "clanky/strana-18.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "2d1c7c9a65d5bc851fcb79177f924837b66cd35560c082744d38f722a7e37224",
+      "sha256_after": "058a6559fcbbf4f23a5655c4e1e8b1f01e892159e0039b12d18a8dca058945a0"
+    },
+    {
+      "path": "clanky/strana-19.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "dc9755f130d29177d54518a040d7b41314ef10e6f33b835c14aee2721fbf0c73",
+      "sha256_after": "f074ac677f5b35e0be5fef79b93d7fdd4440a7d2f6728d84729654b22a05785f"
+    },
+    {
+      "path": "clanky/strana-19.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "f074ac677f5b35e0be5fef79b93d7fdd4440a7d2f6728d84729654b22a05785f",
+      "sha256_after": "21897125604fb64cba888580e066e3bbca2585bcd621870a8f11783baf11f857"
+    },
+    {
+      "path": "clanky/strana-2.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "222886467233edbf3a77ecddaede99623274937484a9cb424cfbf1b267be3044",
+      "sha256_after": "cb5db5443f387b1f3df4a028f20ffd5f98263599e06a001f40af877560e7cb25"
+    },
+    {
+      "path": "clanky/strana-2.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "cb5db5443f387b1f3df4a028f20ffd5f98263599e06a001f40af877560e7cb25",
+      "sha256_after": "e3fc885e4d945e0efeb35bec4e5aacc21f8cc718b7c98f98f2834259a3ae291c"
+    },
+    {
+      "path": "clanky/strana-20.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "c5caef42bf927576fcfa2ed236f0e3762c18e79952d1f5e4a7892eb6515524d5",
+      "sha256_after": "03f28572f38486e13f223387b58c47db5122c8a9b279a05418da2aab8aac0326"
+    },
+    {
+      "path": "clanky/strana-20.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "03f28572f38486e13f223387b58c47db5122c8a9b279a05418da2aab8aac0326",
+      "sha256_after": "ad1617d66002105ea19a0160645b379b157aab5a502ea62185a97683d5d4027e"
+    },
+    {
+      "path": "clanky/strana-21.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "5b87654f6d8c442c690b8a3946b16d73067ddafd6e8b0a5c9ef8c12b4080a735",
+      "sha256_after": "761d6d32f2e9766f2a4d9e4d586721e82f396660ee1439a5e78bd45d7699ce6b"
+    },
+    {
+      "path": "clanky/strana-21.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "761d6d32f2e9766f2a4d9e4d586721e82f396660ee1439a5e78bd45d7699ce6b",
+      "sha256_after": "59bd9a294e295c774b888f715afeba763cb67b92e88e43f0841f6bd33dd25e45"
+    },
+    {
+      "path": "clanky/strana-22.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "ed924cb8b9d7b6ebc3b10051338ea2ee235bdc4719e19d4aa9b511a47183708f",
+      "sha256_after": "2e516a6e3f4faacad708a4b77ca03ec04916383ca81952f7a6f9b49ee766975a"
+    },
+    {
+      "path": "clanky/strana-22.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "2e516a6e3f4faacad708a4b77ca03ec04916383ca81952f7a6f9b49ee766975a",
+      "sha256_after": "a9fe754b30d4df1bf7aa05a69dc16ae07a95ae091d4623d100a3fa85cfe34516"
+    },
+    {
+      "path": "clanky/strana-23.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "07bf6a044035c5872535bb2675a546061a68515b7a0b124c3824345c34255254",
+      "sha256_after": "d9020f7ff84ae274809c9073a417afe612d6fd4d4f58b283619d4b22b6b7799f"
+    },
+    {
+      "path": "clanky/strana-23.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "d9020f7ff84ae274809c9073a417afe612d6fd4d4f58b283619d4b22b6b7799f",
+      "sha256_after": "79bd5d283a1b7401cfb37c2259521203ef9778c3a48c64d263981b392e62b265"
+    },
+    {
+      "path": "clanky/strana-24.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "329403d19b723b04fa6d892e2188fb98b02dadf275c3dcac06564bc23c8db59a",
+      "sha256_after": "953a80f5009f8c24d8bdf4b1ea575e90052306e8826bf39c3de0c2884f858e7b"
+    },
+    {
+      "path": "clanky/strana-24.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "953a80f5009f8c24d8bdf4b1ea575e90052306e8826bf39c3de0c2884f858e7b",
+      "sha256_after": "95bdb1bf58236f502b1b4371d2e924988f4864eeba0aae16d4e2154e89aa1206"
+    },
+    {
+      "path": "clanky/strana-25.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "3909481deb0e9b05f67cd2471d109aacaa938cb5c12c4f835733b4b782ac03eb",
+      "sha256_after": "6da1d5634b6e6d8c7395c0eab6660d6044d5b3314b042a7b0bfc35ef0c474cbf"
+    },
+    {
+      "path": "clanky/strana-25.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "6da1d5634b6e6d8c7395c0eab6660d6044d5b3314b042a7b0bfc35ef0c474cbf",
+      "sha256_after": "73444c046499f3e1b92dffefd674e52b5956c45fce0af5ffbd0dbb1cb596f2dc"
+    },
+    {
+      "path": "clanky/strana-26.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "0c4434b14c37dadd28732ff0e3b61963f287073805ce0f81a263e1e024dbef97",
+      "sha256_after": "d5a78893cc02c8c51bc82d5e4d936e9aa2a1830b68cf64e7eacf0b7163007fe0"
+    },
+    {
+      "path": "clanky/strana-26.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "d5a78893cc02c8c51bc82d5e4d936e9aa2a1830b68cf64e7eacf0b7163007fe0",
+      "sha256_after": "b73e895dc2726784aa1dfb98e01a0e0f4d3d1000c6c7316f0e694e5a72f861bb"
+    },
+    {
+      "path": "clanky/strana-27.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "3c42c339d6b8b2af0de2a571271fd1a11c8d2524947e04be3156ee78f1794ed0",
+      "sha256_after": "1149c15c9f93098b2a0fa00192f38a85f3c2536e2e4685694c02db0c7ec4c4fb"
+    },
+    {
+      "path": "clanky/strana-27.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "1149c15c9f93098b2a0fa00192f38a85f3c2536e2e4685694c02db0c7ec4c4fb",
+      "sha256_after": "717dd31912e1bc162dd4f2d38e010ac90f1cb13e6171b73baf7a2492c250074c"
+    },
+    {
+      "path": "clanky/strana-28.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "b6cb85125dc1f9e20d9e3c8d6fe734d70d0ea349a0830f99cb689a29ed2f5858",
+      "sha256_after": "94486cd4a823a0f64b5fb717b5c688e78c2660140e7f62966d26ec5de1895916"
+    },
+    {
+      "path": "clanky/strana-28.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "94486cd4a823a0f64b5fb717b5c688e78c2660140e7f62966d26ec5de1895916",
+      "sha256_after": "e2b030aff889b2d6cc963f80bc769dacf462a7133b638b655733f5c05677ac6c"
+    },
+    {
+      "path": "clanky/strana-29.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "c8b16adc4e93325c09ffa11a5348ba104291d11e7c96dc1bf7f4f072590e7691",
+      "sha256_after": "ab61411c8b06e58aefaee828cb4b6131ce36f6977232718fab786eb1c15953f6"
+    },
+    {
+      "path": "clanky/strana-29.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "ab61411c8b06e58aefaee828cb4b6131ce36f6977232718fab786eb1c15953f6",
+      "sha256_after": "8a1a3cdd4620dadf097b1b196daa0ea36b2d3cab258a177775fb807efb6f9004"
+    },
+    {
+      "path": "clanky/strana-3.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "c492ea2eb342cad571ed59c74e1105111f86a2f2cca20492f1b617cf787df37d",
+      "sha256_after": "caae6e9c877d8f55ce855296ac73bf31f3349849dce8e414b9277717d90394e7"
+    },
+    {
+      "path": "clanky/strana-3.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "caae6e9c877d8f55ce855296ac73bf31f3349849dce8e414b9277717d90394e7",
+      "sha256_after": "b4ba92c881a1037e475ac7635b4980f7c93ecd4faa30d88ec03b9c67baa9c4f6"
+    },
+    {
+      "path": "clanky/strana-30.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "ff1e9d0296b9ca5360cbca4df7f8da79228b0e60202383cf9db12884f2333296",
+      "sha256_after": "2d7100204c3e3c3f9c70827fb311949c826051aa0a124aa5de1434e32299d81c"
+    },
+    {
+      "path": "clanky/strana-30.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "2d7100204c3e3c3f9c70827fb311949c826051aa0a124aa5de1434e32299d81c",
+      "sha256_after": "c5627ea8c6ce9a02e21cdb08b4ad12b0972fcb93eeec764fd92ed99a45e8f1ed"
+    },
+    {
+      "path": "clanky/strana-31.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "3ed413e539301b581130c1512f6c4a1b870b70cceee681c69344b8b2f25b1c97",
+      "sha256_after": "ddcd3851aa58772b8965c2cc55c4baf9af0567f1054118a11468b55265d46aea"
+    },
+    {
+      "path": "clanky/strana-31.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "ddcd3851aa58772b8965c2cc55c4baf9af0567f1054118a11468b55265d46aea",
+      "sha256_after": "0c56f360acb129b9a21a400fca6d3fa0af26768a9b364b38982a447f4fc1409b"
+    },
+    {
+      "path": "clanky/strana-32.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "a674a8eee5a720f1abd73b0f91385cff7de003c8642af9d2f4daf4200738ebd9",
+      "sha256_after": "d029188b79305e96906c3469b8e1f2545bcaad714b99368b157aee3885020668"
+    },
+    {
+      "path": "clanky/strana-32.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "d029188b79305e96906c3469b8e1f2545bcaad714b99368b157aee3885020668",
+      "sha256_after": "5a7855d9b64f28b262a5ff50389d94215f72a48f21a60fe01eb42d5dc1a2c24a"
+    },
+    {
+      "path": "clanky/strana-33.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "bda9fd83f48a2faad3fa6d48ca00f16bc0c1d9c1f45ce9ca6e0e177df8847dea",
+      "sha256_after": "8735a445cb2283049d91c10d020c947e7e989f2e988e8072e34c0fdd85b4960c"
+    },
+    {
+      "path": "clanky/strana-33.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "8735a445cb2283049d91c10d020c947e7e989f2e988e8072e34c0fdd85b4960c",
+      "sha256_after": "767fff1a915effe22334246549f08f296a6536ffc41ce2c0c5ca0ab9fac1f9f9"
+    },
+    {
+      "path": "clanky/strana-34.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "4a4b8f875f049d57b33ca1f5f4042d99d5d8f03fcf2586be394defd342253c08",
+      "sha256_after": "703c304197e9703244de59175406c243a7fedf048bc8e695085ee119ef412e4c"
+    },
+    {
+      "path": "clanky/strana-34.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "703c304197e9703244de59175406c243a7fedf048bc8e695085ee119ef412e4c",
+      "sha256_after": "a85936436bc013575ec1204573fae188ab922bf2258ef7804353122a5b7c68b7"
+    },
+    {
+      "path": "clanky/strana-35.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "90b601e8039332fe2373f633856c5d453ce8de8f915a6b79fd825e576d387c2f",
+      "sha256_after": "532e4b7ce44b34d39cecebcccfa8eabd16dd43af9a83c2188523a44743981145"
+    },
+    {
+      "path": "clanky/strana-35.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "532e4b7ce44b34d39cecebcccfa8eabd16dd43af9a83c2188523a44743981145",
+      "sha256_after": "92f6ec103aff21235fc5235cb356c263007f9eefa5f00287dfde74f2986ff10a"
+    },
+    {
+      "path": "clanky/strana-36.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "0d3f3a13179bc8a98141d9de5cc3927b15bb8d864cac05bee2dd36643901ecc0",
+      "sha256_after": "af13b64311ee02bb21e7009867c16bc4c80c41e890b4f1f5396572f80e2fe12c"
+    },
+    {
+      "path": "clanky/strana-36.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "af13b64311ee02bb21e7009867c16bc4c80c41e890b4f1f5396572f80e2fe12c",
+      "sha256_after": "4f463f2aa5d6ce5ebefebecb0a5a569e4502d67621ed1141966316deb56e9aa4"
+    },
+    {
+      "path": "clanky/strana-37.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "74df3db93a9fcc58f1ae73d89b277eb7601e06c24ca274df859dcf72e9bf0229",
+      "sha256_after": "bae811bda68baa2d4688b7511c235961079e61bd4982f25ed00357f93d1706ee"
+    },
+    {
+      "path": "clanky/strana-37.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "bae811bda68baa2d4688b7511c235961079e61bd4982f25ed00357f93d1706ee",
+      "sha256_after": "1ecd48fce460b7a564f9c93b19bb70e69a5e018cfdbccca2b0d7653a1db97675"
+    },
+    {
+      "path": "clanky/strana-38.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "eebce6ba8287441fa4e4c6b470c6172dc994fccf53e08490e89efa76abc3f665",
+      "sha256_after": "94c38c9469924d3c3c851a3bb6707031a7c6fdef866cdaba33ee2c09a3c15e6a"
+    },
+    {
+      "path": "clanky/strana-38.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "94c38c9469924d3c3c851a3bb6707031a7c6fdef866cdaba33ee2c09a3c15e6a",
+      "sha256_after": "06509f6f9ed9302585b94ca6d2ac2b0cbc913d9c55713c920bc52e7845149608"
+    },
+    {
+      "path": "clanky/strana-39.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "e2a40bd754bd9687b8d268eadf0c95761cd80b2d039ca558461e66f116e26bb6",
+      "sha256_after": "25b45c761920ba7c85aebc4c58992dde0838b683a18f65b285dd668eb0be60d9"
+    },
+    {
+      "path": "clanky/strana-39.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "25b45c761920ba7c85aebc4c58992dde0838b683a18f65b285dd668eb0be60d9",
+      "sha256_after": "429b99869c253fc57d3d0abdc6fd7ffe7df08750b903d8764120590f817f1374"
+    },
+    {
+      "path": "clanky/strana-4.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "3d725cea2b270573cf2a87cd052c8acf92a890015a50f839a136f121f1988496",
+      "sha256_after": "58ab1f533780ff6a41a0e066d2fbfbdd3fb3dca5c10be7844073e177922d2c11"
+    },
+    {
+      "path": "clanky/strana-4.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "58ab1f533780ff6a41a0e066d2fbfbdd3fb3dca5c10be7844073e177922d2c11",
+      "sha256_after": "8f7ef1ad7288bc308b556e86984474f11a2cb0d33bf502f46981f855131e42a8"
+    },
+    {
+      "path": "clanky/strana-40.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "b16efebe35ba4934db634e3370ef61661be21358706900c4658f342a4d1b3d6f",
+      "sha256_after": "d17bf082c3ac7c3fbe1bbe653cd2d2451d8a74541889cc37f944cf141bdf581d"
+    },
+    {
+      "path": "clanky/strana-40.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "d17bf082c3ac7c3fbe1bbe653cd2d2451d8a74541889cc37f944cf141bdf581d",
+      "sha256_after": "40eaa7e3b74016ff9fab096bec436b64f269d68d2320e88f300c6d3c9649c85e"
+    },
+    {
+      "path": "clanky/strana-41.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "0ef86d9a179b59154b5dc70702897dbfd7c67245cfb93e3a12ed510dd510f565",
+      "sha256_after": "334c3b91a7e37db8eae883da683df7ed1ccc8080fb7cd5e25c7b81987fb31e28"
+    },
+    {
+      "path": "clanky/strana-41.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "334c3b91a7e37db8eae883da683df7ed1ccc8080fb7cd5e25c7b81987fb31e28",
+      "sha256_after": "3dedad7ac4e10c6296fbc37cc012f37db9bc148c92e0eb49214be97c4f3f347c"
+    },
+    {
+      "path": "clanky/strana-42.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "506050295109940f818d80ef8b94f3b8ee6d51db7228471b054c75293656757a",
+      "sha256_after": "13a197935f832f9d5503c5b0cae27ea83755e3ab026bbc66d1a3bc673b1fd031"
+    },
+    {
+      "path": "clanky/strana-42.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "13a197935f832f9d5503c5b0cae27ea83755e3ab026bbc66d1a3bc673b1fd031",
+      "sha256_after": "798dd060aa21ee087e4acc62baff2429403bc11ab0eb9abe1f29cbcb617aa7a4"
+    },
+    {
+      "path": "clanky/strana-43.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "39f4d37806bc336902e4050b140580cb7bbeca618feb522424adb6d7895f846e",
+      "sha256_after": "e9a35c46aa9f0d2d5a62f651fff16643ec652825dabb0599d83bdda40ef02fd5"
+    },
+    {
+      "path": "clanky/strana-43.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "e9a35c46aa9f0d2d5a62f651fff16643ec652825dabb0599d83bdda40ef02fd5",
+      "sha256_after": "7d2f7c3c320dcc0d61fe74d10f258a9dd6f1c8eecee33b00c2648b22b562b792"
+    },
+    {
+      "path": "clanky/strana-44.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "fe331a903079f712dd66b5b7f7ade342b113164f19c5b6b337eee6ba543b952b",
+      "sha256_after": "db2028168a8a7dc95658daa2eb8bfb513c4415edfd6c6c54ed92820ffe5d466c"
+    },
+    {
+      "path": "clanky/strana-44.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "db2028168a8a7dc95658daa2eb8bfb513c4415edfd6c6c54ed92820ffe5d466c",
+      "sha256_after": "b968c7c417891d01d9aa0ac7f7e5c3db29efce2655845393b6c6c140d0e13542"
+    },
+    {
+      "path": "clanky/strana-45.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "bc7f3b20a1bea39beed7af89b867242c8c636e3f270ce9f140914817611646f7",
+      "sha256_after": "5f239e2faf4cf7a8218ea1d6ebb5d2470e700b86008fbb91734acf21b0714b34"
+    },
+    {
+      "path": "clanky/strana-45.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "5f239e2faf4cf7a8218ea1d6ebb5d2470e700b86008fbb91734acf21b0714b34",
+      "sha256_after": "65575e7ec0b76959d5df8e51035a02cbc247e3b2f75754c73471c13648920c88"
+    },
+    {
+      "path": "clanky/strana-46.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "ea7b81feb2334546c506425ad10f246702111e0ba82b587f30572c044558b349",
+      "sha256_after": "291afcc4e53b1d4fb2a4bb64cc45255fd910188532ca12f9cef69524a5f515f2"
+    },
+    {
+      "path": "clanky/strana-46.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "291afcc4e53b1d4fb2a4bb64cc45255fd910188532ca12f9cef69524a5f515f2",
+      "sha256_after": "2f2b85c4075142e1cefae4680dba4b1b6f3771810c4a94b80efbcd9e0964db48"
+    },
+    {
+      "path": "clanky/strana-47.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "55fc5243ae8237a00c18946d20e6af9f618bf91f69b56d542f8b1d65ba7d60f6",
+      "sha256_after": "86dabc049185d777c8262a020660a65476d1994f90bbdbbee50805eca2a98360"
+    },
+    {
+      "path": "clanky/strana-47.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "86dabc049185d777c8262a020660a65476d1994f90bbdbbee50805eca2a98360",
+      "sha256_after": "db817ee3c184a245e25cd35363457732f710fae74f6d269510451e9b2429cb4b"
+    },
+    {
+      "path": "clanky/strana-48.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "0f92cb37c153f06e1a6bbd96cc5caac40941a5cd8a4ee1b9dedf53a8098a7041",
+      "sha256_after": "3464c77aac8173b8305d7fd471967074b4b38632e9f87386cf91b9726b29e238"
+    },
+    {
+      "path": "clanky/strana-48.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "3464c77aac8173b8305d7fd471967074b4b38632e9f87386cf91b9726b29e238",
+      "sha256_after": "5253f5b7cb8735721669efcdfb2f6845f08d48db18e8c0a1645e52e574df6a9e"
+    },
+    {
+      "path": "clanky/strana-5.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "cb0def11a654f5cd6798a1b7f62b5a7592cfbb3d7426f7537691ec031e5b193b",
+      "sha256_after": "84486fefe0d0a1ee86253e99de6a3d05a9a8a63242d8607b287d2bd1b9903295"
+    },
+    {
+      "path": "clanky/strana-5.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "84486fefe0d0a1ee86253e99de6a3d05a9a8a63242d8607b287d2bd1b9903295",
+      "sha256_after": "1376de8f688ed93ff8b46673ee5b86f7933c4280d29077266bdbec9a0e7eb8a0"
+    },
+    {
+      "path": "clanky/strana-6.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "559fe1e96ee2176672592f5f108bc99b31b94a161bf5083c1ad89ea52bde1434",
+      "sha256_after": "9483d4dd3a47aed356b1ea291525bed42233390720ba873f47c1ef940629ead2"
+    },
+    {
+      "path": "clanky/strana-6.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "9483d4dd3a47aed356b1ea291525bed42233390720ba873f47c1ef940629ead2",
+      "sha256_after": "71c159a0d22d7aecfea16191aa5d76ff84d6c4e17a6dbb5b652f9d614996ef50"
+    },
+    {
+      "path": "clanky/strana-7.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "1ce56552294d664fd77373aee71cf376cc8fc2d87633ce3a098af2281a55fdc0",
+      "sha256_after": "3078586c940749bad5cad40bb9be4403ed6c19a0cc7d3d0fb6284bfdfc864bf2"
+    },
+    {
+      "path": "clanky/strana-7.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "3078586c940749bad5cad40bb9be4403ed6c19a0cc7d3d0fb6284bfdfc864bf2",
+      "sha256_after": "50aa5cff42013de5d914a7e43662e0c544fce1d4d7228629362a4994c763e914"
+    },
+    {
+      "path": "clanky/strana-8.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "38a878324a90dcbde957d01610917776d51bf85980a61cfb8aaa5130ccdd9d85",
+      "sha256_after": "d1a71af4ffa1376c6337ea07c9e3f6479f18b212e47acdea0759e03ae5bc1755"
+    },
+    {
+      "path": "clanky/strana-8.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "d1a71af4ffa1376c6337ea07c9e3f6479f18b212e47acdea0759e03ae5bc1755",
+      "sha256_after": "043d656dc35f2216e9840a0c249b506d5caa031d815fdb23b8a0da9342be938e"
+    },
+    {
+      "path": "clanky/strana-9.html",
+      "old": "Články jsou řazené od nejnovějších. Na úvodní stránce zůstává několik aktuálních textů a všechny starší články jsou trvale dostupné zde.",
+      "new": "Procházejte zprávy a reportáže z Kadaně a okolí od nejnovějších po starší. Další články najdete na následujících stránkách archivu.",
+      "count": 1,
+      "sha256_before": "c340d1eb4e019b48643538e7d4192e676b1619218931c5a066f4c1a77281f506",
+      "sha256_after": "f77016a7cfae86128e72a898071bd94c5eadf022fe4478322dc3a35e99bd97b2"
+    },
+    {
+      "path": "clanky/strana-9.html",
+      "old": "<strong>Pravidlo řazení:</strong> nový článek se objeví nahoře na úvodní stránce i v tomto archivu. Předchozí články se posunou níže, ale z webu se neodstraňují.",
+      "new": "<strong>Hledáte starší zprávu?</strong> Pokračujte další stránkou archivu nebo použijte vyhledávání na webu.",
+      "count": 1,
+      "sha256_before": "f77016a7cfae86128e72a898071bd94c5eadf022fe4478322dc3a35e99bd97b2",
+      "sha256_after": "2bafa4dde99e2e22a537745a81e849c0631d5dca86ef6eef2daf154a0dd565d4"
+    },
+    {
+      "path": "clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html",
+      "old": "Praktické informace z města zveřejňujeme průběžně. Tento článek na Facebook automaticky nepublikujeme.",
+      "new": "Praktické informace z města zveřejňujeme průběžně.",
+      "count": 1,
+      "sha256_before": "a32d5ac265c81a6f72b6a3712e6c5f55cdc4f9e2a5b8d4ed23a66f6b4f9e3fd3",
+      "sha256_after": "2e7885adbe26d66028f2897c41514293a6a8db0df5e55d34575a418d2aa4abea"
+    },
+    {
+      "path": "clanky/hasici-kadan-vycvik-zachrana-voda-nechranice.html",
+      "old": "<h1>Kadaňští hasiči cvičili na Nechranicích záchranu lidí z vody</h1>",
+      "new": "<h1>Kadaňští hasiči cvičili na Nechranicích záchranu lidí z vody</h1><p class=\"meta\"><time datetime=\"2026-07-27T22:35:00+02:00\">27. července 2026 · 22:35</time> · <a href=\"/o-webu/\">Redakce Naše Kadaň</a></p>",
+      "count": 1,
+      "sha256_before": "b3e26537149982d523d297f2bb5b0b987b5f277be331f6bacc6cfb069d23052b",
+      "sha256_after": "78c0383fb05de098f8d3f2ba5cd410864b77e143c43c258151506b2d061390e9"
+    },
+    {
+      "path": "sitemap.xml",
+      "old": "<url><loc>https://nasekadan.cz/clanky/.prunerovska-unified-backup-20261113-0623.html</loc></url>",
+      "new": "",
+      "count": 1,
+      "sha256_before": "ffc059a4a31c0fb96090f99dcda6c3f41adc4668f992cc145628a63f04dec1b1",
+      "sha256_after": "45054bc0e6ac8886c5fb3335fd1a168faa3312de5fd1600585c99637da1824c0"
     }
-  ]
+  ],
+  "deletes": []
 }
