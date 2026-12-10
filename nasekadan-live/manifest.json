@@ -1,68 +1,24 @@
 {
   "schema": 1,
-  "version": "20261208-jarmark-ledovka-second-v2",
-  "files": [],
-  "patches": [
+  "version": "20261210-zastupitelstvo-live-v1",
+  "files": [
     {
-      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "2026-12-04T18:57:04+01:00",
-      "new": "2026-12-08T10:00:00+01:00",
-      "count": 2
-    },
-    {
-      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "<p class=\"tag\">KADAŇ · POČASÍ · VÝSTRAHA ČHMÚ · PRŮBĚŽNĚ AKTUALIZUJEME · 8. PROSINCE 2026 · AKTUALIZOVÁNO 19:57</p>",
-      "new": "<p class=\"tag\">KADAŇ · POČASÍ · VÝSTRAHA ČHMÚ · PRŮBĚŽNĚ AKTUALIZUJEME · 8. PROSINCE 2026 · 10:00 · AKTUALIZOVÁNO 19:57</p>",
-      "count": 1
-    },
-    {
-      "path": "clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html",
-      "old": "<p class=\"leadtext\"><strong>Úterní ráno 8. prosince přineslo do Kadaně velmi nebezpečné podmínky. Silnice, chodníky i venkovní schody jsou namrzlé a podle hlášení z terénu lidé uklouzávají a padají. Zejména seniorům a lidem s omezenou pohyblivostí doporučujeme odložit všechny cesty, které nejsou nezbytně nutné.</strong></p>",
-      "new": "<p class=\"leadtext\"><strong>Úterní ráno 8. prosince přineslo do Kadaně velmi nebezpečné podmínky. Silnice, chodníky i venkovní schody jsou namrzlé a podle hlášení z terénu lidé uklouzávají a padají. Zejména seniorům a lidem s omezenou pohyblivostí doporučujeme odložit všechny cesty, které nejsou nezbytně nutné.</strong></p>\n<p class=\"note\">Dnešní reportáž z 8. prosince v 10:00 navazuje na původní výstrahu zveřejněnou 4. prosince v 18:57. Obě informace jsou spojeny v tomto průběžně aktualizovaném článku.</p>",
-      "count": 1
-    },
-    {
-      "path": "index.html",
-      "old": "<aside class=\"current-aside\">\n      <p class=\"aside-label\">DALŠÍ AKTUÁLNÍ ČLÁNEK</p>\n      <p class=\"aside-date\">8. 12. 2026 v 03:05</p>\n      <h2>KTK dnes vymění páteřní router. Internet může krátce vypadnout</h2>\n      <p>Kabelová televize Kadaň dnes mění páteřní router. Během úterý 8. prosince může internet krátce vypadnout, podle KTK nejvýše na dvě minuty.</p>\n      <a class=\"aside-button\" href=\"/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html\">Přečíst článek →</a>\n      <div class=\"aside-links\"><a href=\"/clanky/\">Všechny články podle data</a></div>\n    </aside>",
-      "new": "<aside class=\"current-aside\">\n      <p class=\"aside-label\">DALŠÍ AKTUÁLNÍ ČLÁNEK</p>\n      <p class=\"aside-date\">8. 12. 2026 v 10:00 · aktualizováno 19:57</p>\n      <h2>POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet</h2>\n      <p>Výstraha před kluzkými povrchy platí do středy 9. prosince v 9:00. Večerní dopravní hlášení upozorňují na nehodu v Chomutově a omezení u Klášterce.</p>\n      <a class=\"aside-button\" href=\"/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html\">Přečíst článek →</a>\n      <div class=\"aside-links\"><a href=\"/clanky/\">Všechny články podle data</a></div>\n    </aside>",
-      "count": 1
-    },
-    {
-      "path": "index.html",
-      "old": "<article class=\"article-card hospital\" data-auto-article=\"vystraha-kluzke-povrchy-kadan-4-7-prosince-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026-0ac2cdf435.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">4. 12. 2026 · 18:57 · KADAŇ · POČASÍ · VÝSTRAHA ČHMÚ · PRŮBĚŽNĚ AKTUALIZUJEME · 8. PROSINCE 2026 · AKTUALIZOVÁNO 19:57</span><h3>POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet</h3><p>Výstraha před kluzkými povrchy platí do středy 9. prosince v 9:00. Večerní dopravní hlášení upozorňují na nehodu v Chomutově a omezení u Klášterce.</p><a class=\"read-more\" href=\"/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html\">Přečíst článek →</a></div>\n    </article>",
-      "new": "",
-      "count": 1
-    },
-    {
-      "path": "index.html",
-      "old": "<div class=\"article-list\">",
-      "new": "<div class=\"article-list\">\n    <article class=\"article-card hospital\" data-auto-article=\"ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"KTK dnes vymění páteřní router. Internet může krátce vypadnout\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026-221baf4a9a.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">8. 12. 2026 · 03:05 · KADAŇ · PRAKTICKÉ INFORMACE · INTERNET · KTK</span><h3>KTK dnes vymění páteřní router. Internet může krátce vypadnout</h3><p>Kabelová televize Kadaň dnes mění páteřní router. Během úterý 8. prosince může internet krátce vypadnout, podle KTK nejvýše na dvě minuty.</p><a class=\"read-more\" href=\"/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html\">Přečíst článek →</a></div>\n    </article>",
-      "count": 1
-    },
-    {
-      "path": "clanky/index.html",
-      "old": "<article class=\"article-card hospital\" data-auto-article=\"ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"KTK dnes vymění páteřní router. Internet může krátce vypadnout\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026-221baf4a9a.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">8. 12. 2026 · 03:05 · KADAŇ · PRAKTICKÉ INFORMACE · INTERNET · KTK</span><h3>KTK dnes vymění páteřní router. Internet může krátce vypadnout</h3><p>Kabelová televize Kadaň dnes mění páteřní router. Během úterý 8. prosince může internet krátce vypadnout, podle KTK nejvýše na dvě minuty.</p><a class=\"read-more\" href=\"/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html\">Přečíst článek →</a></div>\n    </article>",
-      "new": "<article class=\"article-card hospital\" data-auto-article=\"vystraha-kluzke-povrchy-kadan-4-7-prosince-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026-0ac2cdf435.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">8. 12. 2026 · 10:00 · KADAŇ · POČASÍ · VÝSTRAHA ČHMÚ · AKTUALIZOVÁNO 19:57</span><h3>POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet</h3><p>Výstraha před kluzkými povrchy platí do středy 9. prosince v 9:00. Večerní dopravní hlášení upozorňují na nehodu v Chomutově a omezení u Klášterce.</p><a class=\"read-more\" href=\"/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html\">Přečíst článek →</a></div>\n    </article>\n    <article class=\"article-card hospital\" data-auto-article=\"ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"KTK dnes vymění páteřní router. Internet může krátce vypadnout\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026-221baf4a9a.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">8. 12. 2026 · 03:05 · KADAŇ · PRAKTICKÉ INFORMACE · INTERNET · KTK</span><h3>KTK dnes vymění páteřní router. Internet může krátce vypadnout</h3><p>Kabelová televize Kadaň dnes mění páteřní router. Během úterý 8. prosince může internet krátce vypadnout, podle KTK nejvýše na dvě minuty.</p><a class=\"read-more\" href=\"/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html\">Přečíst článek →</a></div>\n    </article>",
-      "count": 1
-    },
-    {
-      "path": "clanky/index.html",
-      "old": "<article class=\"article-card hospital\" data-auto-article=\"vystraha-kluzke-povrchy-kadan-4-7-prosince-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026-0ac2cdf435.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">4. 12. 2026 · 18:57 · KADAŇ · POČASÍ · VÝSTRAHA ČHMÚ · PRŮBĚŽNĚ AKTUALIZUJEME · 8. PROSINCE 2026 · AKTUALIZOVÁNO 19:57</span><h3>POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet</h3><p>Výstraha před kluzkými povrchy platí do středy 9. prosince v 9:00. Večerní dopravní hlášení upozorňují na nehodu v Chomutově a omezení u Klášterce.</p><a class=\"read-more\" href=\"/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html\">Přečíst článek →</a></div>\n    </article>",
-      "new": "",
-      "count": 1
-    },
-    {
-      "path": "rss.xml",
-      "old": "<item>\n      <title>KTK dnes vymění páteřní router. Internet může krátce vypadnout</title>\n      <description>Kabelová televize Kadaň dnes mění páteřní router. Během úterý 8. prosince může internet krátce vypadnout, podle KTK nejvýše na dvě minuty.</description>\n      <link>https://nasekadan.cz/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html</link>\n      <guid isPermaLink=\"true\">https://nasekadan.cz/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html</guid>\n      <pubDate>Tue, 08 Dec 2026 03:05:31 +0100</pubDate>\n      <category>KADAŇ</category>\n      <category>PRAKTICKÉ INFORMACE</category>\n      <category>INTERNET</category>\n      <ns1:image><ns1:url>https://nasekadan.cz/social/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026-221baf4a9a.png</ns1:url></ns1:image>\n      <ns2:lat>50.375984</ns2:lat>\n      <ns2:long>13.271307</ns2:long>\n    </item>",
-      "new": "<item>\n      <title>POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet</title>\n      <description>Výstraha před kluzkými povrchy platí do středy 9. prosince v 9:00. Večerní dopravní hlášení upozorňují na nehodu v Chomutově a omezení u Klášterce.</description>\n      <link>https://nasekadan.cz/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html</link>\n      <guid isPermaLink=\"true\">https://nasekadan.cz/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html</guid>\n      <pubDate>Tue, 08 Dec 2026 10:00:00 +0100</pubDate>\n      <category>KADAŇ</category>\n      <category>POČASÍ</category>\n      <category>VÝSTRAHA ČHMÚ</category>\n      <ns1:image><ns1:url>https://nasekadan.cz/social/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026-0ac2cdf435.png</ns1:url></ns1:image>\n      <ns2:lat>50.375984</ns2:lat>\n      <ns2:long>13.271307</ns2:long>\n    </item>\n    <item>\n      <title>KTK dnes vymění páteřní router. Internet může krátce vypadnout</title>\n      <description>Kabelová televize Kadaň dnes mění páteřní router. Během úterý 8. prosince může internet krátce vypadnout, podle KTK nejvýše na dvě minuty.</description>\n      <link>https://nasekadan.cz/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html</link>\n      <guid isPermaLink=\"true\">https://nasekadan.cz/clanky/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026.html</guid>\n      <pubDate>Tue, 08 Dec 2026 03:05:31 +0100</pubDate>\n      <category>KADAŇ</category>\n      <category>PRAKTICKÉ INFORMACE</category>\n      <category>INTERNET</category>\n      <ns1:image><ns1:url>https://nasekadan.cz/social/ktk-kadan-vymena-paterniho-routeru-kratky-vypadek-internetu-8-prosince-2026-221baf4a9a.png</ns1:url></ns1:image>\n      <ns2:lat>50.375984</ns2:lat>\n      <ns2:long>13.271307</ns2:long>\n    </item>",
-      "count": 1
-    },
-    {
-      "path": "rss.xml",
-      "old": "<item>\n      <title>POZOR! Kadaň pokrývá ledovka, lidé padají na chodnících. Senioři by raději neměli vycházet</title>\n      <description>Výstraha před kluzkými povrchy platí do středy 9. prosince v 9:00. Večerní dopravní hlášení upozorňují na nehodu v Chomutově a omezení u Klášterce.</description>\n      <link>https://nasekadan.cz/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html</link>\n      <guid isPermaLink=\"true\">https://nasekadan.cz/clanky/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026.html</guid>\n      <pubDate>Fri, 04 Dec 2026 18:57:04 +0100</pubDate>\n      <category>KADAŇ</category>\n      <category>POČASÍ</category>\n      <category>VÝSTRAHA ČHMÚ</category>\n      <ns1:image><ns1:url>https://nasekadan.cz/social/vystraha-kluzke-povrchy-kadan-4-7-prosince-2026-0ac2cdf435.png</ns1:url></ns1:image>\n      <ns2:lat>50.375984</ns2:lat>\n      <ns2:long>13.271307</ns2:long>\n    </item>",
-      "new": "",
-      "count": 1
+      "path": "clanky/zive-zastupitelstvo-kadan-10-prosince-2026.html",
+      "sha256": "afff95693660161c55c397fd7443c807e995c07cfd5361de759038fef2f809f4"
     }
   ],
-  "deletes": []
+  "patches": [
+    {
+      "path": "index.html",
+      "old": "<main>",
+      "new": "<main>\n<section id=\"nk-zastupitelstvo-banner-20261210\" class=\"wrap\" aria-label=\"Dnešní zastupitelstvo\" style=\"margin:14px auto\"><a href=\"/clanky/zive-zastupitelstvo-kadan-10-prosince-2026.html\" style=\"display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:#8f2230;color:#fff;text-decoration:none;padding:17px 20px;border-radius:12px;box-shadow:0 3px 14px #0002\"><span><strong style=\"font-size:1.12em\">● ONLINE | Dnešní zastupitelstvo Kadaně</strong><br><span style=\"font-size:.92em\">10. prosince od 15:00 · rozpočet, nemocnice, investice</span></span><strong style=\"border:1px solid #fff9;border-radius:6px;padding:8px 13px\">Sledovat přenos →</strong></a></section>",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-zastupitelstvo-10-prosince-2026-rozpocet-2027.html",
+      "old": "<h2>Výdaje města mají převýšit příjmy o více než 109 milionů korun</h2>",
+      "new": "<p><strong><a href=\"/clanky/zive-zastupitelstvo-kadan-10-prosince-2026.html\">Sledujte dnes od 15:00 oficiální přenos zastupitelstva na NašeKadaň.cz →</a></strong></p>\n<h2>Výdaje města mají převýšit příjmy o více než 109 milionů korun</h2>",
+      "count": 1
+    }
+  ]
 }
