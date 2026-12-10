@@ -136,12 +136,9 @@ jobs:
           fi
           grep -Fq 'heritage-directory__grid' /tmp/co-sbirat.html
           grep -Fq 'Vyberte, co chcete sbírat' /tmp/co-sbirat.html
+          grep -Fq 'data-navigation-ready-count="4"' /tmp/co-sbirat.html
           grep -Fq '/media/generated/co-sbirat/zacatecnici.svg' /tmp/co-sbirat.html
-          grep -Fq '/media/generated/co-sbirat/jaro.svg' /tmp/co-sbirat.html
           grep -Fq '/media/generated/co-sbirat/kvety-nate.svg' /tmp/co-sbirat.html
-          grep -Fq '/media/generated/co-sbirat/plody.svg' /tmp/co-sbirat.html
-          grep -Fq '/media/generated/co-sbirat/pupeny.svg' /tmp/co-sbirat.html
-          grep -Fq '/media/generated/co-sbirat/koreny.svg' /tmp/co-sbirat.html
           grep -Fq '/media/generated/co-sbirat/poznavani.svg' /tmp/co-sbirat.html
           grep -Fq '/media/generated/co-sbirat/sirupy.svg' /tmp/co-sbirat.html
           if grep -Fq '/obrazky/clanky/bylinky-pro-zacatecniky.svg' /tmp/co-sbirat.html; then
@@ -159,6 +156,8 @@ jobs:
           curl -fsS --max-time 30 "${DEPLOYMENT_URL}/osvedcene-recepty/" -o /tmp/recipes.html
           curl -fsS --max-time 30 "${DEPLOYMENT_URL}/site-audit.json" -o /tmp/site-audit.json
           jq -e '.errors | length == 0' /tmp/site-audit.json >/dev/null
+          curl -fsS --max-time 30 "${DEPLOYMENT_URL}/restored-directories-audit.json" -o /tmp/navigation-audit.json
+          jq -e '(.errors | length == 0) and .navigationLinks > 0 and .unavailableNavigationLinks == 0' /tmp/navigation-audit.json >/dev/null
           rm -f /tmp/uploaded-health-*.webp
           for IMAGE in \
             3obr-07cd0380.webp \
@@ -198,10 +197,12 @@ jobs:
               && curl -fsS --max-time 30 -H 'Cache-Control: no-cache' "${BASE}/?v=${CACHE_BUSTER}" -o /tmp/public-home.html \
               && curl -fsS --max-time 30 -H 'Cache-Control: no-cache' "${BASE}/domu/prirodni-lekarna/?v=${CACHE_BUSTER}" -o /tmp/public-health.html \
               && curl -fsS --max-time 30 -H 'Cache-Control: no-cache' "${BASE}/osvedcene-recepty/?v=${CACHE_BUSTER}" -o /tmp/public-recipes.html \
-              && curl -fsS --max-time 30 -H 'Cache-Control: no-cache' "${BASE}/site-audit.json?v=${CACHE_BUSTER}" -o /tmp/public-site-audit.json; then
+              && curl -fsS --max-time 30 -H 'Cache-Control: no-cache' "${BASE}/site-audit.json?v=${CACHE_BUSTER}" -o /tmp/public-site-audit.json \
+              && curl -fsS --max-time 30 -H 'Cache-Control: no-cache' "${BASE}/restored-directories-audit.json?v=${CACHE_BUSTER}" -o /tmp/public-navigation-audit.json; then
               CO_SBIRAT_OK=1
               grep -Fq 'heritage-directory__grid' /tmp/public-co-sbirat.html || CO_SBIRAT_OK=0
               grep -Fq 'Vyberte, co chcete sbírat' /tmp/public-co-sbirat.html || CO_SBIRAT_OK=0
+              grep -Fq 'data-navigation-ready-count="4"' /tmp/public-co-sbirat.html || CO_SBIRAT_OK=0
               grep -Fq '/media/generated/co-sbirat/zacatecnici.svg' /tmp/public-co-sbirat.html || CO_SBIRAT_OK=0
               if grep -Fq '/obrazky/clanky/bylinky-pro-zacatecniky.svg' /tmp/public-co-sbirat.html; then CO_SBIRAT_OK=0; fi
               for IMAGE in zacatecnici.svg jaro.svg kvety-nate.svg plody.svg pupeny.svg koreny.svg poznavani.svg sirupy.svg; do
@@ -242,6 +243,7 @@ jobs:
           PY
                 then
                   if jq -e '.errors | length == 0' /tmp/public-site-audit.json >/dev/null \
+                    && jq -e '(.errors | length == 0) and .navigationLinks > 0 and .unavailableNavigationLinks == 0' /tmp/public-navigation-audit.json >/dev/null \
                     && python3 site/scripts/verify-deployed-article.py /tmp/public-version.txt /tmp/public-article.html /tmp/public-home.html /tmp/public-health.html /tmp/public-recipes.html /tmp/public-clean-article.html; then
                     echo "Production deployment verified successfully, including /domu/co-sbirat/."
                     exit 0

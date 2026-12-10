@@ -1,6 +1,7 @@
 import { readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { load } from 'cheerio';
+import { inspectNavigation } from './navigation-readiness.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
@@ -15,14 +16,14 @@ const restoredHubs = {
       '/sber-bylinek/co-nesbirat/', '/kde-a-kam-sbirat-bylinky/', '/domu/sber-bylinek/zpracovani-bylin/',
     ],
   },
-  'domu/sber-bylinek/kdy-sbirat-bylinky/index.html': { minCards: 8 },
-  'domu/co-sbirat/index.html': { minCards: 8 },
-  'etika-sberu/index.html': { minCards: 6 },
-  'sber-bylinek/co-nesbirat/index.html': { minCards: 6 },
-  'kde-a-kam-sbirat-bylinky/index.html': { minCards: 6 },
-  'domu/sber-bylinek/zpracovani-bylin/index.html': { minCards: 8 },
+  'domu/sber-bylinek/kdy-sbirat-bylinky/index.html': { minCards: 2, requiredLinks: ['/co-sbirat-v-cervnu/', '/jak-spravne-susit-bylinky/'] },
+  'domu/co-sbirat/index.html': { minCards: 4, requiredLinks: ['/bylinky-pro-zacatecniky/', '/co-sbirat-v-cervnu/', '/poznej-bylinku/', '/domaci-sirupy/'] },
+  'etika-sberu/index.html': { minCards: 2, requiredLinks: ['/jak-uchovat-cerstve-bylinky/', '/domu/prirodni-lekarna/'] },
+  'sber-bylinek/co-nesbirat/index.html': { minCards: 4, requiredLinks: ['/poznej-bylinku/', '/nebezpecne-byliny-pro-psy-a-kocky/', '/jak-poznat-kvalitni-susene-bylinky/', '/domu/prirodni-lekarna/'] },
+  'kde-a-kam-sbirat-bylinky/index.html': { minCards: 2, requiredLinks: ['/bylinkovy-kout-na-balkone-nebo-terase/', '/jak-uchovat-cerstve-bylinky/'] },
+  'domu/sber-bylinek/zpracovani-bylin/index.html': { minCards: 7 },
   'osvedcene-recepty/index.html': {
-    minCards: 10,
+    minCards: 8,
     requiredLinks: [
       '/domaci-sirupy/', '/tinktury/', '/recepty-na-domaci-limonady/', '/bylinne-caje/',
       '/bylinne-koupele/', '/bylinne-masti-a-balzamy/', '/bylinne-oleje-a-maceraty/',
@@ -31,15 +32,16 @@ const restoredHubs = {
     ],
   },
   'domaci-sirupy/index.html': {
-    minCards: 8,
+    minCards: 3,
     requiredLinks: [
+      '/kuchynske-bylinne-sirupy/', '/bezovy-sirup/', '/zazvorovy-sirup-s-citronem/',
       '/domaci-sirupy/sirupy-na-dychani/', '/domaci-sirupy/traveni-a-zazivani/',
       '/domaci-sirupy/imunita-a-vitalita/', '/domaci-sirupy/uklidneni-a-spanek/',
       '/domaci-sirupy/mocove-cesty-a-ledviny/', '/domaci-sirupy/pohybovy-aparat-a-kuze/',
     ],
   },
   'tinktury/index.html': {
-    minCards: 9,
+    minCards: 0,
     requiredLinks: [
       '/tinktury/dychaci-cesty-a-nachlazeni/', '/tinktury/tinktury-imunita-dychani/',
       '/tinktury/tinktury-traveni-metabolismus/', '/tinktury/tinktury-spanek-nervy/',
@@ -49,8 +51,9 @@ const restoredHubs = {
     ],
   },
   'recepty-na-domaci-limonady/index.html': {
-    minCards: 8,
+    minCards: 3,
     requiredLinks: [
+      '/matovy-sirup-recept/', '/medunkovy-sirup/', '/zazvorovy-sirup-s-citronem/',
       '/recepty-na-domaci-limonady/limonady-ze-sirupu/',
       '/recepty-na-domaci-limonady/limonady-z-bylinneho-vyluhu/',
       '/recepty-na-domaci-limonady/fresh-limonady/',
@@ -59,8 +62,9 @@ const restoredHubs = {
     ],
   },
   'sirupy-a-recepty-pro-zvirata/index.html': {
-    minCards: 8,
+    minCards: 2,
     requiredLinks: [
+      '/nebezpecne-byliny-pro-psy-a-kocky/',
       '/sirupy-a-recepty-pro-zvirata/dychaci-ustroji-zvirat/',
       '/sirupy-a-recepty-pro-zvirata/imunitni-system-zvirat/',
       '/sirupy-a-recepty-pro-zvirata/klid-a-psychika-zvirat/',
@@ -71,7 +75,7 @@ const restoredHubs = {
     ],
   },
   'tinktury-pro-zvirata-2/index.html': {
-    minCards: 6,
+    minCards: 0,
     requiredLinks: [
       '/tinktury-pro-zvirata-2/t-dychaci-ustroji-zvirat/',
       '/tinktury-pro-zvirata-2/t-imunitni-system-zvirat/',
@@ -82,8 +86,10 @@ const restoredHubs = {
     ],
   },
   'domu/prirodni-lekarna/index.html': {
-    minCards: 9,
+    minCards: 3,
     requiredLinks: [
+      '/nejlepsi-bylinky-na-imunitu-prirodni-ochrana-proti-nemocem/',
+      '/nejlepsi-bylinky-na-traveni-prirodni-pomoc-pri-nadymani-a-bolestech-bricha/',
       '/prirodni-pomocnici-pro-imunitu/',
       '/nejlepsi-bylinky-na-kasel-a-prudusky-prirodni-pomoc-pri-nachlazeni/',
       '/prirodni-pomocnici-pro-traveni-a-zazivani/',
@@ -183,6 +189,8 @@ function cardButton(card) {
   return card.find('.illustrated-directory-copy > b, .heritage-directory__copy > b').first().text().trim();
 }
 
+const navigation = await inspectNavigation(DIST);
+errors.push(...navigation.errors);
 let restoredCardCount = 0;
 let generatedCardVisuals = 0;
 for (const [relative, requirement] of Object.entries(restoredHubs)) {
@@ -197,10 +205,11 @@ for (const [relative, requirement] of Object.entries(restoredHubs)) {
   if (!$('.heritage-hub-hero__copy, .visual-section-hero-copy').length) errors.push(`${relative}: chybí jednotná centrovaná hlavička rozcestníku`);
   if (!$('.heritage-directory .section-heading.centered-heading, .restored-hub-section .section-heading.centered-heading').length) errors.push(`${relative}: chybí centrovaný nadpis obrazového rozcestníku`);
   const reviewState = $('[data-hub-editorial-state]').attr('data-hub-editorial-state');
-  const reviewLimited = (reviewState === 'empty' || reviewState === 'limited') && requirement.minCards === 1;
+  const reviewLimited = reviewState === 'empty' || reviewState === 'limited';
   if (reviewState === 'empty' && (!$('.heritage-directory__review-note').length || !($('meta[name="robots"]').attr('content')||'').includes('noindex'))) errors.push(`${relative}: prázdná rubrika musí mít vysvětlení a noindex`);
   if (reviewLimited && ($('.context-ads,.product-feed').length)) errors.push(`${relative}: rozpracovaná rubrika obsahuje reklamu`);
-  if (cards.length < requirement.minCards && !reviewLimited) errors.push(`${relative}: očekáváno nejméně ${requirement.minCards} obrazových karet, nalezeno ${cards.length}`);
+  if (cards.length < requirement.minCards && reviewState !== 'empty') errors.push(`${relative}: očekáváno nejméně ${requirement.minCards} dostupných obrazových karet, nalezeno ${cards.length}`);
+  if (!cards.length && !reviewLimited) errors.push(`${relative}: aktivní rozcestník neobsahuje žádný dostupný proklik`);
 
   cards.each((index, node) => {
     const card = $(node);
@@ -212,7 +221,9 @@ for (const [relative, requirement] of Object.entries(restoredHubs)) {
   });
 
   for (const href of requirement.requiredLinks || []) {
-    if (!$(`a[href="${href}"]`).length) errors.push(`${relative}: chybí povinný proklik ${href}`);
+    if (navigation.unavailable(href)) {
+      if ($(`a[href="${href}"]`).length) errors.push(`${relative}: odkaz na nedostupnou rubriku ${href} se stále propaguje`);
+    } else if (!$(`a[href="${href}"]`).length) errors.push(`${relative}: chybí povinný dostupný proklik ${href}`);
   }
 
   if (!reviewLimited && !$('.context-ads').length) errors.push(`${relative}: obnovený rozcestník nemá reklamní blok`);
@@ -264,6 +275,8 @@ const report = {
   generatedAt: new Date().toISOString(),
   restoredHubPages: Object.keys(restoredHubs).length,
   restoredDirectoryCards: restoredCardCount,
+  navigationLinks: navigation.navigationLinks,
+  unavailableNavigationLinks: navigation.badLinks.length,
   generatedCardVisuals,
   articlePages,
   fullyMonetizedNonlegalArticles: monetizedArticles,

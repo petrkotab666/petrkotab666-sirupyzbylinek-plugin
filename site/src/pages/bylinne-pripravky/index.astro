@@ -12,20 +12,21 @@ import {
   type PreparationCategory,
 } from '../../data/herbal-preparations';
 
-const categories = Object.entries(preparationCategories) as Array<[PreparationCategory, (typeof preparationCategories)[PreparationCategory]]>;
+const categories = (Object.entries(preparationCategories) as Array<[PreparationCategory, (typeof preparationCategories)[PreparationCategory]]>)
+  .filter(([key]) => preparationsByCategory(key).length > 0);
 const featured = herbalPreparations.filter((recipe) => recipe.featured).slice(0, 9);
 const heroImage = '/obrazky/bylinne-pripravky-hero.svg';
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
   name: 'Bylinné přípravky a domácí recepty',
-  description: 'Rozcestník čajů, koupelí, mastí, olejů, octů, obkladů a kuchyňských bylinných výrobků.',
+  description: 'Rozcestník dostupných čajů, koupelí, mastí, olejů, octů a kuchyňských bylinných výrobků.',
   url: new URL('/bylinne-pripravky/', Astro.site || Astro.url.origin).href,
 };
 ---
 <BaseLayout
   title="Bylinné přípravky – čaje, koupele, masti, oleje a další recepty"
-  description="Kompletní rozcestník domácích bylinných přípravků s přesnými postupy, skladováním a bezpečnostními upozorněními."
+  description="Dostupné domácí bylinné přípravky s postupy, skladováním a bezpečnostními upozorněními."
   canonical="/bylinne-pripravky/"
   image={heroImage}
   structuredData={[schema]}
@@ -42,7 +43,7 @@ const schema = {
 
   <section id="kategorie" class="preparation-category-directory">
     <div class="section-heading centered-heading"><span>Hlavní rozcestník</span><h2>Vyberte si způsob zpracování</h2><p>Receptář má {categories.length} rubrik. Aktuálně je k dispozici {recipeCountLabel(herbalPreparations.length)}.</p></div>
-    <div class="preparation-category-grid">
+    <div class="preparation-category-grid" data-navigation-ready-count={categories.length}>
       {categories.map(([key, meta]) => {
         const recipes = preparationsByCategory(key);
         const image = categoryImage(key);

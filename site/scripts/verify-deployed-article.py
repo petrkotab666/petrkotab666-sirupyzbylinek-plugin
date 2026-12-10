@@ -102,7 +102,10 @@ def main() -> int:
     errors: list[str] = []
 
     for marker, label in (
-        ("expected-restored-natural-pharmacy-cards: 9", "restoration deployment marker"),
+        ("expected-restored-natural-pharmacy-cards: 3", "available natural-pharmacy cards marker"),
+        ("expected-restored-recipe-cards: 8", "available recipe cards marker"),
+        ("expected-navigation-readiness-audit: enabled", "navigation readiness marker"),
+        ("expected-unavailable-navigation-links: 0", "unavailable navigation links marker"),
         ("expected-natural-pharmacy-image-format: webp", "natural-pharmacy WebP marker"),
         ("expected-home-herb-game-image: /media/generated/prirodni-lekarna/bylinkova-herna-photo.webp", "home herb-game marker"),
         ("expected-editorial-integrity-audit: enabled", "editorial integrity marker"),
@@ -154,11 +157,12 @@ def main() -> int:
         errors.append(f"home page contains only {home_cards} photographic main cards")
 
     health_cards = class_token_count(health, "illustrated-directory-card--photo")
-    if health_cards != 9:
-        errors.append(f"natural pharmacy contains {health_cards} restored main cards instead of 9")
+    if health_cards != 3:
+        errors.append(f"natural pharmacy contains {health_cards} available main cards instead of 3")
+    require(health, 'data-navigation-ready-count="3"', "natural-pharmacy ready count", errors)
     health_card_images = photo_card_images(health)
-    if len(health_card_images) != 9:
-        errors.append(f"natural pharmacy contains {len(health_card_images)} card images instead of 9")
+    if len(health_card_images) != 3:
+        errors.append(f"natural pharmacy contains {len(health_card_images)} card images instead of 3")
     wrong_health_images = [
         source
         for source in health_card_images
@@ -170,17 +174,29 @@ def main() -> int:
 
     require(health, "Bylinky přehledně a bezpečně", "natural-pharmacy heading", errors)
     for href in (
-        "/prirodni-pomocnici-pro-imunitu/",
+        "/nejlepsi-bylinky-na-imunitu-prirodni-ochrana-proti-nemocem/",
         "/nejlepsi-bylinky-na-kasel-a-prudusky-prirodni-pomoc-pri-nachlazeni/",
-        "/prirodni-pomocnici-pro-traveni-a-zazivani/",
-        "/tinktury/tinktury-srdce-krevni-obeh/",
-        "/sirupy-a-recepty-pro-zvirata/prirodni-lekarna-pro-zvirata/",
+        "/nejlepsi-bylinky-na-traveni-prirodni-pomoc-pri-nadymani-a-bolestech-bricha/",
     ):
         require(health, f'href="{href}"', f"natural-pharmacy link {href}", errors)
 
     recipe_cards = class_token_count(recipes, "illustrated-directory-card--photo")
-    if recipe_cards != 10:
-        errors.append(f"recipes page contains {recipe_cards} restored main categories instead of 10")
+    if recipe_cards != 8:
+        errors.append(f"recipes page contains {recipe_cards} available main categories instead of 8")
+    require(recipes, 'data-navigation-ready-count="8"', "recipe directory ready count", errors)
+    for href in (
+        "/domaci-sirupy/", "/recepty-na-domaci-limonady/", "/bylinne-caje/",
+        "/bylinne-koupele/", "/bylinne-masti-a-balzamy/", "/bylinne-oleje-a-maceraty/",
+        "/bylinne-octy-a-oxymely/", "/bylinky-v-kuchyni-recepty/",
+    ):
+        require(recipes, f'href="{href}"', f"available recipe category {href}", errors)
+    for label, markup in (("home", home), ("natural pharmacy", health), ("recipes", recipes)):
+        hrefs = re.findall(r'<a\b[^>]*\bhref=[\"\']([^\"\']+)[\"\']', markup, re.I)
+        for href in hrefs:
+            if href.startswith(("/tinktury/", "/tinktury-pro-zvirata-2/", "/bylinne-obklady-a-kloktadla/")):
+                errors.append(f"{label} still links to an empty category: {href}")
+            if href in ("/prirodni-pomocnici-pro-imunitu/", "/prirodni-pomocnici-pro-traveni-a-zazivani/"):
+                errors.append(f"{label} still links to a withdrawn article: {href}")
 
     clean_visible = visible_page_text(clean_article)
     require(clean_article, "Jak uchovat čerstvé bylinky během horkého léta", "rewritten article title", errors)

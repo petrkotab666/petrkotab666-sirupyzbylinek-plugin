@@ -33,6 +33,7 @@ async function loadHtml(relativePath) {
   }
 }
 
+const readyCategoryPaths = [];
 for (const relativePath of categoryPaths) {
   const $ = await loadHtml(relativePath);
   if (!$) continue;
@@ -40,13 +41,25 @@ for (const relativePath of categoryPaths) {
   if (!src.startsWith('/obrazky/recepty-sceny/')) {
     errors.push(`${relativePath}: hero používá nevhodný kartový obrázek "${src}"`);
   }
+  const recipeCount = $('.preparation-grid a[href]').length;
+  if (recipeCount > 0) readyCategoryPaths.push(`/${relativePath}/`);
+  else if (!$('[data-hub-editorial-state="empty"]').length) {
+    errors.push(`${relativePath}: rubrika bez receptů není označena jako prázdná`);
+  }
 }
 
 const directory = await loadHtml('bylinne-pripravky');
 if (directory) {
   const sources = directory('.preparation-category-card > img').map((_, image) => directory(image).attr('src') || '').get();
-  if (sources.length !== categoryPaths.length) {
-    errors.push(`bylinne-pripravky: očekáváno ${categoryPaths.length} kategorií, nalezeno ${sources.length}`);
+  const links = directory('.preparation-category-card[href]').map((_, card) => directory(card).attr('href')).get();
+  if (sources.length !== readyCategoryPaths.length) {
+    errors.push(`bylinne-pripravky: očekáváno ${readyCategoryPaths.length} dostupných kategorií, nalezeno ${sources.length}`);
+  }
+  for (const href of readyCategoryPaths) {
+    if (!links.includes(href)) errors.push(`bylinne-pripravky: chybí dostupná kategorie ${href}`);
+  }
+  for (const href of links) {
+    if (!readyCategoryPaths.includes(href)) errors.push(`bylinne-pripravky: odkazuje na prázdnou kategorii ${href}`);
   }
   for (const src of sources) {
     if (!src.startsWith('/obrazky/recepty-sceny/')) {

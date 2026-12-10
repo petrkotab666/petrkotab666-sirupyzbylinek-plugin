@@ -15,6 +15,13 @@ const NON_ARTICLE_PATHS = new Set([
   '/novinky/',
 ]);
 
+// Imported WordPress directory entries must not appear as individual articles.
+// Their public routes are rendered by dedicated Astro pages instead.
+const GENERATED_PAGE_PATHS = new Set(Object.keys(import.meta.glob('../pages/**/*.astro'))
+  .filter((file) => !file.includes('['))
+  .map((file) => file.replace('../pages', '').replace(/\/index\.astro$/u, '/').replace(/\.astro$/u, '/')));
+const LEGACY_DIRECTORY_PATH = /^\/(?:domaci-sirupy|tinktury|recepty-na-domaci-limonady|sirupy-a-recepty-pro-zvirata|tinktury-pro-zvirata-2)(?:\/|$)/u;
+
 const NON_ARTICLE_TITLES = [
   /^kam pokračovat dál$/iu,
   /^další články(?:,| a|$)/iu,
@@ -156,6 +163,7 @@ export function isAuxiliaryPage(entry: ArticleEntry) {
   const title = entry.data.title?.trim() || '';
   const description = entry.data.description?.trim() || '';
   if (entry.data.draft || NON_ARTICLE_PATHS.has(entry.data.path)) return true;
+  if (GENERATED_PAGE_PATHS.has(entry.data.path) || LEGACY_DIRECTORY_PATH.test(entry.data.path)) return true;
   if (/\/page\/\d+\/$/u.test(entry.data.path)) return true;
   if (NON_ARTICLE_TITLES.some((pattern) => pattern.test(title))) return true;
   if (NON_ARTICLE_DESCRIPTIONS.some((pattern) => pattern.test(description))) return true;

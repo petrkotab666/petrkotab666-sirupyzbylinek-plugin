@@ -46,12 +46,9 @@ jobs:
           for MARKER in \
             'heritage-directory__grid' \
             'Vyberte, co chcete sbírat' \
+            'data-navigation-ready-count="4"' \
             '/media/generated/co-sbirat/zacatecnici.svg' \
-            '/media/generated/co-sbirat/jaro.svg' \
             '/media/generated/co-sbirat/kvety-nate.svg' \
-            '/media/generated/co-sbirat/plody.svg' \
-            '/media/generated/co-sbirat/pupeny.svg' \
-            '/media/generated/co-sbirat/koreny.svg' \
             '/media/generated/co-sbirat/poznavani.svg' \
             '/media/generated/co-sbirat/sirupy.svg'; do
             if ! grep -Fq "$MARKER" /tmp/co-sbirat.html; then
@@ -88,6 +85,12 @@ jobs:
             jq '.errors' /tmp/site-audit.json
             exit 1
           fi
+
+      - name: Verify navigation audit
+        run: |
+          set -euo pipefail
+          curl -fsS --max-time 30 -H 'Cache-Control: no-cache' "https://sirupyzbylinek-astro.pages.dev/restored-directories-audit.json?v=$(date +%s)" -o /tmp/navigation-audit.json
+          jq -e '(.errors | length == 0) and .navigationLinks > 0 and .unavailableNavigationLinks == 0' /tmp/navigation-audit.json >/dev/null
 
       - name: Verify natural pharmacy WebP assets
         run: |
@@ -153,7 +156,10 @@ jobs:
             'Kde a kam sbírat' \
             '/media/original/sber/kde-sbirat.webp' \
             '/media/original/sber/co-sbirat.webp' \
-            '/media/original/sber/co-nesbirat.webp'; do
+            '/media/original/sber/zpracovani-bylin.webp' \
+            'data-navigation-ready-count="2"' \
+            'href="/bylinkovy-kout-na-balkone-nebo-terase/"' \
+            'href="/jak-uchovat-cerstve-bylinky/"'; do
             if ! grep -Fq "$MARKER" /tmp/kde.html; then
               echo "::error::Na /kde-a-kam-sbirat-bylinky/ chybí očekávaný marker: $MARKER"
               exit 1

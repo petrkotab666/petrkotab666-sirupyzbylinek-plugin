@@ -1,5 +1,6 @@
 ---
 import BotanicalArtwork from './BotanicalArtwork.astro';
+import { getNavigationAvailability } from '../lib/navigation-availability';
 
 interface DirectoryItem {
   href: string;
@@ -16,9 +17,11 @@ interface Props {
   class?: string;
 }
 
-const { items, class: className = '' } = Astro.props;
+const { items: requestedItems, class: className = '' } = Astro.props;
+const { isReady } = await getNavigationAvailability();
+const items = requestedItems.filter((item) => isReady(item.href));
 ---
-<div class:list={['illustrated-directory', className]}>
+<div class:list={['illustrated-directory', className]} data-navigation-ready-count={items.length}>
   {items.map((item) => (
     <a class:list={['illustrated-directory-card', item.image && 'illustrated-directory-card--photo']} href={item.href}>
       <span class="illustrated-directory-art" aria-hidden={!item.image ? 'true' : undefined}>

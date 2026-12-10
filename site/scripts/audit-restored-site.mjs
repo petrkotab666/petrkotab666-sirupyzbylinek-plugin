@@ -1,10 +1,13 @@
 import { readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import * as cheerio from 'cheerio';
+import { inspectNavigation } from './navigation-readiness.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
 const errors = [];
+const navigation = await inspectNavigation(DIST);
+errors.push(...navigation.errors);
 const stats = {
   articlePages: 0,
   criticalSafetyPages: 0,
@@ -37,7 +40,9 @@ async function required(relativePath) {
 
 function requireLinks(relativePath, html, links) {
   for (const link of links) {
-    if (!html.includes(`href="${link}"`)) errors.push(`${relativePath}: chybí obnovený odkaz ${link}`);
+    if (navigation.unavailable(link)) {
+      if (html.includes(`href="${link}"`)) errors.push(`${relativePath}: stále propaguje prázdnou rubriku ${link}`);
+    } else if (!html.includes(`href="${link}"`)) errors.push(`${relativePath}: chybí dostupný odkaz ${link}`);
   }
 }
 
@@ -50,8 +55,11 @@ if (!home.includes('/media/generated/prirodni-lekarna/bylinkova-herna-photo.webp
 if ((home.match(/illustrated-directory-card--photo/g) || []).length < 6) errors.push('index.html: všech šest hlavních karet nemá obrazovou grafiku');
 
 const healthCards = (health.match(/illustrated-directory-card--photo/g) || []).length;
-if (healthCards !== 9) errors.push(`Přírodní lékárna: očekáváno 9 hlavních obrazových karet, nalezeno ${healthCards}`);
+const expectedHealthCards = Number(cheerio.load(health)('.illustrated-directory').attr('data-navigation-ready-count'));
+if (!Number.isInteger(expectedHealthCards) || healthCards !== expectedHealthCards || healthCards < 1) errors.push(`Přírodní lékárna: deklarovaný počet dostupných obrazových karet neodpovídá ${healthCards}`);
 requireLinks('domu/prirodni-lekarna/index.html', health, [
+  '/nejlepsi-bylinky-na-imunitu-prirodni-ochrana-proti-nemocem/',
+  '/nejlepsi-bylinky-na-traveni-prirodni-pomoc-pri-nadymani-a-bolestech-bricha/',
   '/prirodni-pomocnici-pro-imunitu/',
   '/nejlepsi-bylinky-na-kasel-a-prudusky-prirodni-pomoc-pri-nachlazeni/',
   '/prirodni-pomocnici-pro-traveni-a-zazivani/',
@@ -68,7 +76,8 @@ requireLinks('domu/prirodni-lekarna/index.html', health, [
 ]);
 
 const recipeCards = (recipes.match(/illustrated-directory-card--photo/g) || []).length;
-if (recipeCards !== 10) errors.push(`Recepty: očekáváno 10 hlavních obrazových karet, nalezeno ${recipeCards}`);
+const expectedRecipeCards = Number(cheerio.load(recipes)('.illustrated-directory').attr('data-navigation-ready-count'));
+if (!Number.isInteger(expectedRecipeCards) || recipeCards !== expectedRecipeCards || recipeCards < 1) errors.push(`Recepty: deklarovaný počet dostupných obrazových karet neodpovídá ${recipeCards}`);
 requireLinks('osvedcene-recepty/index.html', recipes, [
   '/domaci-sirupy/',
   '/tinktury/',
@@ -88,11 +97,12 @@ requireLinks('osvedcene-recepty/index.html', recipes, [
 
 const $tinctures = cheerio.load(tinctures);
 const tinctureCards = $tinctures('.heritage-directory__card');
-if (tinctureCards.length !== 9) errors.push(`Tinktury: očekáváno 9 hlavních karet, nalezeno ${tinctureCards.length}`);
+const expectedTinctureCards = Number($tinctures(".heritage-directory__grid").attr("data-navigation-ready-count"));
+if (!Number.isInteger(expectedTinctureCards) || tinctureCards.length !== expectedTinctureCards) errors.push(`Tinktury: počet dostupných karet neodpovídá ${tinctureCards.length}`);
 const tinctureImages = tinctureCards.find('.heritage-directory__image img').map((_, element) => $tinctures(element).attr('src') || '').get();
 if (tinctureImages.some((src) => !src.endsWith('.webp'))) errors.push(`Tinktury: hlavní karty musí používat WebP obrázky, nalezeno ${JSON.stringify(tinctureImages)}`);
 if (tinctureImages.some((src) => src.includes('/obrazky/clanky/tinktury--'))) errors.push('Tinktury: na hlavním rozcestníku zůstal generický SVG obrázek');
-if (new Set(tinctureImages).size < 8) errors.push(`Tinktury: očekáváno alespoň 8 různých fotografických podkladů, nalezeno ${new Set(tinctureImages).size}`);
+if (new Set(tinctureImages).size < Math.min(8, tinctureCards.length)) errors.push(`Tinktury: očekáváno alespoň 8 různých fotografických podkladů, nalezeno ${new Set(tinctureImages).size}`);
 const tinctureHero = $tinctures('.heritage-hub-hero > img').attr('src') || '';
 if (!tinctureHero.endsWith('.webp')) errors.push(`Tinktury: hlavní hero obrázek není WebP (${tinctureHero})`);
 

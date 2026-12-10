@@ -4,6 +4,7 @@ import BaseLayout from './BaseLayout.astro';
 import ContextAds from '../components/ContextAds.astro';
 import ProductFeed from '../components/ProductFeed.astro';
 import CleanBotanicalArt from '../components/CleanBotanicalArt.astro';
+import { getNavigationAvailability } from '../lib/navigation-availability';
 
 interface HubCard {
   href: string;
@@ -41,7 +42,7 @@ const {
   intro,
   heroImage,
   heroAlt,
-  cards,
+  cards: requestedCards,
   directoryTitle = 'Vyberte si další cestu',
   directoryText = 'Každá karta vede na samostatný přehled nebo praktický návod.',
   adTopic = 'bylinky',
@@ -49,6 +50,9 @@ const {
   feedTopic = adTopic,
   feedHeading = 'Doporučené pomůcky, knihy a suroviny',
 } = Astro.props;
+
+const { isReady } = await getNavigationAvailability();
+const cards = requestedCards.filter((card) => isReady(card.href));
 
 const sourceEntries = await getCollection('articles', ({ data }) => !data.draft && data.path === canonical);
 const legacyRecipeHub = /^\/(?:domaci-sirupy|tinktury|recepty-na-domaci-limonady|sirupy-a-recepty-pro-zvirata|tinktury-pro-zvirata-2)(?:\/|$)/u.test(canonical);
@@ -77,8 +81,8 @@ const schema = {
 };
 ---
 <BaseLayout
-  title={title}
-  description={description}
+  title={hubState === 'empty' ? `${heading} – stav rubriky | Sirupy z bylinek` : title}
+  description={hubState === 'empty' ? 'Rubrika prochází redakční kontrolou. Dostupné postupy najdete v aktuálním receptáři a bylinkovém magazínu.' : description}
   canonical={canonical}
   image={heroImage}
   structuredData={[schema]}
@@ -96,18 +100,18 @@ const schema = {
     <div class="heritage-hub-hero__copy">
       <span>{eyebrow}</span>
       <h1>{heading}</h1>
-      <p>{intro}</p>
+      <p>{hubState === 'empty' ? 'V této rubrice právě nejsou zveřejněné samostatné návody.' : intro}</p>
     </div>
   </header>
 
   <section class="heritage-directory section-wrap" aria-label={directoryTitle} data-hub-editorial-state={hubState}>
     <div class="section-heading centered-heading heritage-directory__heading">
       <span>Tematický rozcestník</span>
-      <h2>{directoryTitle}</h2>
-      <p>{directoryText}</p>
+      <h2>{hubState === 'empty' ? 'Návody procházejí kontrolou' : directoryTitle}</h2>
+      {hubState !== 'empty' && <p>{directoryText}</p>}
     </div>
     {hubState === 'empty' && <div class="safety-box heritage-directory__review-note"><strong>Tato rubrika prochází odbornou a redakční revizí.</strong><p>Dosavadní návody zatím neobsahovaly dostatek ověřených informací. Podívejte se na <a href="/osvedcene-recepty/">přehled receptů</a> nebo <a href="/magazin/">bylinkový magazín</a>.</p></div>}
-    <div class="heritage-directory__grid">
+    <div class="heritage-directory__grid" data-navigation-ready-count={cards.length}>
       {cards.map((card, index) => (
         <a class="heritage-directory__card" href={card.href}>
           <span class:list={['heritage-directory__image', { 'heritage-directory__image--generated': generatedTextArtwork(card.image) }]}>

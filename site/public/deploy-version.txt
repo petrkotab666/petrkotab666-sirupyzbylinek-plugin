@@ -1,16 +1,18 @@
 sirupyzbylinek deployment
-version: 2026-08-15T20:45:00+02:00
-commit-purpose: nasazeni opravy rozcestniku Co sbirat na /domu/co-sbirat/ s cistymi obrazky bez vlozeneho textu
+version: 2026-12-10-navigation-readiness
+commit-purpose: dostupne recepty a clanky v rozcestnicich, bez prazdnych a stazenych cilu
 expected-co-sbirat-page: /domu/co-sbirat/
-expected-co-sbirat-card-count: 8
+expected-co-sbirat-card-count: 4
 expected-co-sbirat-clean-artwork: /media/generated/co-sbirat/zacatecnici.svg
 expected-co-sbirat-no-article-svg-thumbnails: true
 expected-cultivation-category: Pěstování bylinek
 expected-cultivation-image: /obrazky/clanky/nejcastejsi-chyby-pri-pestovani-bylinek.svg
-expected-restored-natural-pharmacy-cards: 9
+expected-restored-natural-pharmacy-cards: 3
 expected-natural-pharmacy-image-format: webp
 expected-natural-pharmacy-sleep-image: /media/generated/prirodni-lekarna/bylinkova-herna-photo.webp
-expected-restored-recipe-cards: 10
+expected-restored-recipe-cards: 8
+expected-navigation-readiness-audit: enabled
+expected-unavailable-navigation-links: 0
 expected-recipe-masti-image: /media/generated/prirodni-lekarna/masti-a-balzamy-v2.webp
 expected-home-photographic-cards: 6
 expected-home-herb-game-image: /media/generated/prirodni-lekarna/bylinkova-herna-photo.webp
