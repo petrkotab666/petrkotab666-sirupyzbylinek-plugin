@@ -47,8 +47,8 @@ const relatedHub = ({
   zdravi: ['/domu/prirodni-lekarna/', 'Bezpečnost a tradiční použití bylin'],
 } as Record<string, [string,string]>)[topicKey(entry)] || ['/magazin/', 'Bylinkový magazín'];
 const articleTextLength = entry.body.replace(/!\[[^\]]*\]\([^)]*\)/gu,' ').replace(/\[[^\]]+\]\([^)]*\)/gu,' ').replace(/<[^>]+>/gu,' ').replace(/\s+/gu,' ').trim().length;
-const showMiddleAd = monetizable && !criticalNotice && articleTextLength >= 3500;
-const showLowerAd = monetizable && !criticalNotice && articleTextLength >= 6500;
+const showMiddleAd = monetizable && !hasPartnerProducts && !criticalNotice && articleTextLength >= 3500;
+const showLowerAd = monetizable && !hasPartnerProducts && !criticalNotice && articleTextLength >= 6500;
 const articleSchema={ '@context':'https://schema.org','@type':'Article',headline:title,description,image:[imageUrl],mainEntityOfPage:canonicalUrl,datePublished:date?.toISOString(),dateModified:(updated||date)?.toISOString(),articleSection:category,inLanguage:'cs-CZ',author:{'@type':'Organization',name:'Redakce Sirupy z bylinek',url:new URL('/',Astro.site||Astro.url.origin).href},publisher:{'@type':'Organization',name:'Sirupy z bylinek',url:new URL('/',Astro.site||Astro.url.origin).href,logo:{'@type':'ImageObject',url:new URL('/media/imported/prirodni-repelenty-proti-komarum-a-klistatum/sirupyzbylineklogo1-1-53a25adc.png',Astro.site||Astro.url.origin).href}}};
 const breadcrumbSchema={ '@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Domů',item:new URL('/',Astro.site||Astro.url.origin).href},{'@type':'ListItem',position:2,name:'Magazín',item:new URL('/magazin/',Astro.site||Astro.url.origin).href},{'@type':'ListItem',position:3,name:title,item:canonicalUrl}]};
 ---
@@ -68,7 +68,7 @@ const breadcrumbSchema={ '@context':'https://schema.org','@type':'BreadcrumbList
       <div class="article-content"><slot />{showMiddleAd&&<InlineArticleAd entry={entry} placement="middle" />}{showLowerAd&&<InlineArticleAd entry={entry} placement="lower" />}</div>
     </>)}
     {monetizable&&hasPartnerProducts&&<ProductFeed entry={entry} limit={2} />}
-    {monetizable&&<ContextAds entry={entry} placement="primary" />}
+    {monetizable&&!hasPartnerProducts&&<ContextAds entry={entry} placement="primary" />}
     {monetizable && articleTextLength >= 3500 && <GoogleAd placement="article" />}
     {monetizable&&!hasPartnerProducts&&<ProductFeed entry={entry} limit={2} />}
     <aside class="safety-box"><strong>Bezpečnost na prvním místě</strong><p>Bylinky mohou ovlivňovat léky a nejsou vhodné pro každého. Zvláštní opatrnost je nutná u dětí, těhotných a kojících žen, chronicky nemocných a zvířat.</p></aside>
