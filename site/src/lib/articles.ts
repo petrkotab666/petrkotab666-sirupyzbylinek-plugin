@@ -60,7 +60,7 @@ const TOPIC_TESTS: Array<[string, RegExp]> = [
   ['pestovani', /pestov|zahrad|sazen|kvetinac|substrat|zalev/u],
   ['zvirata', /\b(?:pes|psi|psa|psu|kocka|kocky|kocku|slepice|slepic|kurata|kurat|drubez|zvire|zvirata|zvirat|kun|kone|kralik|kralici)\b/u],
   ['sber', /sber|sbirat|susit|skladovat|herbar/u],
-  ['zavarovani', /zavar|sklenic|lahv|vick|marmelad|dzem/u],
+  ['zavarovani', /zavar|sklenic|lahv|\bvick|marmelad|dzem/u],
   ['napoje', /limonad|koktejl|napoj|caj|smoothie/u],
   ['recepty', /recept|sirup|tinktur|bonbon|kuchyn|med/u],
   ['krasa', /plet|vlasy|kosmetik|mast|balzam|koupel/u],

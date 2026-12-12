@@ -3,6 +3,7 @@
   "criteria": "Redakční kontrola vykreslených článků: nedostatečný obsah, chybějící suroviny nebo postup, neověřené generické fermentační návody. Dočasné stažení je redakční rozhodnutí, nikoli minimální počet slov požadovaný Googlem.",
   "archivedPaths": [
     "/12-faktu-morsky-kolagen-inca-collagen/",
+    "/5-nejlepsich-jarnich-bylinek-pro-vas-restart-a-energii/",
     "/ananasova-limonada/",
     "/ananasovo-kokosova-limonada/",
     "/andelikova-tinktura-na-krece-a-traveni/",
@@ -53,6 +54,7 @@
     "/bylinky-ktere-nejlepe-osvezi-behem-horkych-letnich-dnu/",
     "/bylinky-pro-kurata/",
     "/bylinky-pro-psy-behem-horkych-letnich-dnu/",
+    "/bylinky-pro-psy/",
     "/bylinky-pro-slepice/",
     "/bylinky-v-dubnu-sber-bylin/",
     "/bylinne-tinktury-na-spani/",
@@ -75,6 +77,7 @@
     "/citronovy-sirup-imunita-posilovac-cev/",
     "/citrusova-limonada/",
     "/co-mohou-slepice-jist/",
+    "/co-muze-pes-jist/",
     "/co-nesmi-pes-jist/",
     "/co-sbirat-v-cervenci/",
     "/co-sbirat-v-kvetnu/",
@@ -129,10 +132,13 @@
     "/jak-na-limonady-ze-sirupu/",
     "/jak-na-macerovane-limonady/",
     "/jak-na-water-kefir/",
+    "/jak-poznat-kvalitni-susene-bylinky/",
     "/jak-pripravit-domaci-bylinkovy-ledovy-caj/",
     "/jak-zalozit-bylinkovy-zahon/",
+    "/jarni-detox-organismu/",
     "/jarni-linani-u-psa-jak-ho-zvladnout-prirozene-a-bez-stresu/",
     "/jarni-ocista-u-psu-a-kocek/",
+    "/jarni-restart-po-velikonocich-detox/",
     "/jedlovy-sirup-balzam-na-prudusky-a-plice/",
     "/jehlicovy-sirup-recept-na-ledviny-a-otoky/",
     "/jehlivovy-sirup-recept-na-kasel/",
@@ -239,6 +245,7 @@
     "/natrznikova-tinktura-na-strevni-potize/",
     "/nealko-bylinkove-koktejly/",
     "/nejlepsi-bylinky-do-domacich-limonad/",
+    "/nejlepsi-bylinky-na-jatra-a-zlucnik-prirodni-detox-a-regenerace-organismu/",
     "/nejlepsi-bylinky-na-spanek-a-uklidneni-prirodni-pomoc-pri-nespavosti-a-stresu/",
     "/nejlepsi-bylinky-pro-relaxaci/",
     "/nejlepsi-bylinky-pro-zeny/",
@@ -394,6 +401,7 @@
     "/velky-pruvodce-breznovym-sberem-od-zlateho-podbelu-po-silu-skrytou-v-korenech/",
     "/violkova-tinktura-prirodni-sila-pro-prudusky-a-cistou-plet/",
     "/visnovy-sirup/",
+    "/vitahit/",
     "/vrbovkova-tinktura-prostata-a-mocove-cesty/",
     "/vrbovkovy-sirup-recept-na-prostatu/",
     "/vresovy-sirup-recept-na-ledviny-a-spanek/",
@@ -444,5 +452,21 @@
     "/nejcastejsi-chyby-pri-pestovani-bylinek/",
     "/vanocni-bylinkova-spizirna/",
     "/zazvorovy-sirup-s-citronem/"
+  ],
+  "followUpAudits": [
+    {
+      "date": "2026-12-12",
+      "reason": "Kontrola veřejného HTML: sedm převážně shodných šablon s prázdnými oddíly a převzatý katalog Vitahit s cizími recenzemi a chybnými odkazy. Původní zdroje zůstávají uchovány; stažené stránky nejsou publikované články.",
+      "archivedPaths": [
+        "/vitahit/",
+        "/5-nejlepsich-jarnich-bylinek-pro-vas-restart-a-energii/",
+        "/bylinky-pro-psy/",
+        "/co-muze-pes-jist/",
+        "/jak-poznat-kvalitni-susene-bylinky/",
+        "/jarni-detox-organismu/",
+        "/jarni-restart-po-velikonocich-detox/",
+        "/nejlepsi-bylinky-na-jatra-a-zlucnik-prirodni-detox-a-regenerace-organismu/"
+      ]
+    }
   ]
 }

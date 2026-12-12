@@ -1,6 +1,6 @@
 sirupyzbylinek deployment
-version: 2026-12-10-navigation-readiness
-commit-purpose: dostupne recepty a clanky v rozcestnicich, bez prazdnych a stazenych cilu
+version: 2026-12-12-editorial-audit
+commit-purpose: osm dolozenych nizkohodnotnych textu v archivu, bezpecnostni opravy noindex, poctive popisy a klidne male rozcestniky
 expected-co-sbirat-page: /domu/co-sbirat/
 expected-co-sbirat-card-count: 4
 expected-co-sbirat-clean-artwork: /media/generated/co-sbirat/zacatecnici.svg

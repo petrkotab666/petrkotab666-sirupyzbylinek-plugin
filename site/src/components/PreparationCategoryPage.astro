@@ -17,6 +17,8 @@ const { category } = Astro.props;
 const meta = preparationCategories[category];
 const recipes = preparationsByCategory(category);
 const image = categoryImage(category);
+// Use the same small-directory treatment as HeritageHubLayout.
+const hubState = recipes.length === 0 ? 'empty' : recipes.length < 3 ? 'limited' : 'active';
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
@@ -43,7 +45,7 @@ const schema = {
   structuredData={[schema]}
   noindex={!recipes.length}
 >
-  <section class="preparation-category-hero" data-hub-editorial-state={recipes.length ? undefined : "empty"}>
+  <section class="preparation-category-hero" data-hub-editorial-state={hubState}>
     <div>
       <a href="/osvedcene-recepty/">Recepty a domácí výroba</a><p><a href="/recepty-podle-bylinek/">Hledat podle bylinky</a></p>
       <h1>{meta.title}</h1>
@@ -58,8 +60,8 @@ const schema = {
     <div class="preparation-grid">{recipes.map((recipe) => <PreparationCard recipe={recipe} />)}</div>
   </section>
 
-  {recipes.length > 0 && <ContextAds topic="recepty" heading={`Pomůcky a suroviny: ${meta.title}`} />}
-  {recipes.length > 0 && <ProductFeed topic="recepty" heading="Doporučené vybavení pro domácí výrobu" />}
+  {hubState === 'active' && <ContextAds topic="recepty" heading={`Pomůcky a suroviny: ${meta.title}`} />}
+  {hubState === 'active' && <ProductFeed topic="recepty" heading="Doporučené vybavení pro domácí výrobu" />}
 </BaseLayout>
 
 <style>
