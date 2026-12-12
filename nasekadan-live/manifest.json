@@ -1,303 +1,327 @@
 {
   "schema": 1,
-  "version": "20261212-retired-script-references-v1",
+  "version": "20261212-retire-heat-block-v1",
   "files": [],
   "patches": [
     {
-      "path": "clanky/apolena-svabikova-me-birmingham-25-misto-2026.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/ano-mimoradne-zastupitelstvo-nemocnice-kadan.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "53c95018d00b5078e18e8ab6b6b5046172f8515bc7443f3d0dead18f1690aec7",
-      "sha_after": "a9a9f9b66c837214035de5608833fdd82cb934464e1911636b942bbff4865a5e"
+      "sha256_before": "c88c002a75b957e409d477c1272337674fa8eadd2a32b02552a061d3bbc9d756",
+      "sha256_after": "e83669c38183daeaf4a8c88eceec076ec0870ceaf190fe75b8ab95d4b94aa117"
     },
     {
-      "path": "clanky/cesky-hokej-uznal-chyby-rozhodciho-sk-kadan-2-listopadu-2026.html",
-      "old": "<script src=\"/article-share.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/arc-med-nemocnice-kadan.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "0b41cc83fce20587d109b79d6dc76cebce5249390757953313e9e15e518c6901",
-      "sha_after": "89ea05abe497318dd472bf5163319287e91f8740ca89d4befc25de384a072806"
+      "sha256_before": "c6169f4f0ec27502d43adfbbe7f1aaa332367359af6f9f8691644353fc3256eb",
+      "sha256_after": "0236d5cf221cb3962d8dcc12dad8eafade75b1f553e26bfe63a058e0ffc267b0"
     },
     {
-      "path": "clanky/cyklomycka-pitko-dopravni-hriste-kadan-2026.html",
-      "old": "<script src=\"/footer.js?v=20260726-event-hotfix-2\"></script>",
-      "new": "<!-- Legacy optional script retired: footer.js -->",
+      "path": "clanky/avies-nemocnice-kadan.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "5d8df50330fe666c5eaf5e6858aaf874c45149ec18ad8468759e029eb9a12944",
-      "sha_after": "a720d78118a9b0c8b1308c985dc73c07448c92f119f1795dcefc9ef1e85d5a66"
+      "sha256_before": "c54e3739944f830a7642d0beb6fc3625b1e81e228dc29319dd84d92cdb693502",
+      "sha256_after": "fae357f39359de684cb925a7a6579bd3d4068eddb28111dd2633b61cab6ab160"
     },
     {
-      "path": "clanky/drony-cez-prunerov-vernerov-zari-2026.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/chomutov-komunalni-volby-prezkum-soud-mame-radi-chomutov-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "73038324039474a066b7dbf4a549bd0c4de74d8a9d7cd4ccac6a7bff5f6fef0b",
-      "sha_after": "80253a560ebe91590bc6c31e00b462e35ec5bbd17e41c3cfd18eee3247c60a4e"
+      "sha256_before": "f9a64624170e898dc69c1a1530d140b28600514b71c68b058fc0453288ecc720",
+      "sha256_after": "7b028aa1526d50e5589dad075fd38423cab4075130f5267c6dfd8a9091e2ed20"
     },
     {
-      "path": "clanky/hokej-kadan-kobra-praha-5-4-9-prosince-2026.html",
-      "old": "<script src=\"/article-share.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/dopravni-nehoda-se-zranenim-kadan-24-cervence-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "201d5dd15e17c31960b1b44b3ee2ebd464297bf40351f2c6db43dccb11596ef4",
-      "sha_after": "04ba0067c275a9f6b7d4f877c04365891b720f34a5ea6f12d0f8d686c14918e6"
+      "sha256_before": "d6e80b966c39926091af58b6ace3c4efe7174fa8e1e06ce6c30aeaf4eca72bd6",
+      "sha256_after": "b23b8739e877e0e245e734234b58e847a3538097948c01aa713b38eda01b109b"
     },
     {
-      "path": "clanky/hokej-pisek-kadan-5-4-5-prosince-2026.html",
-      "old": "<script src=\"/article-share.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/dva-gymnaste-kadan-mistrovstvi-evropy-teamgym-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "609bfc4d7cf5537f67eb4aacf4143d0d4e8273697045273871fc510f230adaeb",
-      "sha_after": "730230c4ed5e715472a156a04952c4770b4b07f1316b9bdd230d51ddc917612d"
+      "sha256_before": "066a8e833c2fef1cf437470d624472202cefd263ff20f8488c844e9ed516276d",
+      "sha256_after": "0fd756897df450e9dfa67d05a08c0f3bbc80627d2c4acbb02e1e507f31b7fd35"
     },
     {
-      "path": "clanky/hossner-750-tisic-mesicne-fact-check-zari-2026.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/epetice-nemocnice-kadan.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "106c61f61e8b395f549270b2c8c966aa7a7e42d8b0bafd737d6cca8edabd34cd",
-      "sha_after": "15a10df93e8ed5b0b45fa17427b1bdd249bc18589d10a45004af542f69b2bd94"
+      "sha256_before": "a2ed61903ec0a552a44d622f7a8f07b002bbecaaf97235df486297e3f3fa1579",
+      "sha256_after": "0f4c0c173322e4a676bb4c0586f164ee36688084cde41fd82117fb50a64e164e"
     },
     {
-      "path": "clanky/kadan-cheb-prohra-1-4-priprava-2026.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/gymnastika-kadan-treneri-prosinec-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "e2c87264d10eaf85bad70c43b359b81ec7c2969a66a648f212f5eb142eede73f",
-      "sha_after": "c683e2ae9d9b0f89e7b461c4490b08bd9f28150b83d3f1137bbdbf51f4cce907"
+      "sha256_before": "a5ee76df6e3d8f4e13844f947c8cc36527f28a6e312bf79bbe9922a12a57401a",
+      "sha256_after": "25411b3213f054818f749a0277846c5078b609a63752656d7dc4675ebaa4c9a1"
     },
     {
-      "path": "clanky/kadansky-klaster-agent-cerich.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/hasici-kadan-vycvik-zachrana-voda-nechranice.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "e511020c37f7117c547cb0f8e39175defaa5f81a8f48cb6d089dd1f01cd6cfee",
-      "sha_after": "c4976d12ee9c5ef008cb1f3d8e2b477ab3ba154246aa17da611d73dd7a62c1ea"
+      "sha256_before": "78c0383fb05de098f8d3f2ba5cd410864b77e143c43c258151506b2d061390e9",
+      "sha256_after": "406c69f40f2d312fdc413c8f975694cb4f80cd600b7c7540c742dabf6e0935aa"
     },
     {
-      "path": "clanky/kadansky-klaster-akce-domino-1981.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/interni-ambulance-nemocnice-kadan-uzavrena-cervenec-srpen-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "deb83d322d8177d7cdace30bda0d4a772b5fc74fbc3b590df8aa572f413935cc",
-      "sha_after": "15357dbe5cad222512f41cac3122116d16940ae12082c5d24352fb95ef02edc4"
+      "sha256_before": "cb7aece3268661281eb474506da3f082feff5658b2b111aa35b5b77cf38930b2",
+      "sha256_after": "b8408a9a3eb610a9055da36603e2fa270e1b58b9ff3f8f83e5381e1964ef6f80"
     },
     {
-      "path": "clanky/kam-v-kadani-a-okoli-12-18-rijna-2026.html",
-      "old": "<script defer src=\"/footer.js?v=20260805-event-hotfix-3\"></script>",
-      "new": "<!-- Legacy optional script retired: footer.js -->",
+      "path": "clanky/jan-milota-cena-hejtmana-usteckeho-kraje-2025-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "8e66975656ba789c54e69ed971549bfa1f3a911bd548e570b2e7f86650bd7d23",
-      "sha_after": "0383e3be186a87dcdae0fee5b29d740675c4663aa044d83be42100e3d5487aa1"
+      "sha256_before": "881bf3d297840758e5f3cbcf026b1ea8614e899c9b6d71459697711f08b59326",
+      "sha256_after": "e252c959f16556b6835019950efaf12a4d3855b24046fea967d0bfc7de5ee2e2"
     },
     {
-      "path": "clanky/kam-v-kadani-a-okoli-14-20-zari-2026.html",
-      "old": "<script defer src=\"/footer.js?v=20260805-event-hotfix-3\"></script>",
-      "new": "<!-- Legacy optional script retired: footer.js -->",
+      "path": "clanky/kadan-podvod-pelety-50-tisic-online-nakupy-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "100aa0d38c1e5ae36e7f18f3f8ed01e2500a63057d339e20442f64e96d10e1d2",
-      "sha_after": "799ac1e3c7febedaa2bd8f3fdda9da99a09346a0290a395baf0696812d3c9896"
+      "sha256_before": "f2b29856e0a6dab7f86ea12ffadc36de41a773fe7bb6e6df03f61c58cec7a743",
+      "sha256_after": "a3b48a1f953468ea32338103c44edc8b48cda5c96ca58d940aec329ff938b583"
     },
     {
-      "path": "clanky/kam-v-kadani-a-okoli-21-27-zari-2026.html",
-      "old": "<script defer src=\"/footer.js?v=20260805-event-hotfix-3\"></script>",
-      "new": "<!-- Legacy optional script retired: footer.js -->",
+      "path": "clanky/kadan-tropicke-dny-koupaliste-cervenec-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "01d3a19be144fb3d344387d6bcac7e1c5f6d307a6c58551fbbd3419a8475a101",
-      "sha_after": "c184809bbfb0bb12f3c29a27ca67d74595b94d38020eb97d15eaa78bdca3b9d9"
+      "sha256_before": "ca329f1c6a5476bfe8555a0fa45d200121a1a2af5dce64b47e05eb38c2f28126",
+      "sha256_after": "556723de3f90b75afba7abbeeab4c488d21ec7bb3a8575041004be6dd72dcd13"
     },
     {
-      "path": "clanky/kam-v-kadani-a-okoli-28-zari-4-rijna-2026.html",
-      "old": "<script defer src=\"/footer.js?v=20260805-event-hotfix-3\"></script>",
-      "new": "<!-- Legacy optional script retired: footer.js -->",
+      "path": "clanky/kam-v-kadani-a-okoli-27-cervence-2-srpna-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "11bc56399adb61c21308e28462918c726e5fde90620f2bceec01a0414e99601f",
-      "sha_after": "9ff6114368271a4fa9b5e10d6bb57f236e02d15f51646fb745b9d7baa56e8328"
+      "sha256_before": "a5d7a592a06c0f12b112d8bd1503ca6a6c970440627a7b8547a0643ea2cd1f47",
+      "sha256_after": "986d995a3458fafe2f222ff1c7bea608e8536e557d26b872374119f32e4f2e67"
     },
     {
-      "path": "clanky/kam-v-kadani-a-okoli-5-11-rijna-2026.html",
-      "old": "<script defer src=\"/footer.js?v=20260805-event-hotfix-3\"></script>",
-      "new": "<!-- Legacy optional script retired: footer.js -->",
+      "path": "clanky/kolobezky-hriste-detektor-kovu-kadan.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "b68f496123993b6e0c61572a8579f10d40b7b470bd3149a4672871cfa8d5c1b3",
-      "sha_after": "6dea3a37cf4313921417878b104cdd3b431e05967d1224e82cbb0766b4e81ed2"
+      "sha256_before": "c8cbde1b281a03b5c38c5be7dfafcdb6bc657a34341667d9afcb8adc4f12b844",
+      "sha256_after": "d1ce81bc867aea6d8e691e1b126ba7de1143b8993e1393a6f91166535023ce01"
     },
     {
-      "path": "clanky/losenicky-hossner-soud-policie-vyhruzky-nemocnice-kadan-2026.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/martin-kadlec-navrat-hokej-kadan-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "4b56aceda50e615d8b352b755c07ad4e60d8449483571c42f3a02b49d4269f76",
-      "sha_after": "71b270b8212a92799b0d9f92b3d9a71646dbb3f9a7f2c98b62c0e04face9bc52"
+      "sha256_before": "959416890fc99cb089a67bfd4d8ab1c8cde39d29ec3692edf44f47621551bc40",
+      "sha256_after": "06c7fc162bcb26771bad7b824e3f5352ccc3dee26898b70aed75b84a9b8bbbbd"
     },
     {
-      "path": "clanky/nemocnice-kadan-centrum-esteticke-mediciny-5-listopadu-2026.html",
-      "old": "<script src=\"/article-share.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/mestska-policie-kadan-fakta-diskuse-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "f4f8f151c4fc0632eb2c4847fa6174c38311122df21f9a2426c625685b479f64",
-      "sha_after": "f5c610e730e66a9d5880a6dc3d72e9f4925f837fccc889a5ab35e09e21c61441"
+      "sha256_before": "c034d5c504dfa21adc388914d654ae886ea661de0f50bd593f4d28a3e06cf130",
+      "sha256_after": "03fdae2ab494b9f10f3f34e2ef2e2424517199e0717adb0e1792b25aa8eb410f"
     },
     {
-      "path": "clanky/nemocnice-kadan-vanocni-uzavreni-transfuznich-center-18-prosince-2026.html",
-      "old": "<script src=\"/promos.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: promos.js -->",
+      "path": "clanky/mestske-byty-kadan-nabidka-srpen-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "3b185e784aaf05ee32a5359034ed0fdc9d0ed1cfe188a7a87dc6bab222e41e33",
-      "sha_after": "5d53c3aa36d29f14cc08938b0d53bac98db36ad8cc3d23cf9843f37ba97eaf28"
+      "sha256_before": "173befe9133e68c02ad0eddce9bdd2d56d3c67b24325b696e9e5d51fbe919755",
+      "sha256_after": "1536f99c5252b222edae65e418bfd14c2a809da298953f4f3da7b7ce20641efe"
     },
     {
-      "path": "clanky/ods-kadan-odpovedi-nase-kadan-2026.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/mve-hradiste-nova-vodni-elektrarna-2026.html",
+      "old": "<script src=\"/horko-feed.js\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "0c8cf4e3daa3539976483b2fc613a68a9e326a0d029558e65bec87d8d60a6cba",
-      "sha_after": "8c53c1453c005b22205a40e1761248a7246d47daf5d0def81d26a86d6cee7d4e"
+      "sha256_before": "c1f0812a06129a4716374cf91c700513425f23c0728d1940bc26143a111f7f29",
+      "sha256_after": "11308de00569b969af540f869cfe971381686e96e72c3d9ec1888f8881f167db"
     },
     {
-      "path": "clanky/ozveny-kadanskeho-pohadkoveho-festivalu-2026.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/nebezpeci-pozaru-ustecky-kraj-kadan-2026.html",
+      "old": "<script src=\"/horko-feed.js\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "f598bf29a4964d24a64d3b221c17219745129e4ed3e86870377279e1f48e1219",
-      "sha_after": "0a4e19e15cd2fed36a35dc8e1da9db1d58f1fa12d01eac5caa517511bcda6b8f"
+      "sha256_before": "24f56ff3b17b9f5ddecebc9129194e27f89cd502ccae3ff3b12660e9aa0a4769",
+      "sha256_after": "43fe443c58b07b13a122a0a86db4ab111072c249e899268269e9a771b2e8f8ea"
     },
     {
-      "path": "clanky/ozveny-pohadkoveho-festivalu-reportaz-cellar-band-2026.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/nehoda-autobus-auto-golovinova-kadan-24-listopadu-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "f4e95e11f988cefa8f8b63d998e2e30b290174be62eac2f2f176a5809285ae36",
-      "sha_after": "1cde7337059c270839ef88a12e503a625cbc4ce866f84e40e651a5455d407562"
+      "sha256_before": "d17dd87b887bd104af214c713945a7835831bf706da85ac2b5d1275735fa8518",
+      "sha256_after": "8f9c2d157f2a631c5ac5c67ab6990da3f27aba9ca294371ed069d580b59501e0"
     },
     {
-      "path": "clanky/pet-kandidatu-podcast-ano-ucast-odmitlo-kadan-volby-2026.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/nemocnice-kadan-darovala-82-luzek-ukrajine.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "1e4517dcc9c09f0b08fbdc5e3ffd3a8d0c1392a5f9494c19dfbc9dc7a41f7a94",
-      "sha_after": "e9f2e6a1436baacdf18fccbd6cd2687e4ace9d095030d92a82e201e00188ac87"
+      "sha256_before": "afe594da4a8a34ed9edb7e8c2d19a8bd7753c28855d614bfc5b6207da3ef223f",
+      "sha256_after": "ef81742144699e977b630db2be824ee5f0ed16d1ec95cb0a69bd94dac9d44000"
     },
     {
-      "path": "clanky/petipsy-rokle-ii224-uplna-uzavirka-zari-rijen-2026.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/nemocnice-kadan-nove-vedeni-pavel-marek-jiri-vlas.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "72b1ef5549ca8344d13b68dfbe5c8ac5abd14fe74893fbf91c3fe4a7393a6027",
-      "sha_after": "977f6f49cfaff7b72fdb9b5d020d815cb5915422664c61e8ef80b85ff320c5e0"
+      "sha256_before": "5bb71ab12dfaddac0770280f81e1821b2da280688e0154c91d0e1baf5d052376",
+      "sha256_after": "956a9a63636acc14b0011b905fa8a3f0040633d5a00c0989b276fa0a8995f02c"
     },
     {
-      "path": "clanky/porodnice-kadan-400-miminko-david-11-listopadu-2026.html",
-      "old": "<script src=\"/promos.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: promos.js -->",
+      "path": "clanky/nemocnice-kadan-profil-sluzby-budoucnost.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "29306eb67dcf64dc025ed540eddb91d9dfe47f5464ab16179357787c77876cc0",
-      "sha_after": "bda155ba0a76214ac4025cde7618cb7bf797ec90e53702aba0875b47c8cfde87"
+      "sha256_before": "7a4d0e0ffa64bfff5c789b0d0d7f15c2c78c47eb8d04f25d6e25a7c46983a0cc",
+      "sha256_after": "bb99f9789a86e8d3c62d94068731a3c57843d836eea24a42ce3d2f4bd9752e57"
     },
     {
-      "path": "clanky/ptejte-se-vyzyva-ano-kdyz-jsme-se-zeptali-my-odpoved-odmitlo.html",
-      "old": "<script src=\"/auto-catalog.js?v=20260824-ano-questions\"></script>",
-      "new": "<!-- Legacy optional script retired: auto-catalog.js -->",
+      "path": "clanky/nemocnice-kadan-software-kyberbezpecnost.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "5c9e44f761a92aa8cd1276af8e51836dab28f0a69236de7bf664e3ce7b52b75d",
-      "sha_after": "40943992aa2b40897bbd85ae5b5d6da454f4c98d6f079529ef15e52ec802b600"
+      "sha256_before": "6bce902a3309e4a9e161ae96dcc5a4b3856c22eeaf9ed359718e875a007248dd",
+      "sha256_after": "6079421b24b3bdee314237328c12c7ee787915d6ae1f6eb2e9bd9111409854fa"
     },
     {
-      "path": "clanky/regiojet-linka-u1-kadan-13-prosince-2026.html",
-      "old": "<script src=\"/promos.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: promos.js -->",
+      "path": "clanky/nemocnice-kadan.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "aad9a9b0740a01690432f97b741818be9a7133a2f4f9be837e93a6e38ad3761a",
-      "sha_after": "8429889338135fa16eead3d129c63ccc8cb1d363c37309a3326da95d7a6eb759"
+      "sha256_before": "9c555f86604d4e36b7397c6fa31e54ca928431174a3eeb01649589735d7d1401",
+      "sha256_after": "2b75846a45846f439e851c1bb2d9c265df170466143896f3154aeb6f5739e283"
     },
     {
-      "path": "clanky/richterova-tovarna-kadan-jan-perout-2026.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/nova-revmatologicka-ambulance-kadan-podzim-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "7f1213fbb904bb32c2e332cbcc0a55f01c223c2ba2a919ba2282054a2e6cdc18",
-      "sha_after": "552d0746be648313300f1f43e5f73647d9342cdb5e5c27e802297d1757fcd281"
+      "sha256_before": "41cbdcc14a785d197bc1efc65e4459011ae0250d953c5330e22dc59dad3ea8a6",
+      "sha256_after": "680257b4bd7291c1c98cc914f2cbfd603188f5f34ef6eef1a110bb9f70a36bd7"
     },
     {
-      "path": "clanky/safeguard-2026-vojenske-cviceni-prunerov-4-6-prosince.html",
-      "old": "<script src=\"/promos.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: promos.js -->",
+      "path": "clanky/odstavky-elektriny-autokemp-prunerov-srpen-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "8de5a38d42a3689aa77ddbfb45ad777ff8f1597c5ad48949b27c7336944ed5aa",
-      "sha_after": "bdbb61fa292fd2d80861b309a97fbe34f0aedb2071f1b6c0e2aa4f1d71de5a45"
+      "sha256_before": "f060e9f983be030ca4a4737b3ba1d3861c4a62f23797566caa90b31ea4078fde",
+      "sha256_after": "e7bc433bfafda13309dcba0580605cf0e7c6973295fff9fdb6b6d32353fb6df5"
     },
     {
-      "path": "clanky/sk-kadan-havlickuv-brod-hokej-31-rijna-2026.html",
-      "old": "<script src=\"/article-share.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/petice-nemocnice-kadan.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "3bbf85ba381755f5cd185e2e715e685579fe60172cc25e6a0e8aa425a9064368",
-      "sha_after": "693c2e8c33011abef5d5f643f44b111940ce8425fa671fe2532730019c09fa39"
+      "sha256_before": "b8cc3f3c0b3d65472bbfa333cc79eb2e6bd2f0e7e23ee0ea9f3beaffbd95d192",
+      "sha256_after": "620129658d48f9f491f5adb2a743b07877d22fe7adc2ff738db5780baebe1a60"
     },
     {
-      "path": "clanky/sk-kadan-rozhodci-kritika-tresty-31-rijna-2026.html",
-      "old": "<script src=\"/article-share.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/prakticti-lekari-nemocnice-kadan-srpen-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "229b1792aa3510200699c90585ce0c4c91f2e23d6af5f99f9dbf6e324c47a657",
-      "sha_after": "66d8700cbf8e1ee3a3d072c722501491fe2d00472b5ea6a5654e44b90d9572b6"
+      "sha256_before": "61bc3f63705054de6f2ec3a0c579737f252a1a8c165477915c4008dd2b9a4b67",
+      "sha256_after": "a5e69097b3361a6544e22e44a3ca2c1505897db99da9cd10c3ab5450e97655fd"
     },
     {
-      "path": "clanky/spojeni-pro-zmenu-odpovedi-nase-kadan-2026.html",
-      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/pretekajici-kose-kadan-technicke-sluzby-ridici.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "df433f9f2c867c97c1821c9a33e311d1dfa9a9e1c9126c88b61b246e3a1dbdb6",
-      "sha_after": "fa3ad1b1fcdc252b1b6aa081e22270cf1febbe6bf3c51d4db012c3eae246a9f6"
+      "sha256_before": "5313e070fcf418da641114bd2e93d95c4bbcbbcdaadd46f7733c9f368ea09d7d",
+      "sha256_after": "b2283fd46f765c15d4f530d58e172fd9046e54dffc7545016daf35bbeba6df32"
     },
     {
-      "path": "clanky/sportovni-tyden-kadan-2-8-listopadu-2026.html",
-      "old": "<script src=\"/article-share.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/radek-oswald-povolebni-rozhovor-rozpocet-nemocnice-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "b2d16cb955f4bb492294469e66849bdf370be38000703c5d85fd00396e1a8e1f",
-      "sha_after": "92b114f344eb805af9daa342d6cd79fe2c318c7dbf84bd195ada504a3a73b8b7"
+      "sha256_before": "ef8971f66de2c149e917ed4113465a29b02f1b38660ea5fd30d3be3ce24caa9f",
+      "sha256_after": "83751c799a5049a97fdb5a62e4c7610c225911a88f2a9c0bdcd8959e4fbc38d1"
     },
     {
-      "path": "clanky/sportovni-tyden-kadan-26-rijna-1-listopadu-2026.html",
-      "old": "<script src=\"/article-share.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/radek-scherfer-povolebni-rozhovor-otevrena-radnice-nemocnice-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "36ce37bdf6a613e4315f1ddd2d10545f77a9adfcb0ccd902cdb5b27f4c142cfe",
-      "sha_after": "275de8628cc4d1375c9ef2cec96391f7ab461d7f65665f3b2cf182fe2d1248ca"
+      "sha256_before": "cd04866b8ef502c2c2a3ec5ec8c17d13160a73affd51694b4115ac3e9c44fcf7",
+      "sha256_after": "1a9fbaf31b01f60b18be3eb77f537f5eaee8de57a4d431ef4f1f719eaa0c425a"
     },
     {
-      "path": "clanky/sts-prunerov-drazba-bez-nabidky-23-zari-2026.html",
-      "old": "<script src=\"/article-share.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/sk-kadan-pisek-1-4-hokej-14-rijna-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "4384c6ec5cccbed6cd9f1e2dad7e85ec23e941514e6b566009edf145ddada763",
-      "sha_after": "730a1963df4c23108142ff50832fa00682950c4a728aa35d902d4074b5ee9792"
+      "sha256_before": "2d023015c280264dc09841d95c00926d8b4b2b94edd4e613c3a4ef733e12c272",
+      "sha256_after": "984b60ead842e832c9d56829e02558adc2a492ff187742b36caf1e30024ab7d7"
     },
     {
-      "path": "clanky/sts-prunerov-nova-drazba-29-9-milionu-prosinec-2026.html",
-      "old": "<script src=\"/article-share.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "path": "clanky/srpen-kadanske-galerie-vystavy-workshop-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "386e2b50334e6250e2c2c67f4ab824e98d4ef8e022094084f3537f1323c3b90b",
-      "sha_after": "57cf69d17a94e1a443d51bd2e3d3291b0c20f12e06ff60e59167e90a4d9f6b84"
+      "sha256_before": "4b66b046726fc415772b46d8c2cc7241f2a52b2a4a9b9e9400ea4537cf9f7986",
+      "sha256_after": "66d15de4b890921e74bc8ed3ac1a6910b48d0169d6abf30bc95ffe44fb0bdbca"
     },
     {
-      "path": "clanky/transfuzni-odberove-centrum-nemocnice-kadan-zavrene-11-listopadu-2026.html",
-      "old": "<script src=\"/promos.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: promos.js -->",
+      "path": "clanky/starosta-losenicky-nemocnice-slovan-nepedagogove.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "2ad8e1f4e3360f971cd26935f3895d72c0261b86b64b0674c6d9b44950529232",
-      "sha_after": "3ab76c98a42c0d0470921924d972f68f68df6943005c9ee59a659995d2bcb7e1"
+      "sha256_before": "a86bdc915f91c6ee4e5011a1c5998c2bf5c99da18a9fbd92abaf88300dd80cdd",
+      "sha256_after": "2799bb200b580e3e8270ef45e55335024ccead514d7aac3c77f3dbefffda758d"
     },
     {
-      "path": "clanky/vystraha-silny-vitr-kadan-17-18-listopadu-2026.html",
-      "old": "<script src=\"/promos.js\" defer></script>",
-      "new": "<!-- Legacy optional script retired: promos.js -->",
+      "path": "clanky/strikacky-vchody-drogy-kadan.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
       "count": 1,
-      "sha_before": "a30b8533fe75c0b9e20523467183aeac7737043461d44199629f512fd117342b",
-      "sha_after": "12eaf77a90f1435e7aeb28e60837bb89160a81fde5cc5ce1fb7452bc00480a6a"
+      "sha256_before": "7f57e79339f93a0cbec270ef7357f6a7b074b24de8b30e30fefabf64ef1b2e1c",
+      "sha256_after": "86254f408ee6fe764fa92d9bb4a5af4023a518a6061637485cd7e6ef6de0deff"
+    },
+    {
+      "path": "clanky/vypadek-internetu-kadan-kradez-kabelu.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
+      "count": 1,
+      "sha256_before": "b68235904dc8f83c15a309bd3a3e489de20695f32df04dfd58885d8aaf8c7b6d",
+      "sha256_after": "abca90eb62d84e3915f5e92aab134f0627f14871df7b58203bd213578c05bda9"
+    },
+    {
+      "path": "clanky/zakaz-odberu-povrchovych-vod-kadansko-cervenec-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
+      "count": 1,
+      "sha256_before": "d8123d9bc12e485992aa555faff3a7855e24aeca34901a3f0168aac7fbeb0e26",
+      "sha256_after": "3434adf7df8e410d4acaeb5cc78b077b24622acd2739187e1c714f5cc9f3bcaa"
+    },
+    {
+      "path": "clanky/zs-chomutovska-kadan-stravne-zari-2026.html",
+      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
+      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
+      "count": 1,
+      "sha256_before": "c89f4d6af431e48b1b6cac826ef4f4a60a87afe8afbfb6b14f735a49e562f1ee",
+      "sha256_after": "edb0084e139ae8e82123453e2f754ded9302824f479436e7dfd7e992c5d9c966"
     }
   ],
   "deletes": []
