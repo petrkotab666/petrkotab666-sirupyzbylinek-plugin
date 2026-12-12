@@ -69,7 +69,7 @@ const selected = hasPartnerProducts ? partnerProducts.slice(0, limit) : (topic =
   .slice(0, limit)
   .map((item) => item.product);
 ---
-<section class="product-feed" aria-label="Doporučené partnerské produkty a obchody">
+<section class="product-feed" data-partner-selection={hasPartnerProducts ? "explicit" : undefined} aria-label="Doporučené partnerské produkty a obchody">
   <div class="ad-heading">
     <span>Reklama · partnerské nabídky</span>
     <strong>{hasPartnerProducts ? 'Doporučujeme od našich partnerů' : heading}</strong>

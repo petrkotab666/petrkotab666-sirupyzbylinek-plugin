@@ -1,3 +1,4 @@
+import { selectedPartnerFeed } from './check-selected-partner-feed.mjs';
 import { readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import * as cheerio from 'cheerio';
@@ -136,18 +137,20 @@ for (const file of allFiles.filter((target) => target.endsWith('.html'))) {
   const monetizable = $('.context-ads').length > 0 || $('.product-feed').length > 0;
   if (!monetizable) continue;
   stats.articlePages += 1;
-  if ($('.context-ads').length < 1) errors.push(`${relative}: chybí tematický reklamní blok pod úvodem`);
+  const selected = selectedPartnerFeed($);
+  if (selected.present && !selected.valid) errors.push(`${relative}: neplatné cílené partnerské nabídky`);
+  if (!selected.present && $('.context-ads').length < 1) errors.push(`${relative}: chybí tematický reklamní blok pod úvodem`);
   if ($('.product-feed').length < 1) errors.push(`${relative}: chybí produktový feed na konci článku`);
   const critical = $('.critical-recipe-notice').length > 0;
   if (critical) stats.criticalSafetyPages += 1;
   const length = Number(article.attr('data-article-text-length') || 0);
   const inlineAds = $('.article-inline-ad').length;
   stats.inlineAdModules += inlineAds;
-  if (!critical && length >= 3500) {
+  if (!critical && !selected.present && length >= 3500) {
     stats.longArticles += 1;
     if (inlineAds < 1) errors.push(`${relative}: článek střední nebo větší délky nemá další reklamu v obsahu`);
   }
-  if (!critical && length >= 6500) {
+  if (!critical && !selected.present && length >= 6500) {
     stats.veryLongArticles += 1;
     if (inlineAds < 2) errors.push(`${relative}: velmi dlouhý článek nemá druhý reklamní modul`);
   }

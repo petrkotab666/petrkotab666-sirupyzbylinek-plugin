@@ -1,3 +1,4 @@
+import { selectedPartnerFeed } from './check-selected-partner-feed.mjs';
 import { readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { load } from 'cheerio';
@@ -262,6 +263,12 @@ for (const file of htmlFiles) {
   });
 
   if (isLegal || ['archived','safety','legal'].includes($('.article-shell').attr('data-editorial-status') || '')) continue;
+  const selected = selectedPartnerFeed($);
+  if (selected.present) {
+    if (!selected.valid) errors.push(`${relative}: neplatné cílené partnerské nabídky`);
+    else monetizedArticles += 1;
+    continue;
+  }
   const adBlocks = $('.article-shell .context-ads');
   const adLinks = $('.article-shell .context-ads a[rel*="sponsored"]');
   const productFeeds = $('.article-shell .product-feed');

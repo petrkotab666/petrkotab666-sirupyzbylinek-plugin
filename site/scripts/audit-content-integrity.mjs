@@ -1,3 +1,4 @@
+import { selectedPartnerFeed } from './check-selected-partner-feed.mjs';
 import { readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import * as cheerio from 'cheerio';
@@ -181,7 +182,9 @@ for (const file of htmlFiles) {
   if (isSubstantivePage($, relativePath) && !reviewHub && !['archived','safety','legal'].includes(editorialStatus || '')) {
     const ads = $('.context-ads a[href]');
     const products = $('.product-feed a[href]');
-    if (!$('.context-ads').length || ads.length < 3) errors.push(`${relativePath}: chybí plnohodnotný reklamní blok se třemi prokliky`);
+    const selected = selectedPartnerFeed($);
+    if (selected.present && !selected.valid) errors.push(`${relativePath}: neplatné cílené partnerské nabídky`);
+    if (!selected.present && (!$('.context-ads').length || ads.length < 3)) errors.push(`${relativePath}: chybí plnohodnotný reklamní blok se třemi prokliky`);
     if (!$('.product-feed').length || products.length < 1) errors.push(`${relativePath}: chybí produktový feed s proklikem`);
     ads.each((_, element) => {
       const link = $(element);
@@ -191,7 +194,7 @@ for (const file of htmlFiles) {
       const link = $(element);
       if (!hasRel(link, 'sponsored') || !hasRel(link, 'nofollow')) errors.push(`${relativePath}: produktový proklik nemá rel="nofollow sponsored"`);
     });
-    if ($('.context-ads').length && $('.product-feed').length) monetizedPages += 1;
+    if (selected.valid || ($('.context-ads').length && $('.product-feed').length)) monetizedPages += 1;
   }
 }
 

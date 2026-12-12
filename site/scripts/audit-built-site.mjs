@@ -1,3 +1,4 @@
+import { selectedPartnerFeedInHtml } from './check-selected-partner-feed.mjs';
 import { readdir, readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 
@@ -77,6 +78,11 @@ function hasProductFeed(html) {
 
 function requireMonetization(relativePath, html) {
   if (!html) return;
+  const selected = selectedPartnerFeedInHtml(html);
+  if (selected.present) {
+    if (!selected.valid) errors.push(`${relativePath}: invalid explicit affiliate product cards`);
+    return;
+  }
   if (!hasContextAds(html)) errors.push(`${relativePath}: missing clickable contextual advertising module`);
   if (!hasProductFeed(html)) errors.push(`${relativePath}: missing affiliate product feed module`);
 }
@@ -129,7 +135,7 @@ for (const file of htmlFiles) {
 
     if (!isLegalPath(relative) && !/data-editorial-status="(?:archived|safety|legal)"/u.test(html)) {
       requireMonetization(relative, html);
-      if (hasContextAds(html) && hasProductFeed(html)) fullyMonetizedArticlePages += 1;
+      if ((hasContextAds(html) && hasProductFeed(html)) || selectedPartnerFeedInHtml(html).valid) fullyMonetizedArticlePages += 1;
     }
   }
 }

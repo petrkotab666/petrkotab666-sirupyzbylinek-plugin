@@ -3,7 +3,7 @@ title: "Jak využít sušené bylinky a koření při zimním vaření a pečen�
 description: "Co se hodí do luštěnin, k pečené zelenině, do polévek a sladkého pečiva? Praktický přehled kuchyňských kombinací, dochucování a využití zásob."
 path: "/jak-vyuzit-susene-bylinky/"
 date: "2026-12-11"
-updated: "2026-12-11"
+updated: "2026-12-12"
 image: "/media/editorial/susene-bylinky-zimni-kuchyne.svg"
 category: "Bylinkový magazín"
 featured: true
@@ -58,6 +58,10 @@ Při pečení zeleniny si můžete zvolené koření nejdříve rozmíchat v mis
 Na pracovní plochu si připravte pouze koření určené pro potravinářské použití. Přečtěte si složení směsí: některé už obsahují sůl. Jestliže používáte hotovou směs, ochutnejte pokrm před dalším solením. U směsí obsahujících alergeny se řiďte etiketou.
 
 Koření přesypte do uzavíratelných nádob, jen pokud jsou zcela čisté a suché, a ponechte informaci o původním výrobku a datu minimální trvanlivosti. Kořenky přesuňte mimo páru nad sporákem a mimo přímé slunce. Celé koření si zpravidla uchová vůni déle než mleté. Slábnoucí aroma je otázkou kvality, nikoli samo o sobě spolehlivým testem bezpečnosti. Při známkách vlhkosti, plísně nebo napadení škůdci obsah nepoužívejte.
+
+## Malá kontrola zásob před vánočním pečením
+
+Než se pustíte do pečení, oddělte kořenky, které skutečně potřebujete. U každé zkontrolujte název, složení, údaje na etiketě a suchý stav obalu. Pokud jste původní etiketu ztratili a nevíte, o jaké koření jde, do jídla je nepřidávejte. Při odměřování používejte čistou suchou lžičku a kořenku raději otevřete mimo páru z hrnce. Na pečivo si připravte přesně množství z vybraného receptu ještě před mícháním těsta. Zásoby, které použijete i ve slaných pokrmech, ponechte samostatně místo míchání velkých dávek naslepo.
 
 ## Od kuchyňských tipů ke konkrétním receptům
 
