@@ -1,46 +1,303 @@
 {
   "schema": 1,
-  "version": "20261212-posledni-vlak-reportaz-v1",
-  "files": [
-    {
-      "path": "clanky/posledni-vlak-kadan-zeleznicni-most-12-prosince-2026.html",
-      "sha256": "107f7593e4ec52d9a458daab01d20601d4dedc4188b3778ee795a31b3a789c42"
-    },
-    {
-      "path": "social/posledni-vlak-kadan-zeleznicni-most-12-prosince-2026-1200x630.png",
-      "sha256": "4c69a93d1f5f7195af8defeacf2f7193dcf9a977466aa698b383285cd02b7cbb"
-    }
-  ],
+  "version": "20261212-retired-script-references-v1",
+  "files": [],
   "patches": [
     {
-      "path": "index.html",
-      "old": "<section class=\"wrap hero\" id=\"clanky\" data-auto-latest-hero=\"1\" data-latest-article-href=\"/clanky/kadan-prunerov-rekonstrukce-podchodu-zkracene-nastupiste-2026-2027.html\">\n    <article class=\"lead\">\n      <div class=\"photo\" role=\"img\" aria-label=\"Kadaň-Prunéřov čeká další etapa rekonstrukce. Zkrátí se nástupiště a začne oprava podchodu\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/kadan-prunerov-rekonstrukce-podchodu-zkracene-nastupiste-2026-2027-f4349e513b.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat;height:auto;aspect-ratio:1200/630\"></div>\n      <div class=\"copy\">\n        <small>KADAŇ · DOPRAVA · 12. 12. 2026 · 15:00</small>\n        <h1>Kadaň-Prunéřov čeká další etapa rekonstrukce. Zkrátí se nástupiště a začne oprava podchodu</h1>\n        <p>Od 13. prosince pokračuje rekonstrukce stanice Kadaň-Prunéřov. Do 28. května 2027 se bude opravovat podchod a dočasně se zkrátí nástupiště u první koleje.</p>\n        <a class=\"btn\" href=\"/clanky/kadan-prunerov-rekonstrukce-podchodu-zkracene-nastupiste-2026-2027.html\">Přečíst nejnovější článek →</a>\n      </div>\n    </article>\n    <aside class=\"current-aside\">\n      <p class=\"aside-label\">DALŠÍ AKTUÁLNÍ ČLÁNEK</p>\n      <p class=\"aside-date\">12. 12. 2026 v 08:47</p>\n      <h2>K rozšíření výborů chyběl jediný hlas. Finanční a kontrolní výbor v Kadani zůstávají sedmičlenné</h2>\n      <p>Návrh Radka Oswalda na rozšíření finančního a kontrolního výboru ze sedmi na devět členů získal podle záznamu 13 hlasů pro. K přijetí bylo zapotřebí 14.</p>\n      <a class=\"aside-button\" href=\"/clanky/kadan-financni-kontrolni-vybor-rozsireni-neproslo-12-prosince-2026.html\">Přečíst článek →</a>\n      <div class=\"aside-links\"><a href=\"/clanky/\">Všechny články podle data</a></div>\n    </aside>\n  </section>",
-      "new": "<section class=\"wrap hero\" id=\"clanky\" data-auto-latest-hero=\"1\" data-latest-article-href=\"/clanky/posledni-vlak-kadan-zeleznicni-most-12-prosince-2026.html\">\n    <article class=\"lead\">\n      <div class=\"photo\" role=\"img\" aria-label=\"Konec jedné železniční éry. Po 124 letech kadaňský železniční most utichá\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/posledni-vlak-kadan-zeleznicni-most-12-prosince-2026-1200x630.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat;height:auto;aspect-ratio:1200/630\"></div>\n      <div class=\"copy\"><small>KADAŇ · DOPRAVA · 12. 12. 2026 · 19:54</small><h1>Konec jedné železniční éry. Po 124 letech kadaňský železniční most utichá</h1><p>Kadaň se 12. prosince 2026 rozloučila s železničním provozem na historickém mostě přes Ohři. Podívejte se na autentickou videoreportáž NašeKadaň.cz.</p><a class=\"btn\" href=\"/clanky/posledni-vlak-kadan-zeleznicni-most-12-prosince-2026.html\">Přečíst nejnovější článek →</a></div>\n    </article>\n    <aside class=\"current-aside\"><p class=\"aside-label\">DALŠÍ AKTUÁLNÍ ČLÁNEK</p><p class=\"aside-date\">KADAŇ · DOPRAVA · 12. 12. 2026 · 15:00</p><h2>Kadaň-Prunéřov čeká další etapa rekonstrukce. Zkrátí se nástupiště a začne oprava podchodu</h2><p>Od 13. prosince pokračuje rekonstrukce stanice Kadaň-Prunéřov. Do 28. května 2027 se bude opravovat podchod a dočasně se zkrátí nástupiště u první koleje.</p><a class=\"aside-button\" href=\"/clanky/kadan-prunerov-rekonstrukce-podchodu-zkracene-nastupiste-2026-2027.html\">Přečíst článek →</a><div class=\"aside-links\"><a href=\"/clanky/\">Všechny články podle data</a></div></aside>\n  </section>",
-      "count": 1
+      "path": "clanky/apolena-svabikova-me-birmingham-25-misto-2026.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "53c95018d00b5078e18e8ab6b6b5046172f8515bc7443f3d0dead18f1690aec7",
+      "sha_after": "a9a9f9b66c837214035de5608833fdd82cb934464e1911636b942bbff4865a5e"
     },
     {
-      "path": "clanky/index.html",
-      "old": "<article class=\"article-card hospital\" data-auto-article=\"kadan-prunerov-rekonstrukce-podchodu-zkracene-nastupiste-2026-2027\">",
-      "new": "<article class=\"article-card hospital\" data-auto-article=\"posledni-vlak-kadan-zeleznicni-most-12-prosince-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"Konec jedné železniční éry. Po 124 letech kadaňský železniční most utichá\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/posledni-vlak-kadan-zeleznicni-most-12-prosince-2026-1200x630.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">12. 12. 2026 · 19:54 · KADAŇ · DOPRAVA</span><h3>Konec jedné železniční éry. Po 124 letech kadaňský železniční most utichá</h3><p>Kadaň se 12. prosince 2026 rozloučila s železničním provozem na historickém mostě přes Ohři. Podívejte se na autentickou videoreportáž NašeKadaň.cz.</p><a class=\"read-more\" href=\"/clanky/posledni-vlak-kadan-zeleznicni-most-12-prosince-2026.html\">Přečíst článek →</a></div>\n    </article>\n    <article class=\"article-card hospital\" data-auto-article=\"kadan-prunerov-rekonstrukce-podchodu-zkracene-nastupiste-2026-2027\">",
-      "count": 1
+      "path": "clanky/cesky-hokej-uznal-chyby-rozhodciho-sk-kadan-2-listopadu-2026.html",
+      "old": "<script src=\"/article-share.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "0b41cc83fce20587d109b79d6dc76cebce5249390757953313e9e15e518c6901",
+      "sha_after": "89ea05abe497318dd472bf5163319287e91f8740ca89d4befc25de384a072806"
     },
     {
-      "path": "rss.xml",
-      "old": "<item>\n      <title>Kadaň-Prunéřov čeká další etapa rekonstrukce. Zkrátí se nástupiště a začne oprava podchodu</title>",
-      "new": "<item>\n      <title>Konec jedné železniční éry. Po 124 letech kadaňský železniční most utichá</title>\n      <description><![CDATA[Kadaň se 12. prosince 2026 rozloučila s železničním provozem na historickém mostě přes Ohři. Podívejte se na autentickou videoreportáž NašeKadaň.cz.]]></description>\n      <link>https://nasekadan.cz/clanky/posledni-vlak-kadan-zeleznicni-most-12-prosince-2026.html</link><guid isPermaLink=\"true\">https://nasekadan.cz/clanky/posledni-vlak-kadan-zeleznicni-most-12-prosince-2026.html</guid>\n      <pubDate>Sat, 12 Dec 2026 19:54:36 +0100</pubDate>\n      <category>KADAŇ</category><category>DOPRAVA</category>\n      <szn:image><szn:url>https://nasekadan.cz/social/posledni-vlak-kadan-zeleznicni-most-12-prosince-2026-1200x630.png</szn:url></szn:image>\n      <geo:lat>50.375984</geo:lat><geo:long>13.271307</geo:long>\n    </item>\n\n    <item>\n      <title>Kadaň-Prunéřov čeká další etapa rekonstrukce. Zkrátí se nástupiště a začne oprava podchodu</title>",
-      "count": 1
+      "path": "clanky/cyklomycka-pitko-dopravni-hriste-kadan-2026.html",
+      "old": "<script src=\"/footer.js?v=20260726-event-hotfix-2\"></script>",
+      "new": "<!-- Legacy optional script retired: footer.js -->",
+      "count": 1,
+      "sha_before": "5d8df50330fe666c5eaf5e6858aaf874c45149ec18ad8468759e029eb9a12944",
+      "sha_after": "a720d78118a9b0c8b1308c985dc73c07448c92f119f1795dcefc9ef1e85d5a66"
     },
     {
-      "path": "sitemap.xml",
-      "old": "</urlset>",
-      "new": "  <url><loc>https://nasekadan.cz/clanky/posledni-vlak-kadan-zeleznicni-most-12-prosince-2026.html</loc></url>\n</urlset>",
-      "count": 1
+      "path": "clanky/drony-cez-prunerov-vernerov-zari-2026.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "73038324039474a066b7dbf4a549bd0c4de74d8a9d7cd4ccac6a7bff5f6fef0b",
+      "sha_after": "80253a560ebe91590bc6c31e00b462e35ec5bbd17e41c3cfd18eee3247c60a4e"
     },
     {
-      "path": "news-sitemap.xml",
-      "old": "<url>\n    <loc>https://nasekadan.cz/clanky/kadan-prunerov-rekonstrukce-podchodu-zkracene-nastupiste-2026-2027.html</loc>",
-      "new": "<url>\n    <loc>https://nasekadan.cz/clanky/posledni-vlak-kadan-zeleznicni-most-12-prosince-2026.html</loc>\n    <news:news><news:publication><news:name>Naše Kadaň</news:name><news:language>cs</news:language></news:publication><news:publication_date>2026-12-12T19:54:36+01:00</news:publication_date><news:title>Konec jedné železniční éry. Po 124 letech kadaňský železniční most utichá</news:title></news:news>\n  </url>\n  <url>\n    <loc>https://nasekadan.cz/clanky/kadan-prunerov-rekonstrukce-podchodu-zkracene-nastupiste-2026-2027.html</loc>",
-      "count": 1
+      "path": "clanky/hokej-kadan-kobra-praha-5-4-9-prosince-2026.html",
+      "old": "<script src=\"/article-share.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "201d5dd15e17c31960b1b44b3ee2ebd464297bf40351f2c6db43dccb11596ef4",
+      "sha_after": "04ba0067c275a9f6b7d4f877c04365891b720f34a5ea6f12d0f8d686c14918e6"
+    },
+    {
+      "path": "clanky/hokej-pisek-kadan-5-4-5-prosince-2026.html",
+      "old": "<script src=\"/article-share.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "609bfc4d7cf5537f67eb4aacf4143d0d4e8273697045273871fc510f230adaeb",
+      "sha_after": "730230c4ed5e715472a156a04952c4770b4b07f1316b9bdd230d51ddc917612d"
+    },
+    {
+      "path": "clanky/hossner-750-tisic-mesicne-fact-check-zari-2026.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "106c61f61e8b395f549270b2c8c966aa7a7e42d8b0bafd737d6cca8edabd34cd",
+      "sha_after": "15a10df93e8ed5b0b45fa17427b1bdd249bc18589d10a45004af542f69b2bd94"
+    },
+    {
+      "path": "clanky/kadan-cheb-prohra-1-4-priprava-2026.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "e2c87264d10eaf85bad70c43b359b81ec7c2969a66a648f212f5eb142eede73f",
+      "sha_after": "c683e2ae9d9b0f89e7b461c4490b08bd9f28150b83d3f1137bbdbf51f4cce907"
+    },
+    {
+      "path": "clanky/kadansky-klaster-agent-cerich.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "e511020c37f7117c547cb0f8e39175defaa5f81a8f48cb6d089dd1f01cd6cfee",
+      "sha_after": "c4976d12ee9c5ef008cb1f3d8e2b477ab3ba154246aa17da611d73dd7a62c1ea"
+    },
+    {
+      "path": "clanky/kadansky-klaster-akce-domino-1981.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "deb83d322d8177d7cdace30bda0d4a772b5fc74fbc3b590df8aa572f413935cc",
+      "sha_after": "15357dbe5cad222512f41cac3122116d16940ae12082c5d24352fb95ef02edc4"
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-12-18-rijna-2026.html",
+      "old": "<script defer src=\"/footer.js?v=20260805-event-hotfix-3\"></script>",
+      "new": "<!-- Legacy optional script retired: footer.js -->",
+      "count": 1,
+      "sha_before": "8e66975656ba789c54e69ed971549bfa1f3a911bd548e570b2e7f86650bd7d23",
+      "sha_after": "0383e3be186a87dcdae0fee5b29d740675c4663aa044d83be42100e3d5487aa1"
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-14-20-zari-2026.html",
+      "old": "<script defer src=\"/footer.js?v=20260805-event-hotfix-3\"></script>",
+      "new": "<!-- Legacy optional script retired: footer.js -->",
+      "count": 1,
+      "sha_before": "100aa0d38c1e5ae36e7f18f3f8ed01e2500a63057d339e20442f64e96d10e1d2",
+      "sha_after": "799ac1e3c7febedaa2bd8f3fdda9da99a09346a0290a395baf0696812d3c9896"
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-21-27-zari-2026.html",
+      "old": "<script defer src=\"/footer.js?v=20260805-event-hotfix-3\"></script>",
+      "new": "<!-- Legacy optional script retired: footer.js -->",
+      "count": 1,
+      "sha_before": "01d3a19be144fb3d344387d6bcac7e1c5f6d307a6c58551fbbd3419a8475a101",
+      "sha_after": "c184809bbfb0bb12f3c29a27ca67d74595b94d38020eb97d15eaa78bdca3b9d9"
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-28-zari-4-rijna-2026.html",
+      "old": "<script defer src=\"/footer.js?v=20260805-event-hotfix-3\"></script>",
+      "new": "<!-- Legacy optional script retired: footer.js -->",
+      "count": 1,
+      "sha_before": "11bc56399adb61c21308e28462918c726e5fde90620f2bceec01a0414e99601f",
+      "sha_after": "9ff6114368271a4fa9b5e10d6bb57f236e02d15f51646fb745b9d7baa56e8328"
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-5-11-rijna-2026.html",
+      "old": "<script defer src=\"/footer.js?v=20260805-event-hotfix-3\"></script>",
+      "new": "<!-- Legacy optional script retired: footer.js -->",
+      "count": 1,
+      "sha_before": "b68f496123993b6e0c61572a8579f10d40b7b470bd3149a4672871cfa8d5c1b3",
+      "sha_after": "6dea3a37cf4313921417878b104cdd3b431e05967d1224e82cbb0766b4e81ed2"
+    },
+    {
+      "path": "clanky/losenicky-hossner-soud-policie-vyhruzky-nemocnice-kadan-2026.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "4b56aceda50e615d8b352b755c07ad4e60d8449483571c42f3a02b49d4269f76",
+      "sha_after": "71b270b8212a92799b0d9f92b3d9a71646dbb3f9a7f2c98b62c0e04face9bc52"
+    },
+    {
+      "path": "clanky/nemocnice-kadan-centrum-esteticke-mediciny-5-listopadu-2026.html",
+      "old": "<script src=\"/article-share.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "f4f8f151c4fc0632eb2c4847fa6174c38311122df21f9a2426c625685b479f64",
+      "sha_after": "f5c610e730e66a9d5880a6dc3d72e9f4925f837fccc889a5ab35e09e21c61441"
+    },
+    {
+      "path": "clanky/nemocnice-kadan-vanocni-uzavreni-transfuznich-center-18-prosince-2026.html",
+      "old": "<script src=\"/promos.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: promos.js -->",
+      "count": 1,
+      "sha_before": "3b185e784aaf05ee32a5359034ed0fdc9d0ed1cfe188a7a87dc6bab222e41e33",
+      "sha_after": "5d53c3aa36d29f14cc08938b0d53bac98db36ad8cc3d23cf9843f37ba97eaf28"
+    },
+    {
+      "path": "clanky/ods-kadan-odpovedi-nase-kadan-2026.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "0c8cf4e3daa3539976483b2fc613a68a9e326a0d029558e65bec87d8d60a6cba",
+      "sha_after": "8c53c1453c005b22205a40e1761248a7246d47daf5d0def81d26a86d6cee7d4e"
+    },
+    {
+      "path": "clanky/ozveny-kadanskeho-pohadkoveho-festivalu-2026.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "f598bf29a4964d24a64d3b221c17219745129e4ed3e86870377279e1f48e1219",
+      "sha_after": "0a4e19e15cd2fed36a35dc8e1da9db1d58f1fa12d01eac5caa517511bcda6b8f"
+    },
+    {
+      "path": "clanky/ozveny-pohadkoveho-festivalu-reportaz-cellar-band-2026.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "f4e95e11f988cefa8f8b63d998e2e30b290174be62eac2f2f176a5809285ae36",
+      "sha_after": "1cde7337059c270839ef88a12e503a625cbc4ce866f84e40e651a5455d407562"
+    },
+    {
+      "path": "clanky/pet-kandidatu-podcast-ano-ucast-odmitlo-kadan-volby-2026.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "1e4517dcc9c09f0b08fbdc5e3ffd3a8d0c1392a5f9494c19dfbc9dc7a41f7a94",
+      "sha_after": "e9f2e6a1436baacdf18fccbd6cd2687e4ace9d095030d92a82e201e00188ac87"
+    },
+    {
+      "path": "clanky/petipsy-rokle-ii224-uplna-uzavirka-zari-rijen-2026.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "72b1ef5549ca8344d13b68dfbe5c8ac5abd14fe74893fbf91c3fe4a7393a6027",
+      "sha_after": "977f6f49cfaff7b72fdb9b5d020d815cb5915422664c61e8ef80b85ff320c5e0"
+    },
+    {
+      "path": "clanky/porodnice-kadan-400-miminko-david-11-listopadu-2026.html",
+      "old": "<script src=\"/promos.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: promos.js -->",
+      "count": 1,
+      "sha_before": "29306eb67dcf64dc025ed540eddb91d9dfe47f5464ab16179357787c77876cc0",
+      "sha_after": "bda155ba0a76214ac4025cde7618cb7bf797ec90e53702aba0875b47c8cfde87"
+    },
+    {
+      "path": "clanky/ptejte-se-vyzyva-ano-kdyz-jsme-se-zeptali-my-odpoved-odmitlo.html",
+      "old": "<script src=\"/auto-catalog.js?v=20260824-ano-questions\"></script>",
+      "new": "<!-- Legacy optional script retired: auto-catalog.js -->",
+      "count": 1,
+      "sha_before": "5c9e44f761a92aa8cd1276af8e51836dab28f0a69236de7bf664e3ce7b52b75d",
+      "sha_after": "40943992aa2b40897bbd85ae5b5d6da454f4c98d6f079529ef15e52ec802b600"
+    },
+    {
+      "path": "clanky/regiojet-linka-u1-kadan-13-prosince-2026.html",
+      "old": "<script src=\"/promos.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: promos.js -->",
+      "count": 1,
+      "sha_before": "aad9a9b0740a01690432f97b741818be9a7133a2f4f9be837e93a6e38ad3761a",
+      "sha_after": "8429889338135fa16eead3d129c63ccc8cb1d363c37309a3326da95d7a6eb759"
+    },
+    {
+      "path": "clanky/richterova-tovarna-kadan-jan-perout-2026.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "7f1213fbb904bb32c2e332cbcc0a55f01c223c2ba2a919ba2282054a2e6cdc18",
+      "sha_after": "552d0746be648313300f1f43e5f73647d9342cdb5e5c27e802297d1757fcd281"
+    },
+    {
+      "path": "clanky/safeguard-2026-vojenske-cviceni-prunerov-4-6-prosince.html",
+      "old": "<script src=\"/promos.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: promos.js -->",
+      "count": 1,
+      "sha_before": "8de5a38d42a3689aa77ddbfb45ad777ff8f1597c5ad48949b27c7336944ed5aa",
+      "sha_after": "bdbb61fa292fd2d80861b309a97fbe34f0aedb2071f1b6c0e2aa4f1d71de5a45"
+    },
+    {
+      "path": "clanky/sk-kadan-havlickuv-brod-hokej-31-rijna-2026.html",
+      "old": "<script src=\"/article-share.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "3bbf85ba381755f5cd185e2e715e685579fe60172cc25e6a0e8aa425a9064368",
+      "sha_after": "693c2e8c33011abef5d5f643f44b111940ce8425fa671fe2532730019c09fa39"
+    },
+    {
+      "path": "clanky/sk-kadan-rozhodci-kritika-tresty-31-rijna-2026.html",
+      "old": "<script src=\"/article-share.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "229b1792aa3510200699c90585ce0c4c91f2e23d6af5f99f9dbf6e324c47a657",
+      "sha_after": "66d8700cbf8e1ee3a3d072c722501491fe2d00472b5ea6a5654e44b90d9572b6"
+    },
+    {
+      "path": "clanky/spojeni-pro-zmenu-odpovedi-nase-kadan-2026.html",
+      "old": "<script src=\"/article-share.js?v=20260815-1\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "df433f9f2c867c97c1821c9a33e311d1dfa9a9e1c9126c88b61b246e3a1dbdb6",
+      "sha_after": "fa3ad1b1fcdc252b1b6aa081e22270cf1febbe6bf3c51d4db012c3eae246a9f6"
+    },
+    {
+      "path": "clanky/sportovni-tyden-kadan-2-8-listopadu-2026.html",
+      "old": "<script src=\"/article-share.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "b2d16cb955f4bb492294469e66849bdf370be38000703c5d85fd00396e1a8e1f",
+      "sha_after": "92b114f344eb805af9daa342d6cd79fe2c318c7dbf84bd195ada504a3a73b8b7"
+    },
+    {
+      "path": "clanky/sportovni-tyden-kadan-26-rijna-1-listopadu-2026.html",
+      "old": "<script src=\"/article-share.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "36ce37bdf6a613e4315f1ddd2d10545f77a9adfcb0ccd902cdb5b27f4c142cfe",
+      "sha_after": "275de8628cc4d1375c9ef2cec96391f7ab461d7f65665f3b2cf182fe2d1248ca"
+    },
+    {
+      "path": "clanky/sts-prunerov-drazba-bez-nabidky-23-zari-2026.html",
+      "old": "<script src=\"/article-share.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "4384c6ec5cccbed6cd9f1e2dad7e85ec23e941514e6b566009edf145ddada763",
+      "sha_after": "730a1963df4c23108142ff50832fa00682950c4a728aa35d902d4074b5ee9792"
+    },
+    {
+      "path": "clanky/sts-prunerov-nova-drazba-29-9-milionu-prosinec-2026.html",
+      "old": "<script src=\"/article-share.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: article-share.js -->",
+      "count": 1,
+      "sha_before": "386e2b50334e6250e2c2c67f4ab824e98d4ef8e022094084f3537f1323c3b90b",
+      "sha_after": "57cf69d17a94e1a443d51bd2e3d3291b0c20f12e06ff60e59167e90a4d9f6b84"
+    },
+    {
+      "path": "clanky/transfuzni-odberove-centrum-nemocnice-kadan-zavrene-11-listopadu-2026.html",
+      "old": "<script src=\"/promos.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: promos.js -->",
+      "count": 1,
+      "sha_before": "2ad8e1f4e3360f971cd26935f3895d72c0261b86b64b0674c6d9b44950529232",
+      "sha_after": "3ab76c98a42c0d0470921924d972f68f68df6943005c9ee59a659995d2bcb7e1"
+    },
+    {
+      "path": "clanky/vystraha-silny-vitr-kadan-17-18-listopadu-2026.html",
+      "old": "<script src=\"/promos.js\" defer></script>",
+      "new": "<!-- Legacy optional script retired: promos.js -->",
+      "count": 1,
+      "sha_before": "a30b8533fe75c0b9e20523467183aeac7737043461d44199629f512fd117342b",
+      "sha_after": "12eaf77a90f1435e7aeb28e60837bb89160a81fde5cc5ce1fb7452bc00480a6a"
     }
   ],
   "deletes": []
