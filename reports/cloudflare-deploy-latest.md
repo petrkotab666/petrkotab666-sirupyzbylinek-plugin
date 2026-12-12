@@ -1,8 +1,8 @@
 # Poslední nasazení Sirupy z bylinek
 
-- Výsledek: **success**
-- Commit: `51e7bb90121ff919e8cf2b5fb34b14df43dac439`
-- Větev: `main`
-- Run: 338 (`49027141248`)
-- Dokončeno: 2026-12-12T21:16:06Z
+- Výsledek: **skipped**
+- Commit: `e73fa678a7e236ea6ff08dfb06b4ef84764e5b30`
+- Větev: `editorial/tymianove-susenky-2026-12-12`
+- Run: 339 (`49028911191`)
+- Dokončeno: 2026-12-12T21:32:25Z
 - Kontrola WebP Přírodní lékárny: povinná součást deploy workflow
