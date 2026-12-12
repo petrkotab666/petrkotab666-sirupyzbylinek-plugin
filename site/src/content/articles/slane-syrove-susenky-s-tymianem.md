@@ -2,7 +2,7 @@
 title: "Slané sýrové sušenky s tymiánem: recept na sváteční pohoštění"
 description: "Upečte slané sýrové sušenky s tymiánem. Přesné suroviny, postup a nápady na podávání k pomazánce, zelenině nebo při adventní návštěvě."
 path: "/slane-syrove-susenky-s-tymianem/"
-date: "2026-12-12T22:35:00+01:00"
+date: "2026-12-12T22:34:00+01:00"
 image: "/media/editorial/slane-syrove-susenky-s-tymianem.webp"
 category: "Recepty a domácí výroba"
 featured: true
@@ -49,7 +49,5 @@ Na prosincovém stole mají své místo i malé slané dobroty. Sýrové sušenk
 ## Tymián od našeho partnera
 
 Pokud doplňujete koření, u našeho partnera **Bylík** najdete **Tymián nať**. Prodejce u něj uvádí také kuchyňské použití. Na produktové stránce si můžete vybrat velikost balení a prohlédnout aktuální nabídku.
-
-<p><a href="https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&amp;a_bid=fc69bdf3&amp;desturl=https%3A%2F%2Fbylik.cz%2Fzbozi%2F107-tymian-nat.html" target="_blank" rel="nofollow sponsored noopener noreferrer"><strong>👉 PROHLÉDNOUT TYMIÁN – náš partnerský odkaz</strong></a></p>
 
 Další inspiraci najdete v [receptáři podle bylinek](/recepty-podle-bylinek/) nebo v přehledu [bylinkového pečiva a sladkostí](/bylinkove-pecivo-a-sladkosti/).
