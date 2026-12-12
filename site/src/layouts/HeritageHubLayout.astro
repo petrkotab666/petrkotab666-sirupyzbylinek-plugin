@@ -110,7 +110,7 @@ const schema = {
       <h2>{hubState === 'empty' ? 'Návody procházejí kontrolou' : directoryTitle}</h2>
       {hubState !== 'empty' && <p>{directoryText}</p>}
     </div>
-    {hubState === 'empty' && <div class="safety-box heritage-directory__review-note"><strong>Tato rubrika prochází odbornou a redakční revizí.</strong><p>Dosavadní návody zatím neobsahovaly dostatek ověřených informací. Podívejte se na <a href="/osvedcene-recepty/">přehled receptů</a> nebo <a href="/magazin/">bylinkový magazín</a>.</p></div>}
+    {hubState === 'empty' && <div class="safety-box heritage-directory__review-note"><strong>Tato rubrika prochází redakční revizí.</strong><p>Dosavadní návody zatím neobsahovaly dostatek ověřených informací. Podívejte se na <a href="/osvedcene-recepty/">přehled receptů</a> nebo <a href="/magazin/">bylinkový magazín</a>.</p></div>}
     <div class="heritage-directory__grid" data-navigation-ready-count={cards.length}>
       {cards.map((card, index) => (
         <a class="heritage-directory__card" href={card.href}>

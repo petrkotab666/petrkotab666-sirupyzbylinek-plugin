@@ -20,7 +20,7 @@ const restoredHubs = {
   'domu/sber-bylinek/kdy-sbirat-bylinky/index.html': { minCards: 2, requiredLinks: ['/co-sbirat-v-cervnu/', '/jak-spravne-susit-bylinky/'] },
   'domu/co-sbirat/index.html': { minCards: 4, requiredLinks: ['/bylinky-pro-zacatecniky/', '/co-sbirat-v-cervnu/', '/poznej-bylinku/', '/domaci-sirupy/'] },
   'etika-sberu/index.html': { minCards: 2, requiredLinks: ['/jak-uchovat-cerstve-bylinky/', '/domu/prirodni-lekarna/'] },
-  'sber-bylinek/co-nesbirat/index.html': { minCards: 4, requiredLinks: ['/poznej-bylinku/', '/nebezpecne-byliny-pro-psy-a-kocky/', '/jak-poznat-kvalitni-susene-bylinky/', '/domu/prirodni-lekarna/'] },
+  'sber-bylinek/co-nesbirat/index.html': { minCards: 4, requiredLinks: ['/poznej-bylinku/', '/nebezpecne-byliny-pro-psy-a-kocky/', '/jak-skladovat-susene-bylinky/', '/domu/prirodni-lekarna/'] },
   'kde-a-kam-sbirat-bylinky/index.html': { minCards: 2, requiredLinks: ['/bylinkovy-kout-na-balkone-nebo-terase/', '/jak-uchovat-cerstve-bylinky/'] },
   'domu/sber-bylinek/zpracovani-bylin/index.html': { minCards: 7 },
   'osvedcene-recepty/index.html': {

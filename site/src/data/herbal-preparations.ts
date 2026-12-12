@@ -41,7 +41,7 @@ export const preparationCategories: Record<PreparationCategory, {
   koupele: {
     title: 'Bylinné koupele',
     shortTitle: 'Koupele',
-    description: 'Celkové, sedací i koupelové a nožní lázně připravené z vodních výluhů, bez nutnosti koncentrovaných silic.',
+    description: 'Návod na ovesnou koupel pro dospělého včetně přípravy vloček, použití a upozornění na alergii a kluzké dno vany.',
     path: '/bylinne-koupele/',
     art: 'koupel',
   },
@@ -60,9 +60,9 @@ export const preparationCategories: Record<PreparationCategory, {
     art: 'olej',
   },
   octy: {
-    title: 'Bylinné octy a oxymely',
-    shortTitle: 'Octy a oxymely',
-    description: 'Kuchyňské bylinné octy a medovo-octové směsi s důrazem na kyselost, hygienu a střídmé použití.',
+    title: 'Bylinné octy do kuchyně',
+    shortTitle: 'Bylinné octy',
+    description: 'Dva postupy na ochucený kuchyňský ocet: směs bylin na saláty a estragonový ocet ze sušené natě.',
     path: '/bylinne-octy-a-oxymely/',
     art: 'sirup',
   },
@@ -82,11 +82,11 @@ export const preparationCategories: Record<PreparationCategory, {
   },
   sirupy: {"title":"Kuchyňské bylinné sirupy","shortTitle":"Sirupy","description":"Aromatické sirupy z běžných jedlých bylin pro nápoje a dezerty. Malé dávky do lednice, nikoli neověřené zavařování.","path":"/kuchynske-bylinne-sirupy/","art":"sirup"},
   koreni: {"title":"Bylinkové kořenicí směsi a soli","shortTitle":"Koření a soli","description":"Suché směsi z kuchyňských bylin pro zeleninu, polévky, brambory a domácí dárky.","path":"/bylinkove-korenici-smesi/","art":"bylinky"},
-  pomazanky: {"title":"Bylinkové pomazánky a dipy","shortTitle":"Pomazánky a dipy","description":"Čerstvé tvarohové, luštěninové a jogurtové pomazánky s konkrétními množstvími a chladicím režimem.","path":"/bylinkove-pomazanky-a-dipy/","art":"bylinky"},
-  zalivky: {"title":"Bylinkové omáčky a zálivky","shortTitle":"Omáčky a zálivky","description":"Studené dresinky a omáčky k salátům, zelenině a přílohám, určené k čerstvému použití.","path":"/bylinkove-omacky-a-zalivky/","art":"olej"},
+  pomazanky: {"title":"Bylinkové pomazánky a dipy","shortTitle":"Pomazánky a dipy","description":"Tvarohová pomazánka a jogurtové dipy s konkrétními množstvími bylinek a pokyny pro uchování v chladu.","path":"/bylinkove-pomazanky-a-dipy/","art":"bylinky"},
+  zalivky: {"title":"Bylinkové omáčky a zálivky","shortTitle":"Omáčky a zálivky","description":"Zálivky k salátům, marináda a šalvějová omáčka k těstovinám s konkrétními množstvími a způsobem podávání.","path":"/bylinkove-omacky-a-zalivky/","art":"olej"},
   pecivo: {"title":"Bylinkové pečivo a sladkosti","shortTitle":"Pečivo a sladkosti","description":"Slané krekry, sušenky a další domácí pečené výrobky s aromatickými bylinkami.","path":"/bylinkove-pecivo-a-sladkosti/","art":"bylinky"},
   dzemy: {"title":"Ovocné džemy a pomazánky s bylinkami","shortTitle":"Džemy a ovocné pomazánky","description":"Malé ovocné dávky s bylinkami pro okamžitou spotřebu nebo lednici. Nejde o recepty pro skladování ve spíži.","path":"/bylinkove-dzemy-a-ovocne-pomazanky/","art":"sirup"},
-  domacnost: {"title":"Voňavé bylinné výrobky pro domácnost","shortTitle":"Vonné výrobky","description":"Vonné sáčky a přírodní dekorace ze zahradních bylin do skříně, na látku i na papír.","path":"/bylinne-vyrobky-pro-domacnost/","art":"bylinky"},
+  domacnost: {"title":"Voňavé bylinné výrobky pro domácnost","shortTitle":"Vonné výrobky","description":"Levandulový sáček, palička proplétaná stuhou a otisk meduňky s levandulí na látku.","path":"/bylinne-vyrobky-pro-domacnost/","art":"bylinky"},
 };
 
 const teaSafety = ['Začněte jedním šálkem a nemíchejte mnoho druhů najednou.', 'V těhotenství, při kojení, u dětí a při užívání léků ověřte vhodnost konkrétních bylin.'];

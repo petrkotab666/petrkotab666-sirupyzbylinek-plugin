@@ -9,6 +9,8 @@ const errors = [];
 const warnings = [];
 
 const BANNED_VISIBLE_PATTERNS = [
+  /proto je tento článek postavený prakticky/iu,
+  /doporučený základ pro téma/iu,
   /rychlé shrnutí článku/iu,
   /hlavní klíčové slovo/iu,
   /seo 90\+/iu,
@@ -174,6 +176,9 @@ for (const file of htmlFiles) {
   });
 
   const editorialStatus = $('.article-shell,[data-archived-preparation]').attr('data-editorial-status');
+  if (['archived','safety'].includes(editorialStatus || '') && !($('meta[name="robots"]').attr('content') || '').includes('noindex')) {
+    errors.push(`${relativePath}: stažený článek nebo krátká bezpečnostní oprava musí mít noindex`);
+  }
   if (['archived','safety','legal'].includes(editorialStatus || '')) {
     if ($(MONETIZATION_SELECTOR).length || $('main a[rel*="sponsored"]').length) errors.push(`${relativePath}: stažený, bezpečnostní nebo právní článek nesmí obsahovat reklamy`);
   }

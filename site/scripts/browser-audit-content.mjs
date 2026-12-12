@@ -129,6 +129,7 @@ async function auditRoute(route, viewport = { width: 1280, height: 900 }, mode =
           cards: illustratedCards.length,
           visible: illustratedCards.filter(visible).length,
           centered: illustratedCards.filter((card) => copyAlignment(card, '.illustrated-directory-copy') === 'center').length,
+          leftAligned: illustratedCards.filter((card) => ['left', 'start'].includes(copyAlignment(card, '.illustrated-directory-copy'))).length,
         } : null,
       };
     });
@@ -157,7 +158,10 @@ async function auditRoute(route, viewport = { width: 1280, height: 900 }, mode =
   if (metrics?.illustrated) {
     const hub = metrics.illustrated;
     if (hub.visible !== hub.cards) errors.push(`${prefix}: viditelných je jen ${hub.visible}/${hub.cards} ilustrovaných karet`);
-    if (hub.centered !== hub.cards) errors.push(`${prefix}: na střed je zarovnáno jen ${hub.centered}/${hub.cards} ilustrovaných karet`);
+    // The current editorial homepage intentionally uses left-aligned card text.
+    if (route === '/') {
+      if (hub.leftAligned !== hub.cards) errors.push(`${prefix}: vlevo je zarovnáno jen ${hub.leftAligned}/${hub.cards} úvodních karet`);
+    } else if (hub.centered !== hub.cards) errors.push(`${prefix}: na střed je zarovnáno jen ${hub.centered}/${hub.cards} ilustrovaných karet`);
   }
 
   pageErrors.forEach((error) => errors.push(`${prefix}: JavaScript ${error}`));
@@ -260,8 +264,8 @@ async function checkRestoredGrid(name, route, selector, expectedCount, expectedR
   }, { width: 1440, height: 1200 });
 }
 
-await checkRestoredGrid('Zarovnání Přírodní lékárny', '/domu/prirodni-lekarna/', '.restored-directory--health .illustrated-directory-card', 9, [3, 3, 3]);
-await checkRestoredGrid('Zarovnání receptových kategorií', '/osvedcene-recepty/', '.restored-directory--recipes .illustrated-directory-card', 10, [4, 4, 2]);
+await checkRestoredGrid('Zarovnání Přírodní lékárny', '/domu/prirodni-lekarna/', '.restored-directory--health .illustrated-directory-card', 3, [3]);
+await checkRestoredGrid('Zarovnání receptových kategorií', '/osvedcene-recepty/', '.restored-directory--recipes .illustrated-directory-card', 8, [4, 4]);
 
 await interaction('Monetizace dlouhého článku', '/nejcastejsi-chyby-pri-pestovani-bylinek/', async (page) => {
   const result = await page.evaluate(() => ({
@@ -272,8 +276,11 @@ await interaction('Monetizace dlouhého článku', '/nejcastejsi-chyby-pri-pesto
     productFeeds: document.querySelectorAll('.product-feed').length,
   }));
   if (result.contextAds < 1 || result.productFeeds < 1) throw new Error(`neúplná monetizace: ${JSON.stringify(result)}`);
-  if (result.textLength >= 600 && result.critical === 0 && result.inlineInsideContent < 1) {
+  if (result.textLength >= 3500 && result.critical === 0 && result.inlineInsideContent < 1) {
     throw new Error(`dlouhý článek nemá vloženou reklamu: ${JSON.stringify(result)}`);
+  }
+  if (result.textLength < 3500 && result.inlineInsideContent > 0) {
+    throw new Error(`krátký článek obsahuje nadbytečnou vloženou reklamu: ${JSON.stringify(result)}`);
   }
 }, { width: 1280, height: 1000 });
 
