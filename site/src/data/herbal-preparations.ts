@@ -60,8 +60,8 @@ export const preparationCategories: Record<PreparationCategory, {
     art: 'olej',
   },
   octy: {
-    title: 'Bylinné octy a oxymely',
-    shortTitle: 'Octy a oxymely',
+    title: 'Bylinné octy do kuchyně',
+    shortTitle: 'Bylinné octy',
     description: 'Dva postupy na ochucený kuchyňský ocet: směs bylin na saláty a estragonový ocet ze sušené natě.',
     path: '/bylinne-octy-a-oxymely/',
     art: 'sirup',
