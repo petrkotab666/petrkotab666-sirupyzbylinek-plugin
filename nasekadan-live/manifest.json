@@ -1,327 +1,46 @@
 {
   "schema": 1,
-  "version": "20261212-retire-heat-block-v1",
-  "files": [],
+  "version": "20261213-ozivly-betlem-reportaz-v1",
+  "files": [
+    {
+      "path": "clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html",
+      "sha256": "6a41c3bf425255f3591b702b202142ffda0db48f1993c190b3d7948197683f81"
+    },
+    {
+      "path": "social/ozivly-betlem-kadan-videoreportaz-12-prosince-2026-1200x630.png",
+      "sha256": "e281e4f90f3cf5ec894848328e1d09d9ff79e125ae0cf6386e28464dda49e02d"
+    }
+  ],
   "patches": [
     {
-      "path": "clanky/ano-mimoradne-zastupitelstvo-nemocnice-kadan.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "c88c002a75b957e409d477c1272337674fa8eadd2a32b02552a061d3bbc9d756",
-      "sha256_after": "e83669c38183daeaf4a8c88eceec076ec0870ceaf190fe75b8ab95d4b94aa117"
+      "path": "index.html",
+      "old": "<section class=\"wrap hero\" id=\"clanky\" data-auto-latest-hero=\"1\" data-latest-article-href=\"/clanky/kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026.html\">\n    <article class=\"lead\">\n      <div class=\"photo\" role=\"img\" aria-label=\"Kadaň zdražuje odpad o 67 procent. Čtyřčlenná rodina si připlatí téměř tisíc korun, návrh na úlevu pro seniory neprošel\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026-3ac8301287.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat;height:auto;aspect-ratio:1200/630\"></div>\n      <div class=\"copy\">\n        <small>KADAŇ · ZPRAVODAJSTVÍ · KOMUNÁLNÍ POLITIKA · 13. 12. 2026 · 00:15</small>\n        <h1>Kadaň zdražuje odpad o 67 procent. Čtyřčlenná rodina si připlatí téměř tisíc korun, návrh na úlevu pro seniory neprošel</h1>\n        <p>Zastupitelé Kadaně schválili zvýšení ročního poplatku za odpad z 360 na 600 Kč. Nižší sazba pro seniory a vybrané osoby se zdravotním postižením neprošla.</p>\n        <a class=\"btn\" href=\"/clanky/kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026.html\">Přečíst nejnovější článek →</a>\n      </div>\n    </article>\n    <aside class=\"current-aside\">\n      <p class=\"aside-label\">DALŠÍ AKTUÁLNÍ ČLÁNEK</p>\n      <p class=\"aside-date\">12. 12. 2026 v 20:03</p>\n      <h2>Královský Vrch hlásí druhou nehodu během dne. Večer je místo průjezdné se zvýšenou opatrností</h2>\n      <p>Na Královském Vrchu v Kadani byla v sobotu večer hlášena druhá nehoda během jediného dne. Řidiči mají místem projíždět se zvýšenou opatrností.</p>\n      <a class=\"aside-button\" href=\"/clanky/nehoda-kralovsky-vrch-kadan-osobni-nakladni-auto-12-prosince-2026.html\">Přečíst článek →</a>\n      <div class=\"aside-links\"><a href=\"/clanky/\">Všechny články podle data</a></div>\n    </aside>\n  </section>",
+      "new": "<section class=\"wrap hero\" id=\"clanky\" data-auto-latest-hero=\"1\" data-latest-article-href=\"/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html\">\n    <article class=\"lead\">\n      <div class=\"photo\" role=\"img\" aria-label=\"Vánoční příběh ožil v Kadani. Na Mírové náměstí zavítali i králové na koních\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/ozivly-betlem-kadan-videoreportaz-12-prosince-2026-1200x630.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat;height:auto;aspect-ratio:1200/630\"></div>\n      <div class=\"copy\"><small>KADAŇ · KULTURA · VIDEOREPORTÁŽ · 13. 12. 2026 · 05:00</small><h1>Vánoční příběh ožil v Kadani. Na Mírové náměstí zavítali i králové na koních</h1><p>Andělé, králové na koních a živá hudba. Podívejte se na videoreportáž z tradičního oživlého betléma v Kadani, který se konal 12. prosince 2026.</p><a class=\"btn\" href=\"/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html\">Přečíst nejnovější článek →</a></div>\n    </article>\n    <aside class=\"current-aside\"><p class=\"aside-label\">DALŠÍ AKTUÁLNÍ ČLÁNEK</p><p class=\"aside-date\">KADAŇ · ZPRAVODAJSTVÍ · KOMUNÁLNÍ POLITIKA · 13. 12. 2026 · 00:15</p><h2>Kadaň zdražuje odpad o 67 procent. Čtyřčlenná rodina si připlatí téměř tisíc korun, návrh na úlevu pro seniory neprošel</h2><p>Zastupitelé Kadaně schválili zvýšení ročního poplatku za odpad z 360 na 600 Kč. Nižší sazba pro seniory a vybrané osoby se zdravotním postižením neprošla.</p><a class=\"aside-button\" href=\"/clanky/kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026.html\">Přečíst článek →</a><div class=\"aside-links\"><a href=\"/clanky/\">Všechny články podle data</a></div></aside>\n  </section>",
+      "count": 1
     },
     {
-      "path": "clanky/arc-med-nemocnice-kadan.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "c6169f4f0ec27502d43adfbbe7f1aaa332367359af6f9f8691644353fc3256eb",
-      "sha256_after": "0236d5cf221cb3962d8dcc12dad8eafade75b1f553e26bfe63a058e0ffc267b0"
+      "path": "clanky/index.html",
+      "old": "<article class=\"article-card hospital\" data-auto-article=\"kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026\">",
+      "new": "<article class=\"article-card hospital\" data-auto-article=\"ozivly-betlem-kadan-videoreportaz-12-prosince-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"Vánoční příběh ožil v Kadani. Na Mírové náměstí zavítali i králové na koních\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/ozivly-betlem-kadan-videoreportaz-12-prosince-2026-1200x630.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">13. 12. 2026 · 05:00 · KADAŇ · KULTURA</span><h3>Vánoční příběh ožil v Kadani. Na Mírové náměstí zavítali i králové na koních</h3><p>Andělé, králové na koních a živá hudba. Podívejte se na videoreportáž z tradičního oživlého betléma v Kadani, který se konal 12. prosince 2026.</p><a class=\"read-more\" href=\"/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html\">Přečíst článek →</a></div>\n    </article>\n    <article class=\"article-card hospital\" data-auto-article=\"kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026\">",
+      "count": 1
     },
     {
-      "path": "clanky/avies-nemocnice-kadan.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "c54e3739944f830a7642d0beb6fc3625b1e81e228dc29319dd84d92cdb693502",
-      "sha256_after": "fae357f39359de684cb925a7a6579bd3d4068eddb28111dd2633b61cab6ab160"
+      "path": "rss.xml",
+      "old": "<item>\n      <title>Kadaň zdražuje odpad o 67 procent. Čtyřčlenná rodina si připlatí téměř tisíc korun, návrh na úlevu pro seniory neprošel</title>",
+      "new": "<item>\n      <title>Vánoční příběh ožil v Kadani. Na Mírové náměstí zavítali i králové na koních</title>\n      <description><![CDATA[Andělé, králové na koních a živá hudba. Podívejte se na videoreportáž z tradičního oživlého betléma v Kadani, který se konal 12. prosince 2026.]]></description>\n      <link>https://nasekadan.cz/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html</link><guid isPermaLink=\"true\">https://nasekadan.cz/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html</guid>\n      <pubDate>Sun, 13 Dec 2026 05:00:00 +0100</pubDate>\n      <category>KADAŇ</category><category>KULTURA</category>\n      <szn:image><szn:url>https://nasekadan.cz/social/ozivly-betlem-kadan-videoreportaz-12-prosince-2026-1200x630.png</szn:url></szn:image>\n      <geo:lat>50.375984</geo:lat><geo:long>13.271307</geo:long>\n    </item>\n\n    <item>\n      <title>Kadaň zdražuje odpad o 67 procent. Čtyřčlenná rodina si připlatí téměř tisíc korun, návrh na úlevu pro seniory neprošel</title>",
+      "count": 1
     },
     {
-      "path": "clanky/chomutov-komunalni-volby-prezkum-soud-mame-radi-chomutov-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "f9a64624170e898dc69c1a1530d140b28600514b71c68b058fc0453288ecc720",
-      "sha256_after": "7b028aa1526d50e5589dad075fd38423cab4075130f5267c6dfd8a9091e2ed20"
+      "path": "sitemap.xml",
+      "old": "</urlset>",
+      "new": "  <url><loc>https://nasekadan.cz/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html</loc></url>\n</urlset>",
+      "count": 1
     },
     {
-      "path": "clanky/dopravni-nehoda-se-zranenim-kadan-24-cervence-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "d6e80b966c39926091af58b6ace3c4efe7174fa8e1e06ce6c30aeaf4eca72bd6",
-      "sha256_after": "b23b8739e877e0e245e734234b58e847a3538097948c01aa713b38eda01b109b"
-    },
-    {
-      "path": "clanky/dva-gymnaste-kadan-mistrovstvi-evropy-teamgym-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "066a8e833c2fef1cf437470d624472202cefd263ff20f8488c844e9ed516276d",
-      "sha256_after": "0fd756897df450e9dfa67d05a08c0f3bbc80627d2c4acbb02e1e507f31b7fd35"
-    },
-    {
-      "path": "clanky/epetice-nemocnice-kadan.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "a2ed61903ec0a552a44d622f7a8f07b002bbecaaf97235df486297e3f3fa1579",
-      "sha256_after": "0f4c0c173322e4a676bb4c0586f164ee36688084cde41fd82117fb50a64e164e"
-    },
-    {
-      "path": "clanky/gymnastika-kadan-treneri-prosinec-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "a5ee76df6e3d8f4e13844f947c8cc36527f28a6e312bf79bbe9922a12a57401a",
-      "sha256_after": "25411b3213f054818f749a0277846c5078b609a63752656d7dc4675ebaa4c9a1"
-    },
-    {
-      "path": "clanky/hasici-kadan-vycvik-zachrana-voda-nechranice.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "78c0383fb05de098f8d3f2ba5cd410864b77e143c43c258151506b2d061390e9",
-      "sha256_after": "406c69f40f2d312fdc413c8f975694cb4f80cd600b7c7540c742dabf6e0935aa"
-    },
-    {
-      "path": "clanky/interni-ambulance-nemocnice-kadan-uzavrena-cervenec-srpen-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "cb7aece3268661281eb474506da3f082feff5658b2b111aa35b5b77cf38930b2",
-      "sha256_after": "b8408a9a3eb610a9055da36603e2fa270e1b58b9ff3f8f83e5381e1964ef6f80"
-    },
-    {
-      "path": "clanky/jan-milota-cena-hejtmana-usteckeho-kraje-2025-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "881bf3d297840758e5f3cbcf026b1ea8614e899c9b6d71459697711f08b59326",
-      "sha256_after": "e252c959f16556b6835019950efaf12a4d3855b24046fea967d0bfc7de5ee2e2"
-    },
-    {
-      "path": "clanky/kadan-podvod-pelety-50-tisic-online-nakupy-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "f2b29856e0a6dab7f86ea12ffadc36de41a773fe7bb6e6df03f61c58cec7a743",
-      "sha256_after": "a3b48a1f953468ea32338103c44edc8b48cda5c96ca58d940aec329ff938b583"
-    },
-    {
-      "path": "clanky/kadan-tropicke-dny-koupaliste-cervenec-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "ca329f1c6a5476bfe8555a0fa45d200121a1a2af5dce64b47e05eb38c2f28126",
-      "sha256_after": "556723de3f90b75afba7abbeeab4c488d21ec7bb3a8575041004be6dd72dcd13"
-    },
-    {
-      "path": "clanky/kam-v-kadani-a-okoli-27-cervence-2-srpna-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "a5d7a592a06c0f12b112d8bd1503ca6a6c970440627a7b8547a0643ea2cd1f47",
-      "sha256_after": "986d995a3458fafe2f222ff1c7bea608e8536e557d26b872374119f32e4f2e67"
-    },
-    {
-      "path": "clanky/kolobezky-hriste-detektor-kovu-kadan.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "c8cbde1b281a03b5c38c5be7dfafcdb6bc657a34341667d9afcb8adc4f12b844",
-      "sha256_after": "d1ce81bc867aea6d8e691e1b126ba7de1143b8993e1393a6f91166535023ce01"
-    },
-    {
-      "path": "clanky/martin-kadlec-navrat-hokej-kadan-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "959416890fc99cb089a67bfd4d8ab1c8cde39d29ec3692edf44f47621551bc40",
-      "sha256_after": "06c7fc162bcb26771bad7b824e3f5352ccc3dee26898b70aed75b84a9b8bbbbd"
-    },
-    {
-      "path": "clanky/mestska-policie-kadan-fakta-diskuse-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "c034d5c504dfa21adc388914d654ae886ea661de0f50bd593f4d28a3e06cf130",
-      "sha256_after": "03fdae2ab494b9f10f3f34e2ef2e2424517199e0717adb0e1792b25aa8eb410f"
-    },
-    {
-      "path": "clanky/mestske-byty-kadan-nabidka-srpen-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "173befe9133e68c02ad0eddce9bdd2d56d3c67b24325b696e9e5d51fbe919755",
-      "sha256_after": "1536f99c5252b222edae65e418bfd14c2a809da298953f4f3da7b7ce20641efe"
-    },
-    {
-      "path": "clanky/mve-hradiste-nova-vodni-elektrarna-2026.html",
-      "old": "<script src=\"/horko-feed.js\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "c1f0812a06129a4716374cf91c700513425f23c0728d1940bc26143a111f7f29",
-      "sha256_after": "11308de00569b969af540f869cfe971381686e96e72c3d9ec1888f8881f167db"
-    },
-    {
-      "path": "clanky/nebezpeci-pozaru-ustecky-kraj-kadan-2026.html",
-      "old": "<script src=\"/horko-feed.js\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "24f56ff3b17b9f5ddecebc9129194e27f89cd502ccae3ff3b12660e9aa0a4769",
-      "sha256_after": "43fe443c58b07b13a122a0a86db4ab111072c249e899268269e9a771b2e8f8ea"
-    },
-    {
-      "path": "clanky/nehoda-autobus-auto-golovinova-kadan-24-listopadu-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "d17dd87b887bd104af214c713945a7835831bf706da85ac2b5d1275735fa8518",
-      "sha256_after": "8f9c2d157f2a631c5ac5c67ab6990da3f27aba9ca294371ed069d580b59501e0"
-    },
-    {
-      "path": "clanky/nemocnice-kadan-darovala-82-luzek-ukrajine.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "afe594da4a8a34ed9edb7e8c2d19a8bd7753c28855d614bfc5b6207da3ef223f",
-      "sha256_after": "ef81742144699e977b630db2be824ee5f0ed16d1ec95cb0a69bd94dac9d44000"
-    },
-    {
-      "path": "clanky/nemocnice-kadan-nove-vedeni-pavel-marek-jiri-vlas.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "5bb71ab12dfaddac0770280f81e1821b2da280688e0154c91d0e1baf5d052376",
-      "sha256_after": "956a9a63636acc14b0011b905fa8a3f0040633d5a00c0989b276fa0a8995f02c"
-    },
-    {
-      "path": "clanky/nemocnice-kadan-profil-sluzby-budoucnost.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "7a4d0e0ffa64bfff5c789b0d0d7f15c2c78c47eb8d04f25d6e25a7c46983a0cc",
-      "sha256_after": "bb99f9789a86e8d3c62d94068731a3c57843d836eea24a42ce3d2f4bd9752e57"
-    },
-    {
-      "path": "clanky/nemocnice-kadan-software-kyberbezpecnost.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "6bce902a3309e4a9e161ae96dcc5a4b3856c22eeaf9ed359718e875a007248dd",
-      "sha256_after": "6079421b24b3bdee314237328c12c7ee787915d6ae1f6eb2e9bd9111409854fa"
-    },
-    {
-      "path": "clanky/nemocnice-kadan.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "9c555f86604d4e36b7397c6fa31e54ca928431174a3eeb01649589735d7d1401",
-      "sha256_after": "2b75846a45846f439e851c1bb2d9c265df170466143896f3154aeb6f5739e283"
-    },
-    {
-      "path": "clanky/nova-revmatologicka-ambulance-kadan-podzim-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "41cbdcc14a785d197bc1efc65e4459011ae0250d953c5330e22dc59dad3ea8a6",
-      "sha256_after": "680257b4bd7291c1c98cc914f2cbfd603188f5f34ef6eef1a110bb9f70a36bd7"
-    },
-    {
-      "path": "clanky/odstavky-elektriny-autokemp-prunerov-srpen-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "f060e9f983be030ca4a4737b3ba1d3861c4a62f23797566caa90b31ea4078fde",
-      "sha256_after": "e7bc433bfafda13309dcba0580605cf0e7c6973295fff9fdb6b6d32353fb6df5"
-    },
-    {
-      "path": "clanky/petice-nemocnice-kadan.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "b8cc3f3c0b3d65472bbfa333cc79eb2e6bd2f0e7e23ee0ea9f3beaffbd95d192",
-      "sha256_after": "620129658d48f9f491f5adb2a743b07877d22fe7adc2ff738db5780baebe1a60"
-    },
-    {
-      "path": "clanky/prakticti-lekari-nemocnice-kadan-srpen-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "61bc3f63705054de6f2ec3a0c579737f252a1a8c165477915c4008dd2b9a4b67",
-      "sha256_after": "a5e69097b3361a6544e22e44a3ca2c1505897db99da9cd10c3ab5450e97655fd"
-    },
-    {
-      "path": "clanky/pretekajici-kose-kadan-technicke-sluzby-ridici.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "5313e070fcf418da641114bd2e93d95c4bbcbbcdaadd46f7733c9f368ea09d7d",
-      "sha256_after": "b2283fd46f765c15d4f530d58e172fd9046e54dffc7545016daf35bbeba6df32"
-    },
-    {
-      "path": "clanky/radek-oswald-povolebni-rozhovor-rozpocet-nemocnice-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "ef8971f66de2c149e917ed4113465a29b02f1b38660ea5fd30d3be3ce24caa9f",
-      "sha256_after": "83751c799a5049a97fdb5a62e4c7610c225911a88f2a9c0bdcd8959e4fbc38d1"
-    },
-    {
-      "path": "clanky/radek-scherfer-povolebni-rozhovor-otevrena-radnice-nemocnice-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "cd04866b8ef502c2c2a3ec5ec8c17d13160a73affd51694b4115ac3e9c44fcf7",
-      "sha256_after": "1a9fbaf31b01f60b18be3eb77f537f5eaee8de57a4d431ef4f1f719eaa0c425a"
-    },
-    {
-      "path": "clanky/sk-kadan-pisek-1-4-hokej-14-rijna-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "2d023015c280264dc09841d95c00926d8b4b2b94edd4e613c3a4ef733e12c272",
-      "sha256_after": "984b60ead842e832c9d56829e02558adc2a492ff187742b36caf1e30024ab7d7"
-    },
-    {
-      "path": "clanky/srpen-kadanske-galerie-vystavy-workshop-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "4b66b046726fc415772b46d8c2cc7241f2a52b2a4a9b9e9400ea4537cf9f7986",
-      "sha256_after": "66d15de4b890921e74bc8ed3ac1a6910b48d0169d6abf30bc95ffe44fb0bdbca"
-    },
-    {
-      "path": "clanky/starosta-losenicky-nemocnice-slovan-nepedagogove.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "a86bdc915f91c6ee4e5011a1c5998c2bf5c99da18a9fbd92abaf88300dd80cdd",
-      "sha256_after": "2799bb200b580e3e8270ef45e55335024ccead514d7aac3c77f3dbefffda758d"
-    },
-    {
-      "path": "clanky/strikacky-vchody-drogy-kadan.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "7f57e79339f93a0cbec270ef7357f6a7b074b24de8b30e30fefabf64ef1b2e1c",
-      "sha256_after": "86254f408ee6fe764fa92d9bb4a5af4023a518a6061637485cd7e6ef6de0deff"
-    },
-    {
-      "path": "clanky/vypadek-internetu-kadan-kradez-kabelu.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "b68235904dc8f83c15a309bd3a3e489de20695f32df04dfd58885d8aaf8c7b6d",
-      "sha256_after": "abca90eb62d84e3915f5e92aab134f0627f14871df7b58203bd213578c05bda9"
-    },
-    {
-      "path": "clanky/zakaz-odberu-povrchovych-vod-kadansko-cervenec-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "d8123d9bc12e485992aa555faff3a7855e24aeca34901a3f0168aac7fbeb0e26",
-      "sha256_after": "3434adf7df8e410d4acaeb5cc78b077b24622acd2739187e1c714f5cc9f3bcaa"
-    },
-    {
-      "path": "clanky/zs-chomutovska-kadan-stravne-zari-2026.html",
-      "old": "<script src=\"/horko-feed.js?v=20260730-heat-rotation-1\"></script>",
-      "new": "<!-- Seasonal placement retired 2026-12-12 -->",
-      "count": 1,
-      "sha256_before": "c89f4d6af431e48b1b6cac826ef4f4a60a87afe8afbfb6b14f735a49e562f1ee",
-      "sha256_after": "edb0084e139ae8e82123453e2f754ded9302824f479436e7dfd7e992c5d9c966"
+      "path": "news-sitemap.xml",
+      "old": "<url>\n    <loc>https://nasekadan.cz/clanky/kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026.html</loc>",
+      "new": "<url>\n    <loc>https://nasekadan.cz/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html</loc>\n    <news:news><news:publication><news:name>Naše Kadaň</news:name><news:language>cs</news:language></news:publication><news:publication_date>2026-12-13T05:00:00+01:00</news:publication_date><news:title>Vánoční příběh ožil v Kadani. Na Mírové náměstí zavítali i králové na koních</news:title></news:news>\n  </url>\n  <url>\n    <loc>https://nasekadan.cz/clanky/kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026.html</loc>",
+      "count": 1
     }
   ],
   "deletes": []
