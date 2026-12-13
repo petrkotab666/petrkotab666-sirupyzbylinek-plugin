@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="34" viewBox="0 0 520 34" fill="none">
+  <defs>
+    <linearGradient id="pine" x2="0" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#102d25"/><stop offset="1" stop-color="#386747"/></linearGradient>
+    <radialGradient id="gold"><stop stop-color="#fff5be"/><stop offset=".48" stop-color="#f3d683"/><stop offset="1" stop-color="#c09b4e"/></radialGradient>
+    <radialGradient id="red" cx=".3" cy=".25"><stop stop-color="#d56b61"/><stop offset=".45" stop-color="#ab2e37"/><stop offset="1" stop-color="#661b29"/></radialGradient>
+    <g id="sprig" stroke-linecap="round">
+      <path d="M0 9Q35 20 73 8" stroke="#1c4433" stroke-width="3"/>
+      <path d="M6 11L0 1M9 12L4 22M16 13L11 2M19 14L15 25M27 15L23 3M30 15L28 28M38 15L38 3M41 15L43 27M49 14L53 2M53 13L59 24M61 11L68 0M65 10L73 19" stroke="url(#pine)" stroke-width="2.6"/>
+      <path d="M10 12L8 4M23 14L21 6M34 15L34 7M46 14L49 6M58 12L62 5M15 13L13 20M38 15L40 22M61 11L67 17" stroke="#648363" stroke-opacity=".65" stroke-width="1"/>
+    </g>
+  </defs>
+  <path d="M-10 0H530V4Q488 13 455 5Q390 18 325 5Q260 18 195 5Q130 18 65 5Q32 13-10 4Z" fill="#15382b"/>
+  <use href="#sprig" x="-8" y="-7"/><use href="#sprig" x="57" y="-3"/><use href="#sprig" x="122" y="-7"/><use href="#sprig" x="187" y="-3"/>
+  <use href="#sprig" x="252" y="-7"/><use href="#sprig" x="317" y="-3"/><use href="#sprig" x="382" y="-7"/><use href="#sprig" x="447" y="-3"/><use href="#sprig" x="512" y="-7"/>
+  <path d="M-10 8Q32 24 65 13T130 10T195 15T260 10T325 15T390 10T455 15T530 8" stroke="#a88b4a" stroke-width=".8"/>
+  <g fill="#f5d992" opacity=".17"><circle cx="29" cy="17" r="8"/><circle cx="129" cy="10" r="8"/><circle cx="230" cy="14" r="8"/><circle cx="290" cy="14" r="8"/><circle cx="390" cy="10" r="8"/><circle cx="490" cy="14" r="8"/></g>
+  <g fill="url(#gold)"><ellipse cx="29" cy="18" rx="2.7" ry="3.6"/><ellipse cx="129" cy="11" rx="2.7" ry="3.6"/><ellipse cx="230" cy="15" rx="2.7" ry="3.6"/><ellipse cx="290" cy="15" rx="2.7" ry="3.6"/><ellipse cx="390" cy="11" rx="2.7" ry="3.6"/><ellipse cx="490" cy="15" rx="2.7" ry="3.6"/></g>
+  <g stroke="#bf9e5e" stroke-width=".7"><path d="M79 9V21M339 9V21M181 10V19M441 10V19"/></g>
+  <g fill="#c5a15e"><rect x="76.7" y="20" width="4.6" height="2.6" rx=".8"/><rect x="336.7" y="20" width="4.6" height="2.6" rx=".8"/></g>
+  <g fill="url(#red)"><circle cx="79" cy="27" r="6"/><circle cx="339" cy="27" r="6"/></g>
+  <g fill="#f1d28d"><path d="m181 17 1.8 4.3 4.7.4-3.6 3.1 1.1 4.5-4-2.5-4 2.5 1.1-4.5-3.6-3.1 4.7-.4Z"/><path d="m441 17 1.8 4.3 4.7.4-3.6 3.1 1.1 4.5-4-2.5-4 2.5 1.1-4.5-3.6-3.1 4.7-.4Z"/></g>
+</svg>

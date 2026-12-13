@@ -1,0 +1,147 @@
+/* NašeKadaň.cz — seasonal decoration limited to the homepage, removed by the date gate. */
+.nk-christmas-welcome { display: none; }
+html.nk-christmas-home body {
+  background: radial-gradient(ellipse at 0 230px, #dfc37b13, transparent 520px),
+              radial-gradient(ellipse at 100% 400px, #2864470d, transparent 580px), #faf8f3;
+}
+html.nk-christmas-home header[data-site-header="v1"] {
+  padding-top: 21px;
+  background: #fffdf8;
+  border-bottom-color: #dfcfaa;
+  box-shadow: 0 3px 20px #173a2310;
+}
+html.nk-christmas-home header[data-site-header="v1"]::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 34px;
+  background: url('/images/christmas-garland-2026.svg?v=20261213-1') repeat-x center top / 520px 34px;
+  pointer-events: none;
+}
+html.nk-christmas-home .nk-weather-strip { background-color: #f0f3ed; border-bottom-color: #dce5d8; }
+html.nk-christmas-home .nk-christmas-welcome,
+html.nk-christmas-home .nk-christmas-welcome[hidden] {
+  display: flex !important;
+  position: relative;
+  isolation: isolate;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 106px;
+  margin-top: 19px;
+  padding: 17px 38px 18px 42px;
+  overflow: hidden;
+  border: 1px solid #af9458;
+  border-radius: 15px;
+  background: radial-gradient(ellipse at 90% 30%, #315c45 0, transparent 48%),
+              linear-gradient(110deg, #102d26, #1a4234);
+  box-shadow: 0 7px 25px #163c2012;
+  color: #fff8e6;
+}
+html.nk-christmas-home .nk-christmas-welcome::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  opacity: .8;
+  pointer-events: none;
+  background-image: radial-gradient(circle at 2% 25%, #f8d78e 0 1px, transparent 1.8px),
+                    radial-gradient(circle at 63% 70%, #f8d78e 0 1px, transparent 1.8px),
+                    radial-gradient(circle at 72% 21%, #f8d78e 0 1.5px, transparent 2px),
+                    radial-gradient(circle at 95% 73%, #f8d78e 0 1px, transparent 1.8px),
+                    radial-gradient(circle at 52% 12%, #f8d78e 0 1px, transparent 1.8px);
+}
+html.nk-christmas-home .nk-christmas-welcome::after {
+  content: "✦";
+  position: absolute;
+  z-index: -1;
+  right: 257px;
+  top: 24px;
+  color: #e4c47f;
+  font: 52px/1 Georgia, serif;
+  opacity: .5;
+  pointer-events: none;
+}
+html.nk-christmas-home .nk-christmas-copy { min-width: 0; }
+html.nk-christmas-home .nk-christmas-eyebrow {
+  margin: 0 0 4px;
+  color: #e9cd94;
+  font: 750 10px/1.3 Inter, Arial, sans-serif;
+  letter-spacing: .15em;
+}
+html.nk-christmas-home .nk-christmas-title {
+  margin: 0;
+  color: #fff9eb;
+  font: 700 31px/1.16 Georgia, 'Times New Roman', serif;
+  letter-spacing: -.025em;
+}
+html.nk-christmas-home .nk-christmas-note {
+  margin: 5px 0 0;
+  color: #dbe8de;
+  font: 400 13px/1.45 Inter, Arial, sans-serif;
+}
+html.nk-christmas-home .nk-christmas-events {
+  display: inline-flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 17px;
+  border: 1px solid #c5aa6f9c;
+  border-radius: 8px;
+  background: #fff9e70a;
+  color: #fff3d4;
+  font: 700 13px/1.35 Inter, Arial, sans-serif;
+  text-decoration: none;
+}
+html.nk-christmas-home .nk-christmas-events:hover { background: #fff9e719; border-color: #eed29b; }
+html.nk-christmas-home .nk-christmas-events:focus-visible { outline: 3px solid #ffdc8c; outline-offset: 4px; }
+html.nk-christmas-home .hero[data-auto-latest-hero="1"] { padding-top: 24px; }
+html.nk-christmas-home .hero[data-auto-latest-hero="1"] > .lead,
+html.nk-christmas-home .hero[data-auto-latest-hero="1"] > .current-aside,
+html.nk-christmas-home .home-articles .article-card { border-color: #d7c8a378; }
+html.nk-christmas-home .hero[data-auto-latest-hero="1"] > .current-aside { background: #f5f0e5; }
+html.nk-christmas-home #akce { scroll-margin-top: 112px; }
+@media (max-width: 850px) {
+  html.nk-christmas-home header[data-site-header="v1"] { padding-top: 18px; }
+  html.nk-christmas-home header[data-site-header="v1"]::before { height: 28px; background-size: 430px 28px; }
+  html.nk-christmas-home .head nav { top: 64px; max-height: calc(100vh - 82px); max-height: calc(100dvh - 82px); }
+  html.nk-christmas-home .nk-christmas-welcome,
+  html.nk-christmas-home .nk-christmas-welcome[hidden] {
+    min-height: 80px;
+    margin-top: 14px;
+    padding: 12px 22px 10px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1px;
+    border-radius: 12px;
+  }
+  html.nk-christmas-home .nk-christmas-eyebrow,
+  html.nk-christmas-home .nk-christmas-note { display: none; }
+  html.nk-christmas-home .nk-christmas-title { font-size: clamp(22px, 6vw, 27px); line-height: 1.2; }
+  html.nk-christmas-home .nk-christmas-events {
+    min-height: 30px;
+    padding: 4px 0;
+    border: 0;
+    background: transparent;
+    font-size: 12px;
+    gap: 7px;
+    border-radius: 3px;
+  }
+  html.nk-christmas-home .nk-christmas-events:hover { background: transparent; text-decoration: underline; }
+  html.nk-christmas-home .nk-christmas-welcome::after { right: 15px; top: 31px; font-size: 30px; opacity: .35; }
+  html.nk-christmas-home .hero[data-auto-latest-hero="1"] { padding-top: 18px; }
+  html.nk-christmas-home #akce { scroll-margin-top: 94px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.nk-christmas-home { scroll-behavior: auto; }
+}
+@media print {
+  html.nk-christmas-home body { background: #fff; }
+  html.nk-christmas-home .nk-christmas-welcome,
+  html.nk-christmas-home .nk-christmas-welcome[hidden],
+  html.nk-christmas-home header[data-site-header="v1"]::before { display: none !important; }
+  html.nk-christmas-home header[data-site-header="v1"] { padding-top: 0; box-shadow: none; }
+}
