@@ -1,31 +1,23 @@
 {
   "schema": 1,
-  "version": "20261213-christmas-home-v1",
+  "version": "20261213-christmas-home-v2-no-events-link",
   "files": [
     {
-      "path": "images/christmas-home-2026.js",
-      "sha256": "8f4cccbab57b4f163e51f966729bc654117752a05d14c8499094a8dbaa635f7e"
-    },
-    {
       "path": "images/christmas-home-2026.css",
-      "sha256": "195241b797e290d3733b10bed72f79f08ee19f689086dcbcd11831e685d94b60"
-    },
-    {
-      "path": "images/christmas-garland-2026.svg",
-      "sha256": "b5662112c935710a65132ddf9b2f1d4c28b7e8002a399a212f71692b6c0458de"
+      "sha256": "a38511bdd45a323a351d4843e6a3129ca48b8f45bb5abb1a8725f408bb333d35"
     }
   ],
   "patches": [
     {
       "path": "index.html",
-      "old": "  <link rel=\"stylesheet\" href=\"/style.css\">\n  <style>",
-      "new": "  <link rel=\"stylesheet\" href=\"/style.css\">\n  <!-- NK_CHRISTMAS_HOME_2026_ASSETS_START -->\n  <link rel=\"stylesheet\" href=\"/images/christmas-home-2026.css?v=20261213-1\">\n  <script src=\"/images/christmas-home-2026.js?v=20261213-1\"></script>\n  <!-- NK_CHRISTMAS_HOME_2026_ASSETS_END -->\n  <style>",
+      "old": "  <a class=\"nk-christmas-events\" href=\"/#akce\">Sváteční akce v Kadani <span aria-hidden=\"true\">→</span></a>\n",
+      "new": "  <!-- NK_CHRISTMAS_HOME_2026_NO_CTA -->\n",
       "count": 1
     },
     {
       "path": "index.html",
-      "old": "<main>\n<!-- NK_LEDOVKA_NORMAL_CHRONOLOGICAL_ORDER_20261208 -->",
-      "new": "<main>\n<!-- NK_CHRISTMAS_HOME_2026_GREETING_START -->\n<div id=\"nk-christmas-welcome\" class=\"nk-christmas-welcome wrap\" role=\"region\" aria-label=\"Vánoční přání NašeKadaň.cz\" hidden>\n  <div class=\"nk-christmas-copy\">\n    <p class=\"nk-christmas-eyebrow\" data-nk-christmas-eyebrow>ADVENT A VÁNOCE · 2026</p>\n    <p class=\"nk-christmas-title\" data-nk-christmas-title>Krásné Vánoce, Kadani.</p>\n    <p class=\"nk-christmas-note\" data-nk-christmas-note>Pohodové svátky plné radosti a společných chvil přeje NašeKadaň.cz.</p>\n  </div>\n  <a class=\"nk-christmas-events\" href=\"/#akce\">Sváteční akce v Kadani <span aria-hidden=\"true\">→</span></a>\n</div>\n<!-- NK_CHRISTMAS_HOME_2026_GREETING_END -->\n<!-- NK_LEDOVKA_NORMAL_CHRONOLOGICAL_ORDER_20261208 -->",
+      "old": "href=\"/images/christmas-home-2026.css?v=20261213-1\"",
+      "new": "href=\"/images/christmas-home-2026.css?v=20261213-2\"",
       "count": 1
     }
   ],
