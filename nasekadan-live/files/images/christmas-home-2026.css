@@ -55,7 +55,7 @@ html.nk-christmas-home .nk-christmas-welcome::after {
   content: "✦";
   position: absolute;
   z-index: -1;
-  right: 257px;
+  right: 38px;
   top: 24px;
   color: #e4c47f;
   font: 52px/1 Georgia, serif;
@@ -110,11 +110,12 @@ html.nk-christmas-home #akce { scroll-margin-top: 112px; }
   html.nk-christmas-home .head nav { top: 64px; max-height: calc(100vh - 82px); max-height: calc(100dvh - 82px); }
   html.nk-christmas-home .nk-christmas-welcome,
   html.nk-christmas-home .nk-christmas-welcome[hidden] {
-    min-height: 80px;
+    min-height: 68px;
     margin-top: 14px;
     padding: 12px 22px 10px;
     flex-direction: column;
     align-items: flex-start;
+    justify-content: center;
     gap: 1px;
     border-radius: 12px;
   }
