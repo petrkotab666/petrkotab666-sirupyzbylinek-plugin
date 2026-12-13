@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Ilustrace sypaného bylinného čaje, šálku, čajového sítka a listů meduňky">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f8f2e7"/><stop offset="1" stop-color="#c5d0b6"/></linearGradient><radialGradient id="tea"><stop stop-color="#dabb71"/><stop offset="1" stop-color="#99743e"/></radialGradient><filter id="shadow"><feGaussianBlur stdDeviation="26"/></filter></defs>
+<rect width="1600" height="900" fill="url(#bg)"/><rect x="0" y="630" width="1600" height="270" fill="#ad815c" opacity=".23"/>
+<ellipse cx="820" cy="730" rx="480" ry="78" fill="#5f503a" opacity=".18" filter="url(#shadow)"/>
+<ellipse cx="770" cy="690" rx="365" ry="76" fill="#eee7d7"/><ellipse cx="770" cy="689" rx="295" ry="41" fill="#d0bea6"/>
+<path d="M470 330 Q445 360 475 565 Q495 705 720 703 Q945 705 975 565 L1000 330 Z" fill="#f3f0e5" stroke="#ded5c4" stroke-width="14"/>
+<path d="M495 368 Q750 435 972 369 L962 545 Q939 664 733 664 Q518 662 505 542 Z" fill="url(#tea)" opacity=".86"/>
+<ellipse cx="737" cy="371" rx="244" ry="42" fill="#b79857" stroke="#f6f0dc" stroke-width="16"/>
+<path d="M975 405 C1123 333 1163 421 1103 532 C1083 567 1020 573 988 539" fill="none" stroke="#f3f0e5" stroke-width="43"/>
+<path d="M972 402 C1108 343 1130 424 1081 510 C1067 534 1024 545 992 526" fill="none" stroke="#d6c9b4" stroke-width="10"/>
+<g transform="translate(270 140) rotate(-17)"><rect x="50" y="180" width="218" height="270" rx="50" fill="#acb3a5" stroke="#647a6d" stroke-width="14"/><path d="M74 205H246V415H74Z" fill="#c6cbc0"/><g stroke="#82968a" stroke-width="4" opacity=".65"><path d="M100 210v205M138 210v205M176 210v205M214 210v205"/><path d="M70 248h181M70 290h181M70 332h181M70 374h181"/></g><rect x="4" y="170" width="313" height="30" rx="15" fill="#a9b5aa"/><path d="M0 180L-75 145" stroke="#869787" stroke-width="16" stroke-linecap="round"/><path d="M307 180L385 135" stroke="#869787" stroke-width="16" stroke-linecap="round"/></g>
+<g fill="#4e7653" stroke="#31523c" stroke-width="4"><path d="M1100 680 Q1030 535 1144 470 Q1232 520 1100 680Z"/><path d="M1150 699 Q1149 558 1272 525 Q1329 621 1150 699Z"/><path d="M1180 728 Q1248 622 1402 665 Q1344 774 1180 728Z"/><path d="M1070 730 Q1005 646 975 637 Q996 759 1070 730Z"/></g><g stroke="#c7d7bb" stroke-width="4" fill="none"><path d="M1094 684L1152 496M1148 691L1270 539M1190 720L1381 671"/></g>
+<circle cx="1397" cy="156" r="115" fill="#f7e7c4" opacity=".32"/><text x="800" y="130" font-family="Georgia,serif" font-size="67" text-anchor="middle" fill="#36503b" font-weight="bold">Sypaný bylinný čaj</text><text x="800" y="194" font-family="Arial,sans-serif" font-size="31" text-anchor="middle" fill="#556452">Jak na přípravu bez zbytečných chyb</text>
+<text x="1450" y="846" font-family="Arial,sans-serif" font-size="25" text-anchor="end" fill="#506453">SirupyZBylinek.cz</text></svg>
