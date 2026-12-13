@@ -1,45 +1,31 @@
 {
   "schema": 1,
-  "version": "20261213-ozivly-betlem-reportaz-v1",
+  "version": "20261213-christmas-home-v1",
   "files": [
     {
-      "path": "clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html",
-      "sha256": "6a41c3bf425255f3591b702b202142ffda0db48f1993c190b3d7948197683f81"
+      "path": "images/christmas-home-2026.js",
+      "sha256": "8f4cccbab57b4f163e51f966729bc654117752a05d14c8499094a8dbaa635f7e"
     },
     {
-      "path": "social/ozivly-betlem-kadan-videoreportaz-12-prosince-2026-1200x630.png",
-      "sha256": "e281e4f90f3cf5ec894848328e1d09d9ff79e125ae0cf6386e28464dda49e02d"
+      "path": "images/christmas-home-2026.css",
+      "sha256": "195241b797e290d3733b10bed72f79f08ee19f689086dcbcd11831e685d94b60"
+    },
+    {
+      "path": "images/christmas-garland-2026.svg",
+      "sha256": "b5662112c935710a65132ddf9b2f1d4c28b7e8002a399a212f71692b6c0458de"
     }
   ],
   "patches": [
     {
       "path": "index.html",
-      "old": "<section class=\"wrap hero\" id=\"clanky\" data-auto-latest-hero=\"1\" data-latest-article-href=\"/clanky/kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026.html\">\n    <article class=\"lead\">\n      <div class=\"photo\" role=\"img\" aria-label=\"Kadaň zdražuje odpad o 67 procent. Čtyřčlenná rodina si připlatí téměř tisíc korun, návrh na úlevu pro seniory neprošel\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026-3ac8301287.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat;height:auto;aspect-ratio:1200/630\"></div>\n      <div class=\"copy\">\n        <small>KADAŇ · ZPRAVODAJSTVÍ · KOMUNÁLNÍ POLITIKA · 13. 12. 2026 · 00:15</small>\n        <h1>Kadaň zdražuje odpad o 67 procent. Čtyřčlenná rodina si připlatí téměř tisíc korun, návrh na úlevu pro seniory neprošel</h1>\n        <p>Zastupitelé Kadaně schválili zvýšení ročního poplatku za odpad z 360 na 600 Kč. Nižší sazba pro seniory a vybrané osoby se zdravotním postižením neprošla.</p>\n        <a class=\"btn\" href=\"/clanky/kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026.html\">Přečíst nejnovější článek →</a>\n      </div>\n    </article>\n    <aside class=\"current-aside\">\n      <p class=\"aside-label\">DALŠÍ AKTUÁLNÍ ČLÁNEK</p>\n      <p class=\"aside-date\">12. 12. 2026 v 20:03</p>\n      <h2>Královský Vrch hlásí druhou nehodu během dne. Večer je místo průjezdné se zvýšenou opatrností</h2>\n      <p>Na Královském Vrchu v Kadani byla v sobotu večer hlášena druhá nehoda během jediného dne. Řidiči mají místem projíždět se zvýšenou opatrností.</p>\n      <a class=\"aside-button\" href=\"/clanky/nehoda-kralovsky-vrch-kadan-osobni-nakladni-auto-12-prosince-2026.html\">Přečíst článek →</a>\n      <div class=\"aside-links\"><a href=\"/clanky/\">Všechny články podle data</a></div>\n    </aside>\n  </section>",
-      "new": "<section class=\"wrap hero\" id=\"clanky\" data-auto-latest-hero=\"1\" data-latest-article-href=\"/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html\">\n    <article class=\"lead\">\n      <div class=\"photo\" role=\"img\" aria-label=\"Vánoční příběh ožil v Kadani. Na Mírové náměstí zavítali i králové na koních\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/ozivly-betlem-kadan-videoreportaz-12-prosince-2026-1200x630.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat;height:auto;aspect-ratio:1200/630\"></div>\n      <div class=\"copy\"><small>KADAŇ · KULTURA · VIDEOREPORTÁŽ · 13. 12. 2026 · 05:00</small><h1>Vánoční příběh ožil v Kadani. Na Mírové náměstí zavítali i králové na koních</h1><p>Andělé, králové na koních a živá hudba. Podívejte se na videoreportáž z tradičního oživlého betléma v Kadani, který se konal 12. prosince 2026.</p><a class=\"btn\" href=\"/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html\">Přečíst nejnovější článek →</a></div>\n    </article>\n    <aside class=\"current-aside\"><p class=\"aside-label\">DALŠÍ AKTUÁLNÍ ČLÁNEK</p><p class=\"aside-date\">KADAŇ · ZPRAVODAJSTVÍ · KOMUNÁLNÍ POLITIKA · 13. 12. 2026 · 00:15</p><h2>Kadaň zdražuje odpad o 67 procent. Čtyřčlenná rodina si připlatí téměř tisíc korun, návrh na úlevu pro seniory neprošel</h2><p>Zastupitelé Kadaně schválili zvýšení ročního poplatku za odpad z 360 na 600 Kč. Nižší sazba pro seniory a vybrané osoby se zdravotním postižením neprošla.</p><a class=\"aside-button\" href=\"/clanky/kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026.html\">Přečíst článek →</a><div class=\"aside-links\"><a href=\"/clanky/\">Všechny články podle data</a></div></aside>\n  </section>",
+      "old": "  <link rel=\"stylesheet\" href=\"/style.css\">\n  <style>",
+      "new": "  <link rel=\"stylesheet\" href=\"/style.css\">\n  <!-- NK_CHRISTMAS_HOME_2026_ASSETS_START -->\n  <link rel=\"stylesheet\" href=\"/images/christmas-home-2026.css?v=20261213-1\">\n  <script src=\"/images/christmas-home-2026.js?v=20261213-1\"></script>\n  <!-- NK_CHRISTMAS_HOME_2026_ASSETS_END -->\n  <style>",
       "count": 1
     },
     {
-      "path": "clanky/index.html",
-      "old": "<article class=\"article-card hospital\" data-auto-article=\"kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026\">",
-      "new": "<article class=\"article-card hospital\" data-auto-article=\"ozivly-betlem-kadan-videoreportaz-12-prosince-2026\">\n      <div class=\"visual\" role=\"img\" aria-label=\"Vánoční příběh ožil v Kadani. Na Mírové náměstí zavítali i králové na koních\" style=\"background-image:linear-gradient(rgba(7,23,34,.04),rgba(7,23,34,.18)),url('https://nasekadan.cz/social/ozivly-betlem-kadan-videoreportaz-12-prosince-2026-1200x630.png');background-color:#0b202b;background-size:contain;background-position:center;background-repeat:no-repeat\"></div>\n      <div class=\"article-body\"><span class=\"meta\">13. 12. 2026 · 05:00 · KADAŇ · KULTURA</span><h3>Vánoční příběh ožil v Kadani. Na Mírové náměstí zavítali i králové na koních</h3><p>Andělé, králové na koních a živá hudba. Podívejte se na videoreportáž z tradičního oživlého betléma v Kadani, který se konal 12. prosince 2026.</p><a class=\"read-more\" href=\"/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html\">Přečíst článek →</a></div>\n    </article>\n    <article class=\"article-card hospital\" data-auto-article=\"kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026\">",
-      "count": 1
-    },
-    {
-      "path": "rss.xml",
-      "old": "<item>\n      <title>Kadaň zdražuje odpad o 67 procent. Čtyřčlenná rodina si připlatí téměř tisíc korun, návrh na úlevu pro seniory neprošel</title>",
-      "new": "<item>\n      <title>Vánoční příběh ožil v Kadani. Na Mírové náměstí zavítali i králové na koních</title>\n      <description><![CDATA[Andělé, králové na koních a živá hudba. Podívejte se na videoreportáž z tradičního oživlého betléma v Kadani, který se konal 12. prosince 2026.]]></description>\n      <link>https://nasekadan.cz/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html</link><guid isPermaLink=\"true\">https://nasekadan.cz/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html</guid>\n      <pubDate>Sun, 13 Dec 2026 05:00:00 +0100</pubDate>\n      <category>KADAŇ</category><category>KULTURA</category>\n      <szn:image><szn:url>https://nasekadan.cz/social/ozivly-betlem-kadan-videoreportaz-12-prosince-2026-1200x630.png</szn:url></szn:image>\n      <geo:lat>50.375984</geo:lat><geo:long>13.271307</geo:long>\n    </item>\n\n    <item>\n      <title>Kadaň zdražuje odpad o 67 procent. Čtyřčlenná rodina si připlatí téměř tisíc korun, návrh na úlevu pro seniory neprošel</title>",
-      "count": 1
-    },
-    {
-      "path": "sitemap.xml",
-      "old": "</urlset>",
-      "new": "  <url><loc>https://nasekadan.cz/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html</loc></url>\n</urlset>",
-      "count": 1
-    },
-    {
-      "path": "news-sitemap.xml",
-      "old": "<url>\n    <loc>https://nasekadan.cz/clanky/kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026.html</loc>",
-      "new": "<url>\n    <loc>https://nasekadan.cz/clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html</loc>\n    <news:news><news:publication><news:name>Naše Kadaň</news:name><news:language>cs</news:language></news:publication><news:publication_date>2026-12-13T05:00:00+01:00</news:publication_date><news:title>Vánoční příběh ožil v Kadani. Na Mírové náměstí zavítali i králové na koních</news:title></news:news>\n  </url>\n  <url>\n    <loc>https://nasekadan.cz/clanky/kadan-zdrazeni-poplatku-za-odpad-600-korun-2027-13-prosince-2026.html</loc>",
+      "path": "index.html",
+      "old": "<main>\n<!-- NK_LEDOVKA_NORMAL_CHRONOLOGICAL_ORDER_20261208 -->",
+      "new": "<main>\n<!-- NK_CHRISTMAS_HOME_2026_GREETING_START -->\n<div id=\"nk-christmas-welcome\" class=\"nk-christmas-welcome wrap\" role=\"region\" aria-label=\"Vánoční přání NašeKadaň.cz\" hidden>\n  <div class=\"nk-christmas-copy\">\n    <p class=\"nk-christmas-eyebrow\" data-nk-christmas-eyebrow>ADVENT A VÁNOCE · 2026</p>\n    <p class=\"nk-christmas-title\" data-nk-christmas-title>Krásné Vánoce, Kadani.</p>\n    <p class=\"nk-christmas-note\" data-nk-christmas-note>Pohodové svátky plné radosti a společných chvil přeje NašeKadaň.cz.</p>\n  </div>\n  <a class=\"nk-christmas-events\" href=\"/#akce\">Sváteční akce v Kadani <span aria-hidden=\"true\">→</span></a>\n</div>\n<!-- NK_CHRISTMAS_HOME_2026_GREETING_END -->\n<!-- NK_LEDOVKA_NORMAL_CHRONOLOGICAL_ORDER_20261208 -->",
       "count": 1
     }
   ],
