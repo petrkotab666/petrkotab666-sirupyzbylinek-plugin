@@ -1,96 +1,30 @@
 {
   "schema": 1,
-  "version": "20261214-sts-redakcni-prepracovani-1958",
+  "version": "20261214-sts-jirkov-2123",
   "files": [],
   "patches": [
     {
       "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "<title>Nehoda motocyklu a kamionu u bývalé STS v Kadani: přehled událostí na Kadaňsku",
-      "new": "<title>Nehoda motocyklu a kamionu u bývalé STS v Kadani",
+      "old": "<h3>Odpoledne – Kadaň: záchrana osoby z bytu</h3>\n<p>Kadaňští hasiči večer ve zprávě o výjezdech č. 326 a 327 potvrdili, že od dopravní nehody v Prunéřově přejížděli k záchraně osoby z bytové jednotky v Kadani. Šlo o samostatný zásah, nikoli o další dopravní nehodu.</p>\n<p>Přesný čas výjezdu, adresa ani výsledek zásahu nebyly zveřejněny. Není potvrzeno, zda ke stejnému případu směřovala i všechna ostatní vozidla záchranných složek, která naše redakce zaznamenala.</p>\n<p><small>Doplněno 18:20. Zdroj: facebookový příspěvek kadaňských hasičů ze 14. prosince 2026 k výjezdům č. 326 a 327; redakce má k dispozici snímek příspěvku.</small></p>\n</section>",
+      "new": "<h3>Odpoledne – Kadaň: záchrana osoby z bytu</h3>\n<p>Kadaňští hasiči večer ve zprávě o výjezdech č. 326 a 327 potvrdili, že od dopravní nehody v Prunéřově přejížděli k záchraně osoby z bytové jednotky v Kadani. Šlo o samostatný zásah, nikoli o další dopravní nehodu.</p>\n<p>Přesný čas výjezdu, adresa ani výsledek zásahu nebyly zveřejněny. Není potvrzeno, zda ke stejnému případu směřovala i všechna ostatní vozidla záchranných složek, která naše redakce zaznamenala.</p>\n<p><small>Doplněno 18:20. Zdroj: facebookový příspěvek kadaňských hasičů ze 14. prosince 2026 k výjezdům č. 326 a 327; redakce má k dispozici snímek příspěvku.</small></p>\n<h3>20:40 – Jirkov na Chomutovsku: střet osobního automobilu se zvěří</h3>\n<p>Na silnici v Jirkově byl ve 20:40 hlášen střet osobního automobilu se zvěří. Podle dopravního hlášení se na vozovce nacházela překážka a průjezd byl možný se zvýšenou opatrností. Omezení bylo hlášeno do 21:40. Přesná ulice ani informace o případných zraněních nebyly uvedeny.</p>\n<p><small>Doplněno 21:23. Zdroj: <a href=\"https://pkr.kr-ustecky.cz/pkr/dopravni-situace/?datum_vzniku__year=2026&amp;p=1&amp;prt=\" target=\"_blank\" rel=\"noopener\">Portál krizového řízení Ústeckého kraje</a> a <a href=\"https://www.tudyne.cz/dopravni-informace/chomutov/detail/ff808181a1ced93001a276156019296c\" target=\"_blank\" rel=\"noopener\">dopravní hlášení NDIC – ŘSD ČR na TudyNE.cz</a>.</small></p>\n</section>",
       "count": 1
     },
     {
       "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "property=\"og:title\" content=\"Nehoda motocyklu a kamionu u bývalé STS v Kadani: přehled událostí na Kadaňsku\"",
-      "new": "property=\"og:title\" content=\"Nehoda motocyklu a kamionu u bývalé STS v Kadani\"",
+      "old": "property=\"article:modified_time\" content=\"2026-12-14T19:58:00+01:00\"",
+      "new": "property=\"article:modified_time\" content=\"2026-12-14T21:23:00+01:00\"",
       "count": 1
     },
     {
       "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "\"headline\":\"Nehoda motocyklu a kamionu u bývalé STS v Kadani: přehled událostí na Kadaňsku\"",
-      "new": "\"headline\":\"Nehoda motocyklu a kamionu u bývalé STS v Kadani\"",
+      "old": "\"dateModified\":\"2026-12-14T19:58:00+01:00\"",
+      "new": "\"dateModified\":\"2026-12-14T21:23:00+01:00\"",
       "count": 1
     },
     {
       "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "name=\"twitter:title\" content=\"Nehoda motocyklu a kamionu u bývalé STS v Kadani: přehled událostí na Kadaňsku",
-      "new": "name=\"twitter:title\" content=\"Nehoda motocyklu a kamionu u bývalé STS v Kadani",
-      "count": 1
-    },
-    {
-      "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "\"name\":\"Nehoda motocyklu a kamionu u bývalé STS v Kadani: přehled událostí na Kadaňsku\"",
-      "new": "\"name\":\"Nehoda motocyklu a kamionu u bývalé STS v Kadani\"",
-      "count": 1
-    },
-    {
-      "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "<h1>Nehoda motocyklu a kamionu u bývalé STS v Kadani: přehled událostí na Kadaňsku</h1>",
-      "new": "<h1>Nehoda motocyklu a kamionu u bývalé STS v Kadani</h1>",
-      "count": 1
-    },
-    {
-      "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "name=\"description\" content=\"Nehoda motocyklu a kamionu u bývalé STS, videoreportáž a další události 14. prosince 2026. Hasiči od nehody přejížděli k záchraně osoby v Kadani.\"",
-      "new": "name=\"description\" content=\"Dopravní nehoda motocyklu a nákladního automobilu u bývalé STS v Kadani 14. prosince 2026. Průběh zásahu, dopravní omezení a videoreportáž z místa.\"",
-      "count": 1
-    },
-    {
-      "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "property=\"og:description\" content=\"Nehoda motocyklu a kamionu u bývalé STS, videoreportáž a další události 14. prosince 2026. Hasiči od nehody přejížděli k záchraně osoby v Kadani.\"",
-      "new": "property=\"og:description\" content=\"Dopravní nehoda motocyklu a nákladního automobilu u bývalé STS v Kadani 14. prosince 2026. Průběh zásahu, dopravní omezení a videoreportáž z místa.\"",
-      "count": 1
-    },
-    {
-      "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "\"description\":\"Nehoda motocyklu a kamionu u bývalé STS, videoreportáž a další události 14. prosince 2026. Hasiči od nehody přejížděli k záchraně osoby v Kadani.\"",
-      "new": "\"description\":\"Dopravní nehoda motocyklu a nákladního automobilu u bývalé STS v Kadani 14. prosince 2026. Průběh zásahu, dopravní omezení a videoreportáž z místa.\"",
-      "count": 1
-    },
-    {
-      "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "name=\"twitter:description\" content=\"Nehoda motocyklu a kamionu u bývalé STS, videoreportáž a další události 14. prosince 2026. Hasiči od nehody přejížděli k záchraně osoby v Kadani.\"",
-      "new": "name=\"twitter:description\" content=\"Dopravní nehoda motocyklu a nákladního automobilu u bývalé STS v Kadani 14. prosince 2026. Průběh zásahu, dopravní omezení a videoreportáž z místa.\"",
-      "count": 1
-    },
-    {
-      "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "property=\"article:modified_time\" content=\"2026-12-14T19:23:37+01:00\"",
-      "new": "property=\"article:modified_time\" content=\"2026-12-14T19:58:00+01:00\"",
-      "count": 1
-    },
-    {
-      "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "\"dateModified\":\"2026-12-14T19:23:37+01:00\"",
-      "new": "\"dateModified\":\"2026-12-14T19:58:00+01:00\"",
-      "count": 1
-    },
-    {
-      "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "Aktualizováno 19:23 · Redakce Naše Kadaň",
-      "new": "Aktualizováno 19:58 · Redakce Naše Kadaň",
-      "count": 1
-    },
-    {
-      "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "<p class=\"leadtext\"><strong>V pondělí 14. prosince odpoledne došlo u bývalé STS v Kadani k dopravní nehodě motocyklu a nákladního automobilu. Silnice III/1981 byla nejprve uzavřena, později byl hlášen kyvadlový provoz. Předpokládaná doba omezení uplynula v 16:15, úplné obnovení provozu však zatím není potvrzeno. Hasiči později potvrdili, že od nehody přejížděli k záchraně osoby z bytu v Kadani. Na Kadaňsku byly během dne hlášeny i další dopravní události.</strong></p>\n<p>Na místě nehody odpoledne zasahovali policisté, hasiči a zdravotnická záchranná služba. Řidiči by se měli řídit aktuálním dopravním značením a pokyny složek IZS.</p>\n",
-      "new": "<p class=\"leadtext\"><strong>V pondělí 14. prosince 2026 kolem 14:10 došlo u bývalé STS v Kadani k dopravní nehodě motocyklu a nákladního automobilu. Na místě zasahovali policisté, hasiči a zdravotnická záchranná služba. Silnice III/1981 byla nejprve uzavřena, později byl umožněn kyvadlový provoz.</strong></p>\n<p>Redakce NašeKadaň.cz byla na místě a pořídila vlastní videoreportáž. Během dokumentování nehody jsme zaznamenali také rychlý odjezd části záchranných složek; hasiči následně potvrdili, že museli přejíždět k dalšímu zásahu v Kadani.</p>\n",
-      "count": 1
-    },
-    {
-      "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
-      "old": "<h2>Aktualizace 18:20 – hasiči od nehody přejížděli k záchraně osoby v Kadani</h2>\n<p>Redakce NašeKadaň.cz při dokumentování odpolední nehody u bývalé STS zaznamenala spěšný odjezd vozidel záchranných složek. Večer přinesli kadaňští hasiči vysvětlení: ve facebookovém příspěvku k výjezdům č. 326 a 327 ze 14. prosince uvedli, že z místa vážné nehody motocyklu a nákladního automobilu v Prunéřově přejížděli k záchraně osoby z bytové jednotky v Kadani.</p>\n<p>Šlo tedy o další samostatný zásah hasičů, nikoli o druhou dopravní nehodu. Přesná adresa, čas zahájení druhého zásahu, jeho výsledek ani zdravotní stav zachraňované osoby nebyly v příspěvku uvedeny. Z vyjádření hasičů nelze určit, zda ke stejnému případu mířila také všechna další vozidla, která redakce zaznamenala.</p>\n<p><small>Zdroj: facebookový příspěvek kadaňských hasičů ze 14. prosince 2026 k výjezdům č. 326 a 327, zveřejněný večer; redakce má k dispozici snímek příspěvku.</small></p>\n<h2>Aktualizace 16:23 – předpokládaná doba omezení uplynula</h2>\n<p>V dostupném <a href=\"https://pkr.kr-ustecky.cz/pkr/dopravni-situace/\" target=\"_blank\" rel=\"noopener\">krajském dopravním přehledu</a> zůstávalo poslední hlášení o kyvadlovém provozu s předpokládaným koncem omezení v 16:15. Samotné uplynutí tohoto času neznamená potvrzení plné průjezdnosti. Aktuální stav na místě zatím nemáme ověřený.</p>\n<p>Server <a href=\"https://www.pozary.cz/clanek/311333-v-kadani-mistni-casti-prunerov-zasahuji-slozky-izs-u-ohlasene/\" target=\"_blank\" rel=\"noopener\">POŽÁRY.cz</a> zveřejnil ve 14:14 zprávu o ohlášené nehodě se zraněním v Prunéřově. Není zatím potvrzeno, zda jde o totožnou událost jako u bývalé STS. Závažnost případných zranění ani další odpolední výjezd nejsou ověřeny.</p>\n<h2>Aktualizace 15:12 – provoz jedním jízdním pruhem</h2>\n<p>Podle aktuálního výpisu <a href=\"https://pkr.kr-ustecky.cz/pkr/dopravni-situace/\" target=\"_blank\" rel=\"noopener\">Portálu krizového řízení Ústeckého kraje</a> se dopravní režim změnil z úplné uzavírky na kyvadlový provoz jedním jízdním pruhem. Nadále je hlášeno vyšetřování nehody a přítomnost složek IZS. Předpokládaný konec dopravního omezení zůstává v hlášení v 16:15. Nejde o potvrzení plné průjezdnosti. Řidiči by měli počítat se zdržením a řídit se pokyny na místě.</p>\n<p>Další výjezd ani přesný rozsah zranění dosud nemáme nezávisle potvrzený.</p>\n<h2>Aktualizace 15:05 – kraj potvrdil uzavírku silnice III/1981</h2>\n<p>Podle <a href=\"https://pkr.kr-ustecky.cz/pkr/dopravni-situace/?all=&amp;datum_vzniku__year=2026\" target=\"_blank\" rel=\"noopener\">Portálu krizového řízení Ústeckého kraje</a> byla ve 14:10 evidována nehoda nákladního automobilu a motocyklu na silnici III/1981 v Kadani. Hlášení uvádělo úplné uzavření komunikace a vyšetřování nehody s předpokládaným trváním omezení do 16:15. Skutečný čas obnovení provozu se může změnit.</p>\n<p>Krajský portál evidoval také hlášení z 14:09 o dopravní nehodě se zraněním na stejné silnici v Prunéřově u nádraží. Vzhledem k časové a místní shodě může jít o tutéž událost; redakce zatím nemá potvrzeno, zda jsou oba záznamy totožné. Počet zraněných, závažnost zranění a příčina nehody zůstávají neověřené.</p>\n<p>Redakce zaznamenala také průjezd hasičského, policejního a zdravotnického vozidla. Cíl jejich výjezdu ani případnou další mimořádnou událost se zatím nepodařilo nezávisle potvrdit.</p>\n<section aria-labelledby=\"nk-dalsi-udalosti\"><h2 id=\"nk-dalsi-udalosti\">Další události na Kadaňsku</h2>\n<h3>11:00 – Klášterec nad Ohří: překážka na silnici I/13</h3>\n<p>Krajský dopravní přehled evidoval nebezpečný předmět na vozovce v úseku dlouhém přibližně 524 metrů. Řidiči měli místem projíždět se zvýšenou opatrností. Hlášení mělo uvedenou platnost do 13:00.</p>\n<h3>11:40 – Měděnec a Domašín: osobní automobil na střeše</h3>\n<p>Na silnici III/22316 byla hlášena nehoda osobního automobilu, který podle dopravního hlášení skončil na střeše. Překážka se týkala úseku mezi Měděncem a Domašínem, průjezd byl možný se zvýšenou opatrností. Předpokládaný konec omezení byl uveden v 13:45. Informace o případných zraněních nemáme potvrzené.</p>\n<p>Zdroj: <a href=\"https://pkr.kr-ustecky.cz/pkr/dopravni-situace/?datum_vzniku__year=2026\" target=\"_blank\" rel=\"noopener\">Portál krizového řízení Ústeckého kraje</a> a <a href=\"https://www.objizdka.cz/dopravni-nehody/ustecky-kraj/chomutov/medenec/nehoda/dopravni-nehoda-medenec-ndic-1000000007842/\" target=\"_blank\" rel=\"noopener\">dopravní hlášení NDIC převzaté serverem Objížďka.cz</a> (Měděnec). Obě dopolední události jsou samostatné a není doložena jejich souvislost s odpolední nehodou v Kadani.</p>\n<h3>12:10 – Nezabylice (širší Chomutovsko): nehoda nákladního automobilu na výjezdu z D7</h3>\n<p>Na dálničním výjezdu 70 ve směru na Chomutov evidoval krajský dopravní přehled havárii nákladního automobilu do dopravního značení. Překážku bylo možné podle hlášení objíždět se zvýšenou opatrností. Uvedená platnost omezení končila ve 14:15; skutečný čas jeho odstranění ani případná zranění nejsou potvrzeny. Jde o samostatnou událost v širším okolí, nikoli o nehodu u bývalé STS.</p>\n<p><small>Doplněno 19:23. Zdroj: <a href=\"https://pkr.kr-ustecky.cz/pkr/dopravni-situace/?datum_vzniku__gte=2026-12-14+00%3A00%3A00&amp;datum_vzniku__lt=2026-12-15+00%3A00%3A00&amp;p=2&amp;prt=\" target=\"_blank\" rel=\"noopener\">Portál krizového řízení Ústeckého kraje, dopravní přehled ze 14. prosince 2026</a>.</small></p>\n</section>\n",
-      "new": "<section aria-labelledby=\"nk-sts-prubeh\"><h2 id=\"nk-sts-prubeh\">Průběh nehody a dopravní omezení</h2>\n<h3>15:05 – potvrzení uzavírky silnice III/1981</h3>\n<p><a href=\"https://pkr.kr-ustecky.cz/pkr/dopravni-situace/?all=&amp;datum_vzniku__year=2026\" target=\"_blank\" rel=\"noopener\">Portál krizového řízení Ústeckého kraje</a> evidoval ve 14:10 nehodu nákladního automobilu a motocyklu. Komunikace byla uzavřena kvůli zásahu a vyšetřování nehody. Předpokládaný konec omezení byl stanoven na 16:15.</p>\n<p>Krajský portál zaznamenal také hlášení z 14:09 o nehodě se zraněním na stejné silnici v Prunéřově u nádraží. Ve 14:14 informoval o nehodě v Prunéřově také server <a href=\"https://www.pozary.cz/clanek/311333-v-kadani-mistni-casti-prunerov-zasahuji-slozky-izs-u-ohlasene/\" target=\"_blank\" rel=\"noopener\">POŽÁRY.cz</a>. Vzhledem k časové a místní shodě tato hlášení neuvádíme jako další samostatnou nehodu. Příčina střetu, počet zraněných ani závažnost zranění nejsou potvrzeny.</p>\n<h3>15:12 – obnovení provozu v jednom jízdním pruhu</h3>\n<p>Podle krajského dopravního přehledu se režim změnil z úplné uzavírky na kyvadlový provoz jedním jízdním pruhem. Na místě pokračoval zásah a vyšetřování nehody.</p>\n<h3>16:23 – předpokládaná doba omezení uplynula</h3>\n<p>Poslední dostupné hlášení uvádělo předpokládaný konec omezení v 16:15. Skutečný čas obnovení plné průjezdnosti silnice zatím nebyl potvrzen.</p>\n<p><small>Zdroj: <a href=\"https://pkr.kr-ustecky.cz/pkr/dopravni-situace/\" target=\"_blank\" rel=\"noopener\">Portál krizového řízení Ústeckého kraje</a>, POŽÁRY.cz a vlastní záběry redakce.</small></p>\n</section>\n<hr style=\"margin:2rem 0;border:0;border-top:2px solid currentColor;opacity:.2;\">\n<section aria-labelledby=\"nk-dalsi-udalosti\"><h2 id=\"nk-dalsi-udalosti\">Další události na Kadaňsku a v okolí</h2>\n<p><strong>Následující případy jsou samostatné události z pondělí 14. prosince 2026. Nejde o pokračování nehody u bývalé STS.</strong></p>\n<h3>11:00 – Klášterec nad Ohří: překážka na silnici I/13</h3>\n<p>Na vozovce byl hlášen nebezpečný předmět v úseku dlouhém přibližně 524 metrů. Průjezd byl možný se zvýšenou opatrností. Platnost hlášení byla uvedena do 13:00.</p>\n<p><small>Zdroj: <a href=\"https://pkr.kr-ustecky.cz/pkr/dopravni-situace/?datum_vzniku__year=2026\" target=\"_blank\" rel=\"noopener\">Portál krizového řízení Ústeckého kraje</a>.</small></p>\n<h3>11:40 – mezi Měděncem a Domašínem: osobní automobil na střeše</h3>\n<p>Na silnici III/22316 havaroval osobní automobil, který podle dopravního hlášení skončil na střeše. Místem bylo možné projíždět se zvýšenou opatrností. Předpokládaný konec omezení byl uveden v 13:45. Informace o případných zraněních nejsou potvrzeny.</p>\n<p><small>Zdroj: <a href=\"https://pkr.kr-ustecky.cz/pkr/dopravni-situace/?datum_vzniku__year=2026\" target=\"_blank\" rel=\"noopener\">krajský dopravní přehled</a> a <a href=\"https://www.objizdka.cz/dopravni-nehody/ustecky-kraj/chomutov/medenec/nehoda/dopravni-nehoda-medenec-ndic-1000000007842/\" target=\"_blank\" rel=\"noopener\">dopravní hlášení NDIC převzaté serverem Objížďka.cz</a>.</small></p>\n<h3>12:10 – Nezabylice na Chomutovsku: nehoda nákladního automobilu</h3>\n<p>Na výjezdu 70 z dálnice D7 ve směru na Chomutov narazil nákladní automobil do dopravního značení. Podle hlášení bylo možné překážku objet se zvýšenou opatrností. Předpokládaný konec omezení byl ve 14:15; skutečný čas odstranění překážky ani případná zranění nejsou potvrzeny.</p>\n<p><small>Doplněno 19:23. Zdroj: <a href=\"https://pkr.kr-ustecky.cz/pkr/dopravni-situace/?datum_vzniku__gte=2026-12-14+00%3A00%3A00&amp;datum_vzniku__lt=2026-12-15+00%3A00%3A00&amp;p=2&amp;prt=\" target=\"_blank\" rel=\"noopener\">Portál krizového řízení Ústeckého kraje</a>.</small></p>\n<h3>Odpoledne – Kadaň: záchrana osoby z bytu</h3>\n<p>Kadaňští hasiči večer ve zprávě o výjezdech č. 326 a 327 potvrdili, že od dopravní nehody v Prunéřově přejížděli k záchraně osoby z bytové jednotky v Kadani. Šlo o samostatný zásah, nikoli o další dopravní nehodu.</p>\n<p>Přesný čas výjezdu, adresa ani výsledek zásahu nebyly zveřejněny. Není potvrzeno, zda ke stejnému případu směřovala i všechna ostatní vozidla záchranných složek, která naše redakce zaznamenala.</p>\n<p><small>Doplněno 18:20. Zdroj: facebookový příspěvek kadaňských hasičů ze 14. prosince 2026 k výjezdům č. 326 a 327; redakce má k dispozici snímek příspěvku.</small></p>\n</section>\n",
+      "old": "<p class=\"article-meta\"><small>14. prosince 2026 · 14:30 · Aktualizováno 19:58 · Redakce Naše Kadaň</small></p>",
+      "new": "<p class=\"article-meta\"><small>14. prosince 2026 · 14:30 · Aktualizováno 21:23 · Redakce Naše Kadaň</small></p>",
       "count": 1
     }
   ],
