@@ -1,23 +1,15 @@
 {
   "schema": 1,
-  "version": "20261214-video-uploaddate-yt-timezone-v1",
+  "version": "20261214-video-chomutovska-existing-description-v2",
   "files": [],
   "patches": [
     {
-      "path": "clanky/ozivly-betlem-kadan-videoreportaz-12-prosince-2026.html",
-      "old": "\"uploadDate\":\"2026-12-12\"",
-      "new": "\"uploadDate\":\"2026-12-12T22:45:41+01:00\"",
-      "count": 1,
-      "sha256_before": "b5748ff34c32bac0a3225c02f8430ebffb6feec1d6a4ed990fa5e6b7d392fe04",
-      "sha256_after": "85c07835db673b413a62c5c2c38efdb634d7f32e7edea633cbee8cc71f5579dd"
-    },
-    {
       "path": "clanky/chomutovska-po-tydnu-treti-adventni-nedele-13-prosince-2026.html",
-      "old": "\"uploadDate\": \"2026-12-13\"",
-      "new": "\"uploadDate\": \"2026-12-13T21:19:19+01:00\"",
+      "old": "\"@type\": \"VideoObject\", \"name\":",
+      "new": "\"@type\": \"VideoObject\", \"description\": \"NašeKadaň.cz se 13. prosince vrátila do Chomutovské ulice. Co zůstalo po týdnu? Odpad u kontejnerů, nebezpečná místa i pohled do vchodu 1243.\", \"name\":",
       "count": 1,
-      "sha256_before": "55c069ec430998e7a1e2dd99b705c17ac2af1dc4e6b6b435d900d8efdb1a7dac",
-      "sha256_after": "53c7599dabb5796e2d0fd5bb73d63bae94f63dd01978988bb2612c14efd39215"
+      "sha256_before": "53c7599dabb5796e2d0fd5bb73d63bae94f63dd01978988bb2612c14efd39215",
+      "sha256_after": "f042bd09d905964ff1d50dd31a739ca712721864d66a279a110b0c4a435d72a7"
     }
   ],
   "deletes": []
