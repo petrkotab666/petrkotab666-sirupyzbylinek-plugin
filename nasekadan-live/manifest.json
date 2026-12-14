@@ -1,15 +1,52 @@
 {
   "schema": 1,
-  "version": "20261214-video-chomutovska-existing-description-v2",
-  "files": [],
+  "version": "20261214-nehoda-sts-oprava-url",
+  "files": [
+    {
+      "path": "clanky/nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
+      "sha256": "595cfd97e6d2ef72772a3412f44a72674b5afec685d5b08f1832df1c28bafeef"
+    },
+    {
+      "path": "clanky/nehoda-motocyklu-kamionu-byvala-std-kadan-14-prosince-2026.html",
+      "sha256": "ec41ec0f063a5bcab1a3387995c1f43328ebdae5c52baf91f717c01fddbb2374"
+    }
+  ],
   "patches": [
     {
-      "path": "clanky/chomutovska-po-tydnu-treti-adventni-nedele-13-prosince-2026.html",
-      "old": "\"@type\": \"VideoObject\", \"name\":",
-      "new": "\"@type\": \"VideoObject\", \"description\": \"NašeKadaň.cz se 13. prosince vrátila do Chomutovské ulice. Co zůstalo po týdnu? Odpad u kontejnerů, nebezpečná místa i pohled do vchodu 1243.\", \"name\":",
-      "count": 1,
-      "sha256_before": "53c7599dabb5796e2d0fd5bb73d63bae94f63dd01978988bb2612c14efd39215",
-      "sha256_after": "f042bd09d905964ff1d50dd31a739ca712721864d66a279a110b0c4a435d72a7"
+      "path": "index.html",
+      "old": "nehoda-motocyklu-kamionu-byvala-std-kadan-14-prosince-2026.html",
+      "new": "nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
+      "count": 2
+    },
+    {
+      "path": "clanky/index.html",
+      "old": "nehoda-motocyklu-kamionu-byvala-std-kadan-14-prosince-2026.html",
+      "new": "nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
+      "count": 2
+    },
+    {
+      "path": "rss.xml",
+      "old": "nehoda-motocyklu-kamionu-byvala-std-kadan-14-prosince-2026.html",
+      "new": "nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
+      "count": 2
+    },
+    {
+      "path": "sitemap.xml",
+      "old": "nehoda-motocyklu-kamionu-byvala-std-kadan-14-prosince-2026.html",
+      "new": "nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
+      "count": 1
+    },
+    {
+      "path": "news-sitemap.xml",
+      "old": "nehoda-motocyklu-kamionu-byvala-std-kadan-14-prosince-2026.html",
+      "new": "nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
+      "count": 1
+    },
+    {
+      "path": "llms.txt",
+      "old": "nehoda-motocyklu-kamionu-byvala-std-kadan-14-prosince-2026.html",
+      "new": "nehoda-motocyklu-kamionu-byvala-sts-kadan-14-prosince-2026.html",
+      "count": 1
     }
   ],
   "deletes": []
