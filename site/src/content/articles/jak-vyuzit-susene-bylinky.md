@@ -20,8 +20,6 @@ partnerProducts:
 
 V prosinci, kdy je na záhoně méně čerstvé natě, přicházejí na řadu zásoby v kořenkách. Sušená majoránka může proměnit obyčejnou polévku, rozmarýn doplní pečenou zeleninu a zázvor dodá ostřejší tón sladkým i slaným pokrmům. Nejde ale o to nasypat do každého jídla co nejvíce druhů koření. Důležité je vědět, kterou chuť chcete zvýraznit a kdy ji přidat.
 
-*Článek obsahuje partnerskou nabídku BrainMarket. Za nákup přes označené odkazy můžeme získat provizi.*
-
 ## Vyberte koření podle toho, co právě vaříte
 
 Než otevřete kořenku, rozhodněte se, zda má mít jídlo spíše středomořský, zemitý, svěží, nebo sladce kořeněný charakter. U rajčatové omáčky se nabízí oregano, u čočky třeba tymián. U pečené mrkve si můžete zvolit zcela jiný směr: rozmarýn, nebo zázvor. Nemusíte používat všechny varianty v jednom jídle.
@@ -47,7 +45,7 @@ Při pečení zeleniny si můžete zvolené koření nejdříve rozmíchat v mis
 
 ## Tři různé směry pro zimní kuchyni
 
-**Polévky a přílohy:** Pokud máte luštěninový základ, vyberte jednu výraznou bylinku a doplňte ji podle chuti další. U jemných bramborových příloh si místo silné směsi můžete vybrat jen petrželku nebo kopr. 
+**Polévky a přílohy:** Pokud máte luštěninový základ, vyberte jednu výraznou bylinku a doplňte ji podle chuti další. U jemných bramborových příloh si místo silné směsi můžete vybrat jen petrželku nebo kopr.
 
 **Pečená zelenina:** Rozmarýn podtrhne slaný charakter, zatímco zázvor nabídne odlišný, ostřejší tón. Zázvor je zajímavý zejména k mrkvi a dýni. Teplotu a dobu pečení vždy určujte podle konkrétního pokrmu, nikoli podle koření.
 

@@ -18,7 +18,7 @@ partnerProducts:
 
 Při přípravě perníčků nebo zimního čaje možná otevřete sklenici medu a zjistíte, že místo průzračné tekutiny jsou uvnitř drobné krystalky. Není nutné hned kupovat nový med. Změna konzistence je u této potraviny běžná. Rozhodující je, jak byl med uchováván a zda nejeví známky skutečného znehodnocení.
 
-*Partnerská reklama: v článku doporučujeme konkrétní produkt BrainMarket. Při nákupu přes označené partnerské odkazy můžeme získat provizi. Úvodní obrázek je redakční ilustrace, nikoli fotografie testovaného medu.*
+*Úvodní obrázek je redakční ilustrace.*
 
 ## Co se děje uvnitř sklenice
 
@@ -58,11 +58,9 @@ V lednici může med rychleji krystalizovat. Vždy ale respektujte konkrétní p
 
 **Med nepodávejte dětem mladším jednoho roku**, ani jako přísadu do jídla či nápoje. Důvodem je riziko kojeneckého botulismu. Tato rada platí bez ohledu na to, zda je med tekutý, krystalizovaný nebo pastovaný.
 
-## Doporučujeme od našich partnerů
+## <span class="article-ad-label">Reklama</span> Doporučujeme od našich partnerů
 
 BrainMarket nabízí **BrainMax Pure® Včelí med bylinný, 950 g**. Podle deklarace prodejce pochází z nektaru rostlin Bílých Karpat a jeho složení tvoří 100 % včelí med. Je to možnost pro domácnost, která med pravidelně používá při pečení, do kaší a nápojů. U této konkrétní nabídky prodejce uvádí skladování po otevření v suchu při 18–25 °C a spotřebu do dvou měsíců. Při výběru velikosti balení tedy zvažte svoji běžnou spotřebu.
-
-Fotografii a odkaz na nabídku najdete v označeném partnerském bloku pod článkem. Nejde o výsledek našeho vlastního chuťového testu.
 
 Další užitečné rady najdete v článcích [Vánoční bylinková spižírna](/vanocni-bylinkova-spizirna/) a [Sypaný bylinný čaj bez zbytečných chyb](/sypany-bylinny-caj-jak-pripravit-bez-chyb/) nebo v našem [receptáři podle bylinek](/recepty-podle-bylinek/).
 

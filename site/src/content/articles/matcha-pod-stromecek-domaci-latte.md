@@ -22,8 +22,6 @@ partnerProducts:
 
 Malá krabička s čajem, bambusová metlička a kartička s postupem. Tak může vypadat vánoční dárek pro někoho, kdo si rád připravuje teplé nápoje a zkouší nové chutě. U matchy má smysl promyslet celý první šálek. Obdarovaný ocení, když bude mít po rozbalení po ruce čaj, vhodnou nádobu i jednoduchý návod.
 
-*Článek obsahuje partnerské nabídky BrainMarket. Při nákupu přes označené odkazy můžeme získat provizi.*
-
 ## Začněte čajem a tím, jak ho bude obdarovaný pít
 
 Matcha je jemně mletý zelený čaj. Na domácí latte si vyberte čistý prášek a přečtěte si složení, hmotnost balení, zemi původu a pokyny pro uchování. Mléko při přípravě přidáte samostatně, takže máte jeho množství pod kontrolou.
@@ -69,10 +67,10 @@ Matchu uchovávejte podle pokynů na balení. Pro zachování vůně jí prospí
 
 Dárkové balení sestavte tak, aby zůstalo viditelné označení čaje a jeho složení. Původní uzavřené balení můžete vložit do krabičky společně s pomůckami a přidat vlastní věnování. Při balení se také podívejte na údaje o minimální trvanlivosti konkrétního výrobku.
 
-## Dvě části dárku od našeho partnera BrainMarket
+## <span class="article-ad-label">Reklama</span> Dvě části dárku od našeho partnera BrainMarket
 
 **BrainMax Pure® Matcha set** obsahuje bambusovou metličku, bambusovou lžičku a speciální bambusovou naběračku na matchu. K této sadě doplňte čaj a vhodnou misku. Při výběru se vyplatí projít výčet položek v balení, abyste měli všechny pomůcky pro zamýšlený způsob přípravy.
 
-Jako samostatnou čajovou část dárku můžete zvolit **BrainMax Pure® Matcha Ceremonial Japan BIO 50 g**. Prodejce u něj uvádí stoprocentní BIO matcha prášek a původ v Japonsku. Odkazy na oba výrobky s fotografiemi najdete v partnerském bloku pod článkem.
+Jako samostatnou čajovou část dárku můžete zvolit **BrainMax Pure® Matcha Ceremonial Japan BIO 50 g**. Prodejce u něj uvádí stoprocentní BIO matcha prášek a původ v Japonsku.
 
 Pokud chystáte další domácí dárky, pokračujte k [vánoční bylinkové spižírně](/vanocni-bylinkova-spizirna/). Praktické návody pro běžnou kuchyni najdete také v našem [receptáři podle bylinek](/recepty-podle-bylinek/).

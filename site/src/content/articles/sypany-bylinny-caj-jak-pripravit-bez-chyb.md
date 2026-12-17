@@ -18,7 +18,7 @@ partnerProducts:
 
 Voňavý šálek sypaného bylinného čaje nemusí vyžadovat složité vybavení. Často ale rozhodují obyčejné detaily: odkud pochází bylina, jak se vejde do sítka, zda dodržíte návod výrobce a kam balení po použití uložíte. Připravili jsme sedm praktických bodů pro každodenní přípravu, nikoli návod na léčebné užívání bylin.
 
-*Partnerské doporučení: v článku propagujeme produkt obchodu Bylík. Při nákupu přes označené partnerské odkazy můžeme získat provizi. Úvodní obrázek je původní grafická ilustrace.*
+*Úvodní obrázek je původní grafická ilustrace.*
 
 ## 1. Začněte názvem byliny a složením
 
@@ -56,8 +56,8 @@ Podle doporučení univerzitních potravinářských poradenských služeb si ce
 
 Pro běžnou volbu nápoje je rozumnější sledovat složení, původ a chuť než reklamu slibující léčbu. U dětí, těhotných či kojících osob a lidí užívajících léky může být vhodnost konkrétních bylin individuální. Pokud si nejste jistí, zeptejte se lékárníka nebo lékaře.
 
-## Doporučujeme od našeho partnera: meduňka od Bylíku
+## <span class="article-ad-label">Reklama</span> Doporučujeme od našeho partnera: meduňka od Bylíku
 
-Pokud hledáte jednodruhovou sušenou bylinu pro běžný bylinný nálev, v nabídce našeho partnera **Bylík** najdete **meduňku lékařskou – list**. Produktová karta pod článkem obsahuje fotografii a náš vlastní partnerský odkaz na konkrétní nabídku. Můžete si tam prohlédnout složení, varianty balení a pokyny. Doporučení není léčebným tvrzením.
+Pokud hledáte jednodruhovou sušenou bylinu pro běžný bylinný nálev, v nabídce našeho partnera **Bylík** najdete **meduňku lékařskou – list**. U prodejce si můžete prohlédnout složení, varianty balení a pokyny k přípravě.
 
 Další inspiraci najdete v našem [receptáři podle bylinek](/recepty-podle-bylinek/) a v článku o [vánoční bylinkové spižírně](/vanocni-bylinkova-spizirna/).
