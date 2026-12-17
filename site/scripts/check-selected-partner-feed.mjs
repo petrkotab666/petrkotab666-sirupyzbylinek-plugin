@@ -8,6 +8,7 @@ export function selectedPartnerFeed($) {
   const cards = block.find('.product-feed-grid--selected .product-card');
   let valid = block.length === 1 && cards.length >= 1
     && /reklama/iu.test(block.find('.ad-heading').text())
+    && $('.article-shell .article-ad-label').toArray().every((label) => $(label).text().trim() === 'Reklama')
     && $('.article-shell .context-ads,.article-shell .article-inline-ad').length === 0;
   cards.each((_, el) => {
     const card = $(el);

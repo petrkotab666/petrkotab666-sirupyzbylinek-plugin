@@ -64,8 +64,15 @@ function cleanChildren(parent, frontmatter) {
   const cleaned = [];
   let skipSummaryList = false;
 
-  for (const child of parent.children) {
+  for (const [index, child] of parent.children.entries()) {
     const text = normalize(nodeText(child));
+    // Keep an authored ad label inside a heading while still removing stray
+    // legacy advertising blocks. Remark represents an inline span as siblings.
+    const previous = parent.children[index - 1];
+    const next = parent.children[index + 1];
+    const isAdLabel = parent.type === 'heading' && child.type === 'text' && text === 'reklama'
+      && previous?.type === 'html' && /^<span\s+class=["']article-ad-label["']\s*>$/iu.test(previous.value)
+      && next?.type === 'html' && /^<\/span>$/iu.test(next.value);
 
     if (text === 'rychle shrnuti clanku:' || text === 'rychle shrnuti clanku') {
       skipSummaryList = true;
@@ -78,7 +85,7 @@ function cleanChildren(parent, frontmatter) {
     }
     if (child.type !== 'list') skipSummaryList = false;
 
-    if (isJunk(child, frontmatter)) continue;
+    if (!isAdLabel && isJunk(child, frontmatter)) continue;
 
     cleanChildren(child, frontmatter);
     if (Array.isArray(child.children) && child.children.length === 0) continue;
