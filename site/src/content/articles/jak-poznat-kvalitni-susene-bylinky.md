@@ -20,7 +20,7 @@ partnerProducts:
 
 Před Vánocemi často otevřeme kořenky, které jsme několik měsíců nepoužívali. Majoránka už nevoní jako v létě, mletá skořice zůstala v načatém sáčku a na dně sklenice s meduňkou se usadil jemný prach. Je načase všechno vyhodit, nebo některé zásoby ještě dobře poslouží? Rozhoduje nejen stáří, ale také to, co jsme vlastně koupili, jak jsme surovinu uchovávali a zda zůstala suchá.
 
-*Partnerská reklama: v článku doporučujeme konkrétní produkt BrainMarket. Nákup přes označené partnerské odkazy nám může přinést provizi. Úvodní obrázek je redakční ilustrace, nikoli fotografie testovaných vzorků.*
+*Úvodní obrázek je redakční ilustrace.*
 
 ## Než bylinku koupíte: zkontrolujte druh i část rostliny
 
@@ -56,7 +56,7 @@ Při přesypávání si na čistou, dokonale suchou nádobu napište jméno byli
 
 Větší balení není automaticky výhodnější. Pro domácnost, která danou přísadu používá jen občas, může menší balení snížit množství koření, které nakonec vyřadí kvůli ztrátě vůně. Srovnávejte cenu při stejné hmotnosti, ale zvažujte i spotřebu.
 
-## Jak vypadá konkrétní údaj na etiketě
+## <span class="article-ad-label">Reklama</span> Jak vypadá konkrétní údaj na etiketě
 
 V partnerské nabídce BrainMarket jsme vybrali **BrainMax Pure BIO kurkumu v prášku, 100 g**. Výrobce uvádí 100 % BIO kurkumy (Curcuma longa), takže je příkladem jednodruhového mletého koření, nikoliv hotového kari. Údaj o hmotnosti umožňuje srovnání s jiným balením. Deklarované složení není naším laboratorním rozborem a ekologická certifikace sama o sobě nenahrazuje kontrolu skladování.
 

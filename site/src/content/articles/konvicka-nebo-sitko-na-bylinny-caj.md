@@ -22,8 +22,6 @@ partnerProducts:
 
 Čajový dárek se vybírá snáz, když si představíte jeden obyčejný den obdarovaného. Vaří si ráno velký hrnek k práci, nebo večer připravuje konvičku pro dva? Má rád sypané směsi a jejich přípravu, nebo ocení hlavně rychlý úklid? Právě tyto drobnosti pomohou vybrat pomůcku, která bude mít v kuchyni své místo. Při adventním nakupování se proto vyplatí podívat na objem, rozměry sítka i způsob jeho čištění. Pěkný vzhled pak může praktický výběr příjemně doplnit.
 
-*Článek obsahuje partnerské nabídky Potten & Pannen. Při nákupu přes označené odkazy můžeme získat provizi.*
-
 ## Začněte oblíbeným hrnkem a způsobem přípravy
 
 Pro člověka, který si připravuje jednu porci, je užitečné vložné sítko do hrnku. Při společném podávání se zase uplatní konvička s vlastním filtrem. Před nákupem si zjistěte, jaké nádobí už obdarovaný používá. Oblíbený široký hrnek, úzký vysoký šálek a běžná konvička mají odlišné rozměry.
@@ -54,11 +52,11 @@ Před nákupem zjistěte, které části lze mýt v myčce a pro které výrobce
 
 Při běžném používání pomůže vyprázdnit použité lístky a vyčistit pomůcku podle návodu. Všímejte si, zda se dostanete ke dnu košíčku i do míst kolem držadel. Dobře přístupné části usnadní odstranění zbytků směsi. Po opláchnutí nechte jednotlivé díly vyschnout a uložte je tak, aby byly připravené na další použití.
 
-## Dvě možnosti od našeho partnera Potten & Pannen
+## <span class="article-ad-label">Reklama</span> Dvě možnosti od našeho partnera Potten & Pannen
 
 **Sítko Kusmi Tea T.TOTEM se sklopnými držadly** se hodí k přípravě v hrnku. Má jemně perforované nerezové tělo a víčko využitelné jako odkládací tácek. Výrobce uvádí průměr 7 cm, výšku 6,5 cm a celkovou šířku s rozloženými držadly 14,5 cm. Tyto rozměry můžete předem porovnat s domácím hrnkem. Výrobce dovoluje mytí v myčce.
 
-**Skleněná konvice Villeroy & Boch Artesano Hot & Cold Beverages o objemu 1 l** je druhou možností pro společné podávání. Vybraný model má jednostěnné provedení z borosilikátového skla a vyjímatelné nerezové sítko. Volba mezi konvičkou a vložným sítkem závisí na tom, jak obdarovaný čaj nejčastěji připravuje. Fotografie a odkazy na aktuální nabídky najdete v partnerském bloku pod článkem.
+**Skleněná konvice Villeroy & Boch Artesano Hot & Cold Beverages o objemu 1 l** je druhou možností pro společné podávání. Vybraný model má jednostěnné provedení z borosilikátového skla a vyjímatelné nerezové sítko. Volba mezi konvičkou a vložným sítkem závisí na tom, jak obdarovaný čaj nejčastěji připravuje.
 
 ## Dárek dokončete podle oblíbené chuti
 

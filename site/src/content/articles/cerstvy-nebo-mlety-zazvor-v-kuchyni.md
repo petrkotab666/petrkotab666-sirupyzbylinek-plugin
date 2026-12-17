@@ -18,7 +18,7 @@ partnerProducts:
 
 Při přípravě vánočního cukroví se někdy ukáže, že doma máme čerstvý zázvor, ale recept vyžaduje mletý. Jindy zbyde kousek oddenku po přípravě polévky. Je výhodnější zbytek uchovat, nebo mít ve spíži pouze kořenku? Odpověď závisí na tom, zda potřebujete kousky do pokrmu, rovnoměrné ochucení těsta, nebo sladkou ozdobu. Všechny tři podoby zázvoru mají v kuchyni své místo, ale nejsou vždy zaměnitelné.
 
-*Článek obsahuje partnerské doporučení BrainMarket. Při nákupu přes označené odkazy můžeme získat provizi. Úvodní obrázek je redakční ilustrace, nikoli fotografie testovaných výrobků.*
+*Úvodní obrázek je redakční ilustrace.*
 
 ## Co přesně kupujeme
 
@@ -57,6 +57,8 @@ Při známkách plísně, měknutí nebo neobvyklého zápachu zázvor nepouží
 ## Jak se rozhodnout před dalším nákupem
 
 Nejdříve se podívejte na tři jídla, která opravdu plánujete připravit. Jestliže pečete hlavně cukroví, je praktické mít potřebné koření ve formě uvedené v receptech. Pokud často vaříte polévky nebo zeleninu s čerstvými aromatickými surovinami, vyplatí se koupit menší oddenek a využít jej postupně. Kandovanou podobu vybírejte hlavně tehdy, když chcete sladký doplněk a nevadí vám cukr navíc.
+
+### <span class="article-ad-label">Reklama</span> Tip od BrainMarket
 
 Od našeho partnera **BrainMarket** jsme pro pečení vybrali jednodruhový **BrainMax Pure BIO zázvor, prášek, 100 g**. Výrobce uvádí jako jedinou složku zázvorový prášek v BIO kvalitě. Před nákupem můžete na produktové stránce zkontrolovat aktuální nabídku a údaje na etiketě.
 

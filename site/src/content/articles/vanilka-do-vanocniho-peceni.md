@@ -22,7 +22,7 @@ partnerProducts:
 
 V receptu stojí „vanilka“, ale ve spíži máte sáček cukru, lahvičku extraktu a jeden celý lusk. Který použít? Před vánočním pečením se vyplatí rozlišit, co jednotlivé výrobky do těsta přidávají. Vanilkový cukr zároveň sladí, extrakt přináší tekutinu a z lusku můžete využít semínka i voňavý obal. Volbu proto začněte u receptu a složení výrobku.
 
-*Partnerská reklama: v článku doporučujeme vanilku od BrainMarket. Při nákupu přes označené partnerské odkazy můžeme získat provizi. Úvodní obrázek je ilustrace vytvořená pomocí AI; produktové fotografie pocházejí od prodejce.*
+*Úvodní obrázek je ilustrace vytvořená pomocí AI; produktové fotografie pocházejí od prodejce.*
 
 ## Která forma se hodí k vašemu pečení
 
@@ -66,7 +66,7 @@ U názvů „vanilkový prášek“ a „mletá vanilka“ vždy čtěte složen
 
 Mletá vanilka se hodí do těst nebo kaší podle zvoleného receptu. Nemusíte z ní vyškrabávat semínka, ale stále potřebujete dodržet doporučené množství. Balení po použití zavřete a uschovejte podle etikety mimo přímé slunce a teplo od sporáku.
 
-## Doporučujeme od našich partnerů
+## <span class="article-ad-label">Reklama</span> Doporučujeme od našich partnerů
 
 Pro práci s celým luskem můžete zvolit **BrainMax Pure Bourbon vanilkový lusk BIO, 1 ks** od BrainMarket. Prodejce u něj uvádí původ na Madagaskaru. Je to možnost pro pečení a krémy, v nichž chcete použít semínka i samotný lusk.
 

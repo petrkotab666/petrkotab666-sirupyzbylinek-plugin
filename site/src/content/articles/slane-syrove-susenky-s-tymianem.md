@@ -18,7 +18,7 @@ partnerProducts:
 
 Na prosincovém stole mají své místo i malé slané dobroty. Sýrové sušenky s tymiánem můžete nabídnout k pomazánce, přidat vedle zeleniny nebo postavit doprostřed stolu při návštěvě. Jsou příjemným námětem pro adventní posezení i pro chvíli, kdy chystáte jednoduché domácí pohoštění.
 
-*Článek obsahuje partnerské doporučení obchodu Bylík. Při nákupu přes označené odkazy můžeme získat provizi. Úvodní obrázek je ilustrace vytvořená pomocí AI.*
+*Úvodní obrázek je ilustrace vytvořená pomocí AI.*
 
 ## Suroviny na přibližně 40 sušenek
 
@@ -46,7 +46,7 @@ Na prosincovém stole mají své místo i malé slané dobroty. Sýrové sušenk
 
 **Na delší sváteční stůl.** Rozdělte pohoštění do několika menších misek podél stolu, aby na ně hosté pohodlně dosáhli. Doprostřed můžete nechat místo na společnou konvici nebo džbán. Sušenky nabídněte jako drobné uvítání před jídlem nebo jako součást talíře s dalším oblíbeným občerstvením.
 
-## Tymián od našeho partnera
+## <span class="article-ad-label">Reklama</span> Tymián od našeho partnera
 
 Pokud doplňujete koření, u našeho partnera **Bylík** najdete **Tymián nať**. Prodejce u něj uvádí také kuchyňské použití. Na produktové stránce si můžete vybrat velikost balení a prohlédnout aktuální nabídku.
 

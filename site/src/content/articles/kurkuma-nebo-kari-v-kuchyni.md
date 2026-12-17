@@ -18,7 +18,7 @@ partnerProducts:
 
 Při přípravě zimní zeleninové polévky člověk někdy sáhne po kurkumě místo kari. Obě koření mohou mít podobnou žlutou barvu, ale chuť pokrmu bude jiná. Kurkuma je samostatná surovina, kari bývá směs několika koření a římský kmín není totéž co kmín, který používáme do českých brambor. Jak se v těchto názvech vyznat, ať nekupujeme zbytečně další kořenku?
 
-*Partnerská reklama: v článku najdete doporučení produktu BrainMarket. Při nákupu přes označené partnerské odkazy můžeme získat provizi. Úvodní obrázek je původní ilustrace redakce, nikoliv fotografie testovaných výrobků.*
+*Úvodní obrázek je původní ilustrace redakce.*
 
 ## Tři různé výrobky, tři odlišné role
 
@@ -60,6 +60,8 @@ Kurkuma má intenzivní přírodní barvivo. Chraňte před ním světlé textil
 ## Kterou surovinu pořídit
 
 Jestliže chcete upravovat chuť i barvu každého jídla zvlášť, dává smysl jednodruhová kurkuma. Pokud vaříte často podle receptů s kari, praktickou pomůckou může být hotová směs. Vždy vybírejte koření jako potravinu, nikoli koncentrované výtažky nebo kapsle. V tomto článku se věnujeme pouze vaření, nikoliv léčebným účinkům či dávkování doplňků stravy.
+
+### <span class="article-ad-label">Reklama</span> Tip od BrainMarket
 
 V partnerské nabídce BrainMarket jsme vybrali **BrainMax Pure BIO kurkumu v prášku, 100 g**. Podle deklarovaného složení jde o jedinou surovinu, takže ji můžete použít do pokrmů, které vyžadují přímo mletou kurkumu. Není to hotové kari. Aktuální nabídku, cenu a etiketu lze zkontrolovat v níže označené reklamě.
 

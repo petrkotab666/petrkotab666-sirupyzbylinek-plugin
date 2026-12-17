@@ -27,12 +27,11 @@ const groups = [
 const today = new Date().toISOString().slice(0,10);
 ---
 <section class="section-wrap partner-directory" aria-label="Partnerské obchody">
-  <div class="section-heading centered-heading"><span>Reklama · affiliate partneři</span><h2>Oblíbené partnerské obchody</h2><p>Vybírejte přímo u našich partnerů. Aktuální ceny a podmínky určuje prodejce.</p></div>
+  <div class="section-heading centered-heading"><span>Reklama</span><h2>Oblíbené partnerské obchody</h2><p>Vybírejte přímo u našich partnerů. Aktuální ceny a podmínky určuje prodejce.</p></div>
   {groups.map(group => <section><h3>{group.title}</h3><div class="partner-grid">{group.items.filter(item=>!item[3] || item[3]>=today).map(([name,description,id,expiry])=>
     <a class="partner-card" href={`https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=${id}`} target="_blank" rel="nofollow sponsored noopener noreferrer" data-expiry={expiry}>
       <strong>{name}</strong><span>{description}</span><b>Prohlédnout nabídku →</b>
     </a>)}</div></section>)}
-  <p class="ad-disclosure">Při nákupu přes partnerský odkaz můžeme získat provizi. Cena pro vás se tím nemění.</p>
 </section>
 <script is:inline>
 document.querySelectorAll('.partner-card[data-expiry]').forEach(card=>{if(card.dataset.expiry<new Date().toISOString().slice(0,10))card.remove();});
