@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840" role="img" aria-label="Ilustrační grafika pečených jablek s granolou a skořicí">
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f8efdc"/><stop offset="1" stop-color="#e0c49b"/></linearGradient>
+<radialGradient id="apple" cx=".28" cy=".2" r=".88"><stop stop-color="#f0bc65"/><stop offset=".38" stop-color="#c25c35"/><stop offset=".88" stop-color="#792c25"/><stop offset="1" stop-color="#5a281f"/></radialGradient>
+<linearGradient id="dish" x2="0" y2="1"><stop stop-color="#fcf8f0"/><stop offset="1" stop-color="#d8b991"/></linearGradient>
+<filter id="shadow" x="-35%" y="-35%" width="180%" height="180%"><feGaussianBlur stdDeviation="17"/></filter>
+</defs>
+<rect width="1600" height="840" fill="url(#bg)"/>
+<path d="M0 662H1600V840H0Z" fill="#b3835e" opacity=".27"/>
+<g opacity=".17" fill="#6a6d47"><path d="M1380 0L1480 200L1320 90L1480 135L1400 240L1510 145L1490 0Z"/><circle cx="1482" cy="72" r="13"/><circle cx="1524" cy="148" r="9"/></g>
+<ellipse cx="985" cy="725" rx="520" ry="55" fill="#6f3e2d" opacity=".26" filter="url(#shadow)"/>
+<path d="M470 440Q500 346 700 345H1300Q1450 345 1480 435L1440 673Q1425 765 1235 774H715Q543 770 514 675Z" fill="url(#dish)" stroke="#caac87" stroke-width="14"/>
+<ellipse cx="966" cy="464" rx="449" ry="85" fill="#a76b43" opacity=".28"/>
+<g><ellipse cx="803" cy="522" rx="174" ry="186" fill="url(#apple)"/><ellipse cx="1219" cy="518" rx="165" ry="178" fill="url(#apple)"/><ellipse cx="1020" cy="393" rx="164" ry="179" fill="url(#apple)"/></g>
+<g fill="#674122" stroke="#794525" stroke-width="7"><ellipse cx="796" cy="365" rx="116" ry="28"/><ellipse cx="1218" cy="373" rx="113" ry="26"/><ellipse cx="1018" cy="252" rx="111" ry="24"/></g>
+<g fill="#e1c383" stroke="#a16b36" stroke-width="4">
+<ellipse cx="763" cy="358" rx="24" ry="12"/><ellipse cx="795" cy="371" rx="23" ry="13"/><ellipse cx="836" cy="361" rx="28" ry="13"/>
+<ellipse cx="1176" cy="367" rx="28" ry="13"/><ellipse cx="1218" cy="373" rx="25" ry="13"/><ellipse cx="1266" cy="364" rx="25" ry="12"/>
+<ellipse cx="972" cy="252" rx="22" ry="13"/><ellipse cx="1019" cy="258" rx="28" ry="13"/><ellipse cx="1061" cy="248" rx="24" ry="12"/>
+</g>
+<g stroke="#c7732c" stroke-width="10" stroke-linecap="round"><path d="M776 333l65 12M1193 342l58 17M988 228l56 11M827 387l22-8M1219 393l20-8"/></g>
+<g stroke="#f6dcb1" stroke-width="15" opacity=".38" fill="none" stroke-linecap="round"><path d="M728 452q-20 66 8 111"/><path d="M1152 455q-30 65-10 110"/><path d="M951 315q-17 63 8 89"/></g>
+<circle cx="325" cy="590" r="112" fill="#e7a74e" stroke="#fff1d4" stroke-width="18"/>
+<circle cx="325" cy="590" r="81" fill="#f3c877"/><g stroke="#f9e6bb" stroke-width="7"><path d="M325 510v160M245 590h160M268 533l114 114M382 533L268 647"/></g>
+<path d="M110 735h290" stroke="#79502e" stroke-width="17" stroke-linecap="round"/><path d="M130 752h252" stroke="#c78d4b" stroke-width="8" stroke-linecap="round"/>
+<text x="78" y="130" font-family="Georgia,serif" font-size="70" font-weight="bold" fill="#563726">Pečená jablka</text>
+<text x="78" y="214" font-family="Georgia,serif" font-size="61" fill="#6a4930">se skořicí a granolou</text>
+<text x="80" y="283" font-family="Arial,sans-serif" font-size="30" fill="#7d5840">4 porce · 40 minut</text>
+<text x="80" y="796" font-family="Arial,sans-serif" font-size="31" font-weight="bold" fill="#66452d">SirupyZBylinek.cz</text>
+</svg>
