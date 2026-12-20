@@ -63,8 +63,7 @@
     "timing": "5 minut",
     "yield": "Přibližně 120 ml základní směsi",
     "storage": "Uchovávejte v uzavřené suché skleničce.",
-    "featured": true,
-    "prepMinutes": 5
+    "featured": true
   },
   {
     "slug": "okurkovy-dip-s-matou-a-cesnekem",
@@ -98,8 +97,7 @@
     "timing": "15 minut",
     "yield": "Přibližně 300 ml",
     "storage": "Do podávání držte v lednici. Po jídle vraťte zbytek do chladu do dvou hodin.",
-    "featured": true,
-    "prepMinutes": 15
+    "featured": true
   },
   {
     "slug": "koprova-zalivka-s-vejcem-a-jarni-cibulkou",
@@ -731,9 +729,7 @@
     ],
     "timing": "15 minut přípravy a asi 35 minut vaření",
     "yield": "4–6 porcí",
-    "storage": "Podávejte teplé.",
-    "prepMinutes": 15,
-    "cookMinutes": 35
+    "storage": "Podávejte teplé."
   },
   {
     "slug": "redkvickovy-salat-s-lichorerisnici-a-burratou",
@@ -769,9 +765,7 @@
     ],
     "timing": "10 minut práce a 15 minut pečení",
     "yield": "4 porce",
-    "storage": "Sestavte před podáváním.",
-    "prepMinutes": 10,
-    "cookMinutes": 15
+    "storage": "Sestavte před podáváním."
   },
   {
     "slug": "fenyklovy-venec-z-krekru-s-makem",

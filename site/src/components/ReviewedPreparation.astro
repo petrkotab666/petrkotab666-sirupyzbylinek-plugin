@@ -15,10 +15,18 @@ const category = preparationCategories[recipe.category];
 const image = `/obrazky/recepty/${recipe.slug}.svg`;
 const heroImage = `/obrazky/recepty-sceny/${recipe.slug}.svg`;
 const related = herbalPreparations.filter((item) => item.category === recipe.category && item.slug !== recipe.slug).slice(0, 3);
-const totalMinutes = recipe.prepMinutes != null && recipe.cookMinutes != null
-  ? recipe.prepMinutes + recipe.cookMinutes + (recipe.restMinutes || 0)
-  : recipe.prepMinutes != null && recipe.restMinutes != null
-    ? recipe.prepMinutes + recipe.restMinutes
+const verifiedPreparationTime = ({
+  'koprivova-polevka-s-medvedim-cesnekem': { prepMinutes: 15, cookMinutes: 35 },
+  'redkvickovy-salat-s-lichorerisnici-a-burratou': { prepMinutes: 10, cookMinutes: 15 },
+  'smes-susenych-bylinek-na-pecenou-zeleninu': { prepMinutes: 5 },
+  'okurkovy-dip-s-matou-a-cesnekem': { prepMinutes: 15 },
+} as Record<string, { prepMinutes?: number; cookMinutes?: number }>)[recipe.slug];
+const prepMinutes = recipe.prepMinutes ?? verifiedPreparationTime?.prepMinutes;
+const cookMinutes = recipe.cookMinutes ?? verifiedPreparationTime?.cookMinutes;
+const totalMinutes = prepMinutes != null && cookMinutes != null
+  ? prepMinutes + cookMinutes + (recipe.restMinutes || 0)
+  : prepMinutes != null && recipe.restMinutes != null
+    ? prepMinutes + recipe.restMinutes
     : undefined;
 const duration = (minutes?: number) => minutes ? `PT${minutes}M` : undefined;
 const canonical = preparationPath(recipe);
@@ -46,8 +54,8 @@ const schema = edible ? {
   description: recipe.description,
   image: [new URL(heroImage, Astro.site || Astro.url.origin).href],
   recipeCategory: category.title,
-  prepTime: duration(recipe.prepMinutes),
-  cookTime: recipe.prepMinutes != null ? duration(recipe.cookMinutes) : undefined,
+  prepTime: duration(prepMinutes),
+  cookTime: prepMinutes != null ? duration(cookMinutes) : undefined,
   totalTime: duration(totalMinutes),
   recipeYield: recipe.yield,
   recipeIngredient: recipe.ingredients,
@@ -96,7 +104,7 @@ const breadcrumb = {
         <h1>{recipe.title}</h1>
         <p>{recipe.description}</p><p><a href="/o-projektu/">Redakce Sirupy z bylinek</a> · {edible ? "Kuchyňský recept" : "Nepotravinářský návod"}</p>
         <dl class="recipe-facts">
-          {recipe.prepMinutes && <div><dt>Příprava</dt><dd>{recipe.prepMinutes} min</dd></div>}
+          {prepMinutes && <div><dt>Příprava</dt><dd>{prepMinutes} min</dd></div>}
           {recipe.timing && <div><dt>Čas</dt><dd>{recipe.timing}</dd></div>}
           {recipe.yield && <div><dt>Množství</dt><dd>{recipe.yield}</dd></div>}
         </dl>
