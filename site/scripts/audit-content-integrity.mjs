@@ -6,6 +6,39 @@ import * as cheerio from 'cheerio';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
 const errors = [];
+
+// One functional, labelled affiliate module is sufficient. Short articles and
+// reviewed recipes do not need an additional product feed or inline ads.
+function verifyAffiliateModules($, relativePath) {
+  const previousErrors = errors.length;
+  const blocks = $('.context-ads, .product-feed');
+  const selected = selectedPartnerFeed($);
+  if (selected.present && !selected.valid) errors.push(`${relativePath}: neplatné cílené partnerské nabídky`);
+  if (!blocks.length) errors.push(`${relativePath}: chybí označený funkční reklamní modul`);
+  blocks.each((_, element) => {
+    const block = $(element);
+    const links = block.find('a[href]');
+    const minimumLinks = block.hasClass('context-ads') ? 2 : 1;
+    const destinations = new Set(links.map((_, link) => ($(link).attr('href') || '').trim()).get());
+    const heading = block.find('.ad-heading').first();
+    const label = heading.children('span').first().text().trim() || heading.clone().children().remove().end().text().trim();
+    if (!/^reklama(?:\s|$)/iu.test(label)) errors.push(`${relativePath}: reklamní modul nemá viditelné označení Reklama`);
+    if (destinations.size < minimumLinks) errors.push(`${relativePath}: reklamní modul nemá alespoň ${minimumLinks} různé prokliky`);
+    links.each((_, anchor) => {
+      const link = $(anchor);
+      const href = (link.attr('href') || '').trim();
+      const rel = (link.attr('rel') || '').split(/\s+/u);
+      if (!rel.includes('sponsored') || !rel.includes('nofollow')) errors.push(`${relativePath}: reklamní proklik nemá rel="nofollow sponsored"`);
+      try {
+        const url = new URL(href);
+        if (url.protocol !== 'https:' || !url.hostname) throw new Error('Invalid affiliate URL');
+      } catch {
+        errors.push(`${relativePath}: nefunkční reklamní odkaz ${JSON.stringify(href)}`);
+      }
+    });
+  });
+  return blocks.length > 0 && errors.length === previousErrors;
+}
 const warnings = [];
 
 const BANNED_VISIBLE_PATTERNS = [
@@ -33,7 +66,7 @@ const BANNED_VISIBLE_PATTERNS = [
 ];
 
 const EXEMPT_PATHS = /(?:^|\/)(?:404|admin|kontakt|o-projektu|ochrana-osobnich-udaju|zasady-ochrany-osobnich-udaju|zasady-cookies|vylouceni-odpovednosti|obchodni-podminky)(?:\/|\.html|$)/iu;
-const MONETIZATION_SELECTOR = '.context-ads, .product-feed, [data-inline-article-ad], .article-inline-ad';
+const MONETIZATION_SELECTOR = '.context-ads, .product-feed, [data-inline-article-ad], .article-inline-ad, .google-ad, ins.adsbygoogle';
 
 async function walk(directory) {
   const result = [];
@@ -76,10 +109,6 @@ function targetFromUrl(value, route) {
   }
 }
 
-function hasRel(element, token) {
-  return (element.attr('rel') || '').split(/\s+/u).includes(token);
-}
-
 function isRedirectPage($) {
   return $('meta[http-equiv="refresh" i]').length > 0;
 }
@@ -88,7 +117,7 @@ function isSubstantivePage($, relativePath) {
   if (EXEMPT_PATHS.test(relativePath) || isRedirectPage($)) return false;
   const mainText = $('main').text().replace(/\s+/gu, ' ').trim();
   if (mainText.length < 180) return false;
-  return $('article.article-shell, main .section-wrap, main .heritage-hub-hero, main .visual-section-hero, main [data-game], main .game-launch-card').length > 0;
+  return $('article.article-shell, main [data-recipe-page], main .section-wrap, main .heritage-hub-hero, main .visual-section-hero, main [data-game], main .game-launch-card').length > 0;
 }
 
 function withoutMonetization(selection) {
@@ -179,27 +208,14 @@ for (const file of htmlFiles) {
   if (['archived','safety'].includes(editorialStatus || '') && !($('meta[name="robots"]').attr('content') || '').includes('noindex')) {
     errors.push(`${relativePath}: stažený článek nebo krátká bezpečnostní oprava musí mít noindex`);
   }
-  if (['archived','safety','legal'].includes(editorialStatus || '')) {
+  const noncommercial = ['archived','safety','legal'].includes(editorialStatus || '') || $('[data-archived-preparation]').length > 0 || /^(?:kontakt|o-projektu)\/index\.html$/u.test(relativePath);
+  if (noncommercial) {
     if ($(MONETIZATION_SELECTOR).length || $('main a[rel*="sponsored"]').length) errors.push(`${relativePath}: stažený, bezpečnostní nebo právní článek nesmí obsahovat reklamy`);
   }
   const reviewHub = ['empty','limited'].includes($('[data-hub-editorial-state]').attr('data-hub-editorial-state')||'');
   if (reviewHub && $(MONETIZATION_SELECTOR).length) errors.push(`${relativePath}: rozpracovaná rubrika obsahuje reklamu`);
-  if (isSubstantivePage($, relativePath) && !reviewHub && !['archived','safety','legal'].includes(editorialStatus || '')) {
-    const ads = $('.context-ads a[href]');
-    const products = $('.product-feed a[href]');
-    const selected = selectedPartnerFeed($);
-    if (selected.present && !selected.valid) errors.push(`${relativePath}: neplatné cílené partnerské nabídky`);
-    if (!selected.present && (!$('.context-ads').length || ads.length < 3)) errors.push(`${relativePath}: chybí plnohodnotný reklamní blok se třemi prokliky`);
-    if (!$('.product-feed').length || products.length < 1) errors.push(`${relativePath}: chybí produktový feed s proklikem`);
-    ads.each((_, element) => {
-      const link = $(element);
-      if (!hasRel(link, 'sponsored') || !hasRel(link, 'nofollow')) errors.push(`${relativePath}: reklamní proklik nemá rel="nofollow sponsored"`);
-    });
-    products.each((_, element) => {
-      const link = $(element);
-      if (!hasRel(link, 'sponsored') || !hasRel(link, 'nofollow')) errors.push(`${relativePath}: produktový proklik nemá rel="nofollow sponsored"`);
-    });
-    if (selected.valid || ($('.context-ads').length && $('.product-feed').length)) monetizedPages += 1;
+  if (isSubstantivePage($, relativePath) && !reviewHub && !noncommercial) {
+    if (verifyAffiliateModules($, relativePath)) monetizedPages += 1;
   }
 }
 

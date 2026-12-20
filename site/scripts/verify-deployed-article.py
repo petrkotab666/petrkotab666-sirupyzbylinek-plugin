@@ -5,6 +5,7 @@ from html import unescape
 from pathlib import Path
 import re
 import sys
+from urllib.parse import urlsplit
 
 BANNED_VISIBLE_PHRASES = (
     "Rychlé shrnutí článku",
@@ -84,6 +85,56 @@ def article_text_length(markup: str) -> int:
     return int(match.group(1)) if match else 0
 
 
+def verify_article_advertising(markup: str, label: str, errors: list[str]) -> None:
+    status = re.search(r"data-editorial-status=[\"']([^\"']+)[\"']", markup, re.I)
+    noncommercial = (status and status.group(1) in ("archived", "safety", "legal")) or class_token_count(markup, "critical-recipe-notice") > 0
+    ad_count = sum(class_token_count(markup, token) for token in ("context-ads", "product-feed", "article-inline-ad", "google-ad", "adsbygoogle"))
+    if noncommercial:
+        if ad_count or re.search(r"\brel=[\"'][^\"']*\bsponsored\b", markup, re.I):
+            errors.append(f"{label}: noncommercial content contains advertising")
+        return
+
+    modules = list(re.finditer(
+        r"<(?P<tag>aside|section)\b[^>]*\bclass=[\"'](?P<classes>[^\"']*(?:context-ads|product-feed)[^\"']*)[\"'][^>]*>(?P<body>[\s\S]*?)</(?P=tag)>",
+        markup,
+        re.I,
+    ))
+    if not modules:
+        errors.append(f"{label}: missing a labelled functional affiliate module")
+    for module in modules:
+        body = module.group("body")
+        heading = re.search(r"<div\b[^>]*\bclass=[\"'][^\"']*\bad-heading\b[^\"']*[\"'][^>]*>([\s\S]*?)</div>", body, re.I)
+        heading_markup = heading.group(1) if heading else ""
+        label_match = re.search(r"<span\b[^>]*>([\s\S]*?)</span>", heading_markup, re.I)
+        label_text = plain_text(label_match.group(1) if label_match else heading_markup)
+        if not re.match(r"reklama(?:\s|$)", label_text, re.I):
+            errors.append(f"{label}: affiliate module is not visibly labelled Reklama")
+        destinations: set[str] = set()
+        for attributes in re.findall(r"<a\b([^>]*)>", body, re.I):
+            href = re.search(r"\bhref=[\"']([^\"']*)[\"']", attributes, re.I)
+            rel = re.search(r"\brel=[\"']([^\"']*)[\"']", attributes, re.I)
+            destination = unescape(href.group(1)).strip() if href else ""
+            destinations.add(destination)
+            tokens = rel.group(1).split() if rel else []
+            if not {"nofollow", "sponsored"}.issubset(tokens):
+                errors.append(f"{label}: affiliate link is missing nofollow/sponsored")
+            try:
+                url = urlsplit(destination)
+                if url.scheme != "https" or not url.hostname:
+                    raise ValueError("Invalid affiliate URL")
+            except ValueError:
+                errors.append(f"{label}: invalid affiliate link {destination!r}")
+        minimum_links = 2 if "context-ads" in module.group("classes").split() else 1
+        if len(destinations) < minimum_links:
+            errors.append(f"{label}: affiliate module needs at least {minimum_links} distinct links")
+
+    # This is the site's placement budget, not an AdSense content threshold.
+    maximum_modules = 2 if article_text_length(markup) >= 6500 else 1
+    affiliate_count = len(modules) + class_token_count(markup, "article-inline-ad")
+    if affiliate_count > maximum_modules:
+        errors.append(f"{label}: {affiliate_count} affiliate modules exceed the {maximum_modules}-module placement budget")
+
+
 def main() -> int:
     if len(sys.argv) != 7:
         print(
@@ -131,18 +182,10 @@ def main() -> int:
         errors.append(f"wrong article kicker: {kicker!r}")
     if "/obrazky/clanky/nejcastejsi-chyby-pri-pestovani-bylinek.svg" not in hero_src:
         errors.append(f"wrong unique hero image: {hero_src!r}")
-    if class_token_count(article, "context-ads") < 1:
-        errors.append("cultivation article is missing contextual advertising")
-    if class_token_count(article, "product-feed") < 1:
-        errors.append("cultivation article is missing the product feed")
+    verify_article_advertising(article, "cultivation article", errors)
 
     text_length = article_text_length(article)
-    has_critical_notice = class_token_count(article, "critical-recipe-notice") > 0
     inline_count = class_token_count(article, "article-inline-ad")
-    if text_length >= 3500 and not has_critical_notice and inline_count < 1:
-        errors.append(
-            f"cultivation article has {text_length} text characters but no in-content advertising module"
-        )
 
     require(
         home,
@@ -202,10 +245,7 @@ def main() -> int:
     require(clean_article, "Jak uchovat čerstvé bylinky během horkého léta", "rewritten article title", errors)
     require(clean_article, "Bazalku nedávejte do příliš chladné lednice", "specific basil section", errors)
     require(clean_article, "Kdy je lepší bylinky zmrazit", "specific freezing section", errors)
-    if class_token_count(clean_article, "context-ads") < 1:
-        errors.append("rewritten article is missing contextual advertising")
-    if class_token_count(clean_article, "product-feed") < 1:
-        errors.append("rewritten article is missing product feed")
+    verify_article_advertising(clean_article, "rewritten article", errors)
 
     clean_without_ads = remove_ad_modules(clean_article)
     if "ehub.cz/system/scripts/click.php" in clean_without_ads:

@@ -7,6 +7,39 @@ import { inspectNavigation } from './navigation-readiness.mjs';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
 const errors = [];
+
+// One functional, labelled affiliate module is sufficient. Short articles and
+// reviewed recipes do not need an additional product feed or inline ads.
+function verifyAffiliateModules($, relativePath) {
+  const previousErrors = errors.length;
+  const blocks = $('.context-ads, .product-feed');
+  const selected = selectedPartnerFeed($);
+  if (selected.present && !selected.valid) errors.push(`${relativePath}: neplatné cílené partnerské nabídky`);
+  if (!blocks.length) errors.push(`${relativePath}: chybí označený funkční reklamní modul`);
+  blocks.each((_, element) => {
+    const block = $(element);
+    const links = block.find('a[href]');
+    const minimumLinks = block.hasClass('context-ads') ? 2 : 1;
+    const destinations = new Set(links.map((_, link) => ($(link).attr('href') || '').trim()).get());
+    const heading = block.find('.ad-heading').first();
+    const label = heading.children('span').first().text().trim() || heading.clone().children().remove().end().text().trim();
+    if (!/^reklama(?:\s|$)/iu.test(label)) errors.push(`${relativePath}: reklamní modul nemá viditelné označení Reklama`);
+    if (destinations.size < minimumLinks) errors.push(`${relativePath}: reklamní modul nemá alespoň ${minimumLinks} různé prokliky`);
+    links.each((_, anchor) => {
+      const link = $(anchor);
+      const href = (link.attr('href') || '').trim();
+      const rel = (link.attr('rel') || '').split(/\s+/u);
+      if (!rel.includes('sponsored') || !rel.includes('nofollow')) errors.push(`${relativePath}: reklamní proklik nemá rel="nofollow sponsored"`);
+      try {
+        const url = new URL(href);
+        if (url.protocol !== 'https:' || !url.hostname) throw new Error('Invalid affiliate URL');
+      } catch {
+        errors.push(`${relativePath}: nefunkční reklamní odkaz ${JSON.stringify(href)}`);
+      }
+    });
+  });
+  return blocks.length > 0 && errors.length === previousErrors;
+}
 const navigation = await inspectNavigation(DIST);
 errors.push(...navigation.errors);
 const stats = {
@@ -134,25 +167,28 @@ for (const file of allFiles.filter((target) => target.endsWith('.html'))) {
   const relative = path.relative(DIST, file).replaceAll(path.sep, '/');
   const $ = cheerio.load(html);
   const article = $('.article-shell').first();
-  const monetizable = $('.context-ads').length > 0 || $('.product-feed').length > 0;
-  if (!monetizable) continue;
   stats.articlePages += 1;
+  const editorialStatus = article.attr('data-editorial-status') || '';
+  const noncommercial = ['archived', 'safety', 'legal'].includes(editorialStatus)
+    || /(?:^|\/)(?:kontakt|o-projektu|ochrana-osobnich-udaju|zasady-ochrany-osobnich-udaju|zasady-cookies|zasady-pouzivani-souboru-cookies|vylouceni-odpovednosti|obchodni-podminky)(?:\/|$)/u.test(relative);
+  if (noncommercial) {
+    if ($('.context-ads, .product-feed, .article-inline-ad, [data-inline-article-ad], .google-ad, ins.adsbygoogle, main a[rel~="sponsored"]').length) errors.push(`${relative}: stažený, bezpečnostní nebo právní článek nesmí obsahovat reklamy`);
+  } else {
+    verifyAffiliateModules($, relative);
+  }
   const selected = selectedPartnerFeed($);
-  if (selected.present && !selected.valid) errors.push(`${relative}: neplatné cílené partnerské nabídky`);
-  if (!selected.present && $('.context-ads').length < 1) errors.push(`${relative}: chybí tematický reklamní blok pod úvodem`);
-  if ($('.product-feed').length < 1) errors.push(`${relative}: chybí produktový feed na konci článku`);
   const critical = $('.critical-recipe-notice').length > 0;
   if (critical) stats.criticalSafetyPages += 1;
   const length = Number(article.attr('data-article-text-length') || 0);
   const inlineAds = $('.article-inline-ad').length;
   stats.inlineAdModules += inlineAds;
-  if (!critical && !selected.present && length >= 3500) {
-    stats.longArticles += 1;
-    if (inlineAds < 1) errors.push(`${relative}: článek střední nebo větší délky nemá další reklamu v obsahu`);
-  }
-  if (!critical && !selected.present && length >= 6500) {
-    stats.veryLongArticles += 1;
-    if (inlineAds < 2) errors.push(`${relative}: velmi dlouhý článek nemá druhý reklamní modul`);
+  if (!noncommercial && !critical && !selected.present) {
+    if (length >= 3500) stats.longArticles += 1;
+    if (length >= 6500) stats.veryLongArticles += 1;
+    // This is the site's placement budget, not an AdSense content threshold.
+    const affiliateModules = $('.context-ads, .product-feed, .article-inline-ad, [data-inline-article-ad]').length;
+    const maximumModules = length >= 6500 ? 2 : 1;
+    if (affiliateModules > maximumModules) errors.push(`${relative}: článek má ${affiliateModules} affiliate modulů, povoleno je ${maximumModules} podle délky textu`);
   }
   const hero = $('.hero-image').first().attr('src');
   const bodyImages = $('.article-content img').map((_, element) => $(element).attr('src')).get().filter(Boolean);
@@ -171,7 +207,7 @@ for (const file of allFiles.filter((target) => target.endsWith('.html'))) {
   }
 }
 
-console.log(`Restoration audit: health cards=${healthCards}, recipe cards=${recipeCards}, tincture cards=${tinctureCards.length}, articles=${stats.articlePages}, critical safety pages=${stats.criticalSafetyPages}, articles with extra ads=${stats.longArticles}, very long=${stats.veryLongArticles}, inline ads=${stats.inlineAdModules}, duplicate heroes=${stats.duplicateHeroImages}, repeated body images=${stats.repeatedBodyImages}.`);
+console.log(`Restoration audit: health cards=${healthCards}, recipe cards=${recipeCards}, tincture cards=${tinctureCards.length}, articles=${stats.articlePages}, critical safety pages=${stats.criticalSafetyPages}, long articles=${stats.longArticles}, very long=${stats.veryLongArticles}, inline ads=${stats.inlineAdModules}, duplicate heroes=${stats.duplicateHeroImages}, repeated body images=${stats.repeatedBodyImages}.`);
 if (errors.length) {
   console.error('Restoration audit failed:');
   errors.slice(0, 160).forEach((error) => console.error(`- ${error}`));

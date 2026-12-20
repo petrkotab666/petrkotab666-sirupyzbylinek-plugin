@@ -1,6 +1,6 @@
 sirupyzbylinek deployment
-version: 2026-12-12-editorial-audit
-commit-purpose: osm dolozenych nizkohodnotnych textu v archivu, bezpecnostni opravy noindex, poctive popisy a klidne male rozcestniky
+version: 2026-12-20-adsense-readiness
+commit-purpose: primy kontakt, uzitecne rozcestniky, primerena tematicka reklama a konzistentni metadata receptu
 expected-co-sbirat-page: /domu/co-sbirat/
 expected-co-sbirat-card-count: 4
 expected-co-sbirat-clean-artwork: /media/generated/co-sbirat/zacatecnici.svg
@@ -20,7 +20,9 @@ expected-editorial-integrity-audit: enabled
 expected-raw-affiliate-links-in-article-content: 0
 expected-broken-local-images: 0
 expected-missing-context-ads-on-content-pages: 0
-expected-missing-product-feeds-on-content-pages: 0
+expected-affiliate-module-on-monetizable-pages: at-least-one
+expected-reviewed-recipe-ad-modules: 1
+expected-contact-page: /kontakt/
 expected-game-count: 3
 expected-deal-card-count: 12
 expected-herb-master-engine: arcade-canvas-600x500

@@ -17,6 +17,37 @@ const { category } = Astro.props;
 const meta = preparationCategories[category];
 const recipes = preparationsByCategory(category);
 const image = categoryImage(category);
+const categoryGuides: Partial<Record<PreparationCategory, { heading: string; text: string }>> = {
+  caje: {
+    heading: 'Máta, nebo citronová vůně aloisie?',
+    text: 'Pro jednodruhový nápoj vyberte čerstvou mátu. Druhý návod kombinuje mátu s aloisií citronovou a počítá se dvěma porcemi. Před přípravou porovnejte množství vody a bylin i uvedenou dobu louhování; všechny suroviny a kroky najdete po otevření receptu.',
+  },
+  koupele: {
+    heading: 'Přečtěte si postup před napuštěním vany',
+    text: 'Zveřejněný návod vede k ovesné koupeli pro dospělého. Vysvětluje, jak připravit jemný prášek z vloček a ověřit jeho rozptýlení ve vodě. Součástí jsou také upozornění na alergii, podráždění pokožky a kluzké dno vany.',
+  },
+  masti: {
+    heading: 'Začněte balzámem na rty',
+    text: 'Návod používá slunečnicový olej, kakaové máslo a včelí vosk. Před přípravou zkontrolujte všechny suroviny a připravte si obal na hotový balzám. V receptu najdete přesná množství, postup zpracování i pokyny pro jeho uchování a použití.',
+  },
+  oleje: {
+    heading: 'Bazalka pro dnešní vaření i do mrazáku',
+    text: 'Dostupný postup pracuje s čerstvou bazalkou rozmixovanou v oleji. Vyberte si, zda směs rovnou použijete v jídle, nebo ji rozdělíte na porce k zamrazení. Návod uvádí konkrétní možnosti podávání i podmínky uchování.',
+  },
+  octy: {
+    heading: 'Vyberte podle podoby estragonu',
+    text: 'Jeden návod používá čerstvé snítky, druhý sušenou estragonovou nať. Porovnejte suroviny, množství octa a dobu přípravy u zvolené varianty. Hotový ochucený ocet je určený do kuchyně, například do salátové zálivky.',
+  },
+  koreni: {
+    heading: 'Směs pro pečenou zeleninu',
+    text: 'Základ tvoří sušená bazalka, oregano a petržel, doplněné rozmarýnem a tymiánem. Otevřete návod a porovnejte složení se svými zásobami. Vedle poměru bylin v něm najdete konkrétní použití směsi při vaření.',
+  },
+  dzemy: {
+    heading: 'Jahody, bazalka a jablko v malé dávce',
+    text: 'U zveřejněného jahodového džemu se na výsledné hustotě podílí i strouhané jablko. Před přípravou si projděte množství ovoce a cukru i okamžik přidání bazalky. Hotový výrobek patří do lednice; podmínky uchování jsou uvedené přímo v návodu.',
+  },
+};
+const guide = recipes.length ? categoryGuides[category] : undefined;
 // Use the same small-directory treatment as HeritageHubLayout.
 const hubState = recipes.length === 0 ? 'empty' : recipes.length < 3 ? 'limited' : 'active';
 const schema = {
@@ -55,6 +86,8 @@ const schema = {
     <img src={image} alt={`Tematická ilustrace pro kategorii ${meta.title}`} width="1200" height="675" loading="eager" fetchpriority="high" />
   </section>
 
+  {guide && <section class="category-guide" aria-labelledby="category-guide-heading"><h2 id="category-guide-heading">{guide.heading}</h2><p>{guide.text}</p></section>}
+
   <section class="category-recipe-section">
     {recipes.length ? <h2>Postupy krok za krokem</h2> : <div><h2>Návody procházejí kontrolou</h2><p>Pro tuto kategorii zatím nemáme recepturu, u které jsme ověřili postup i použití hotového výrobku.</p><a href="/bylinne-pripravky/">Procházet dostupné návody</a></div>}
     <div class="preparation-grid">{recipes.map((recipe) => <PreparationCard recipe={recipe} />)}</div>
@@ -73,6 +106,9 @@ const schema = {
   .preparation-category-hero span{align-self:center;margin-top:1.2rem;padding:.55rem .9rem;border-radius:999px;background:#fff;color:#517046;font-weight:850}
   .preparation-category-hero img{display:block;width:100%;height:100%;min-height:420px;object-fit:cover;object-position:center}
   .category-recipe-section{width:min(1180px,calc(100% - 2rem));margin:3rem auto}
+  .category-guide{width:min(860px,calc(100% - 2rem));margin:2.5rem auto;color:#5c695e;line-height:1.75}
+  .category-guide h2{margin:0 0 .65rem;color:#174c2b;font-size:clamp(1.45rem,3vw,2rem);line-height:1.2}
+  .category-guide p{margin:0}
   .preparation-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
   @media(max-width:900px){.preparation-category-hero{grid-template-columns:1fr}.preparation-category-hero img{order:-1;min-height:300px}.preparation-grid{grid-template-columns:1fr 1fr}}
   @media(max-width:620px){.preparation-category-hero,.category-recipe-section{width:min(100% - 1rem,1180px)}.preparation-grid{grid-template-columns:1fr}}

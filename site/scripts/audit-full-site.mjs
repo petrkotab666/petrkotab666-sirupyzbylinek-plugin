@@ -1,3 +1,4 @@
+import { selectedPartnerFeed } from './check-selected-partner-feed.mjs';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -6,6 +7,39 @@ import * as cheerio from 'cheerio';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
 const errors = [];
+
+// One functional, labelled affiliate module is sufficient. Short articles and
+// reviewed recipes do not need an additional product feed or inline ads.
+function verifyAffiliateModules($, relativePath) {
+  const previousErrors = errors.length;
+  const blocks = $('.context-ads, .product-feed');
+  const selected = selectedPartnerFeed($);
+  if (selected.present && !selected.valid) errors.push(`${relativePath}: neplatné cílené partnerské nabídky`);
+  if (!blocks.length) errors.push(`${relativePath}: chybí označený funkční reklamní modul`);
+  blocks.each((_, element) => {
+    const block = $(element);
+    const links = block.find('a[href]');
+    const minimumLinks = block.hasClass('context-ads') ? 2 : 1;
+    const destinations = new Set(links.map((_, link) => ($(link).attr('href') || '').trim()).get());
+    const heading = block.find('.ad-heading').first();
+    const label = heading.children('span').first().text().trim() || heading.clone().children().remove().end().text().trim();
+    if (!/^reklama(?:\s|$)/iu.test(label)) errors.push(`${relativePath}: reklamní modul nemá viditelné označení Reklama`);
+    if (destinations.size < minimumLinks) errors.push(`${relativePath}: reklamní modul nemá alespoň ${minimumLinks} různé prokliky`);
+    links.each((_, anchor) => {
+      const link = $(anchor);
+      const href = (link.attr('href') || '').trim();
+      const rel = (link.attr('rel') || '').split(/\s+/u);
+      if (!rel.includes('sponsored') || !rel.includes('nofollow')) errors.push(`${relativePath}: reklamní proklik nemá rel="nofollow sponsored"`);
+      try {
+        const url = new URL(href);
+        if (url.protocol !== 'https:' || !url.hostname) throw new Error('Invalid affiliate URL');
+      } catch {
+        errors.push(`${relativePath}: nefunkční reklamní odkaz ${JSON.stringify(href)}`);
+      }
+    });
+  });
+  return blocks.length > 0 && errors.length === previousErrors;
+}
 const warnings = [];
 const stats = {
   htmlPages: 0,
@@ -183,9 +217,14 @@ for (const [route, page] of pages) {
     if (!$('.ingredient-list li').length) errors.push(`${page.relative}: recept nemá suroviny`);
     if (!$('.method-list li').length) errors.push(`${page.relative}: recept nemá kroky postupu`);
     if ($('.recipe-safety').length && !$('.recipe-safety li').length) errors.push(`${page.relative}: prázdné bezpečnostní upozornění`);
-    if (!$('.context-ads').length || !$('.product-feed').length) errors.push(`${page.relative}: recept nemá reklamu i produktový feed`);
+    verifyAffiliateModules($, page.relative);
+    if ($('.context-ads, .product-feed, .article-inline-ad, [data-inline-article-ad]').length > 1) errors.push(`${page.relative}: ověřený recept má více než jeden affiliate modul`);
   }
 
+  const editorialStatus = $('[data-editorial-status]').first().attr('data-editorial-status') || '';
+  if (['archived', 'safety', 'legal'].includes(editorialStatus) || $('[data-archived-preparation]').length || /^(?:kontakt|o-projektu)\/index\.html$/u.test(page.relative)) {
+    if ($('.context-ads, .product-feed, .article-inline-ad, [data-inline-article-ad], .google-ad, ins.adsbygoogle, main a[rel~="sponsored"]').length) errors.push(`${page.relative}: stažený, bezpečnostní nebo právní obsah nesmí obsahovat reklamy`);
+  }
   if ($('[data-archived-preparation]').length) {
     if (!$('meta[name=robots]').attr('content')?.includes('noindex') || $('.ingredient-list,.method-list,.context-ads,.product-feed,[data-recipe-page]').length || /"@type"\s*:\s*"(?:Recipe|HowTo)"/u.test(page.html)) errors.push(`${page.relative}: stažený postup nebo reklama pronikly do veřejného archivu.`);
   }

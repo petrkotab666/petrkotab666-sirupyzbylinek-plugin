@@ -65,11 +65,12 @@ const selected = hasPartnerProducts ? partnerProducts.slice(0, limit) : (topic =
     return { product, score };
   })
   .sort((a, b) => b.score - a.score || a.product.title.localeCompare(b.product.title, 'cs'))
-  .filter((item, index, all) => item.score > 0 || all.every((candidate) => candidate.score === 0))
+  .filter((item) => item.score > 0)
   .slice(0, limit)
   .map((item) => item.product);
+const hasOffers = selected.length > 0 || (!hasPartnerProducts && (topic === 'zvirata' || relatedPartners.length > 0));
 ---
-<section class="product-feed" data-partner-selection={hasPartnerProducts ? "explicit" : undefined} aria-label="Doporučené partnerské produkty a obchody">
+{hasOffers && <section class="product-feed" data-partner-selection={hasPartnerProducts ? "explicit" : undefined} aria-label="Doporučené partnerské produkty a obchody">
   <div class="ad-heading">
     <span>Reklama</span>
     <strong>{hasPartnerProducts ? 'Doporučujeme od našich partnerů' : heading}</strong>
@@ -107,12 +108,8 @@ const selected = hasPartnerProducts ? partnerProducts.slice(0, limit) : (topic =
         </article>
       ))}
     </div>
-  ) : (
-    <a class="feed-fallback-banner" href="https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=04244f53" target="_blank" rel="nofollow sponsored noopener noreferrer">
-      <img src="https://doc.ehub.cz/b/f709cff7/04244f53.png" alt="BrainMarket.cz – nabídka produktů BrainMax" width="970" height="310" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/media/generated/prirodni-lekarna/byliny-6083d43d.webp'" />
-    </a>
-  )}
-</section>
+  ) : null}
+</section>}
 <style>
   .product-feed-grid--selected {
     grid-template-columns: repeat(2, minmax(0, 1fr));

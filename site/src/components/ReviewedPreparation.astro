@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ContextAds from './ContextAds.astro';
-import ProductFeed from './ProductFeed.astro';
 import PreparationCard from './PreparationCard.astro';
 import {
   herbalPreparations,
@@ -19,22 +18,52 @@ const related = herbalPreparations.filter((item) => item.category === recipe.cat
 const totalMinutes = recipe.prepMinutes && recipe.prepMinutes + (recipe.restMinutes || 0);
 const duration = (minutes?: number) => minutes ? `PT${minutes}M` : undefined;
 const canonical = preparationPath(recipe);
+const canonicalUrl = new URL(canonical, Astro.site || Astro.url.origin).href;
+const author = {
+  '@type': 'Organization',
+  name: 'Redakce Sirupy z bylinek',
+  url: new URL('/o-projektu/', Astro.site || Astro.url.origin).href,
+};
+const steps = recipe.steps.map((text, index) => ({
+  '@type': 'HowToStep',
+  position: index + 1,
+  text,
+  url: `${canonicalUrl}#krok-${index + 1}`,
+}));
 const edible = recipe.edible;
 const schema = edible ? {
   '@context': 'https://schema.org',
   '@type': 'Recipe',
+  '@id': `${canonicalUrl}#recept`,
+  url: canonicalUrl,
+  mainEntityOfPage: canonicalUrl,
+  inLanguage: 'cs-CZ',
   name: recipe.title,
   description: recipe.description,
-  image: [new URL(image, Astro.site || Astro.url.origin).href],
+  image: [new URL(heroImage, Astro.site || Astro.url.origin).href],
   recipeCategory: category.title,
   prepTime: duration(recipe.prepMinutes),
   totalTime: recipe.timing ? undefined : duration(totalMinutes),
   recipeYield: recipe.yield,
   recipeIngredient: recipe.ingredients,
-  recipeInstructions: recipe.steps.map((step, index) => ({ '@type': 'HowToStep', position: index + 1, text: step })),
+  recipeInstructions: steps,
   keywords: recipe.tags.join(', '),
-  author: { '@type': 'Organization', name: 'Sirupy z bylinek' },
-} : { '@context':'https://schema.org','@type':'HowTo',name:recipe.title,description:recipe.description,image:new URL(heroImage,Astro.site||Astro.url.origin).href,totalTime:recipe.timing ? undefined : duration(totalMinutes),supply:recipe.ingredients.map(name=>({'@type':'HowToSupply',name})),step:recipe.steps.map((text,index)=>({'@type':'HowToStep',position:index+1,text})) };
+  author,
+} : {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  '@id': `${canonicalUrl}#navod`,
+  url: canonicalUrl,
+  mainEntityOfPage: canonicalUrl,
+  inLanguage: 'cs-CZ',
+  name: recipe.title,
+  description: recipe.description,
+  image: new URL(heroImage, Astro.site || Astro.url.origin).href,
+  totalTime: recipe.timing ? undefined : duration(totalMinutes),
+  supply: recipe.ingredients.map((name) => ({ '@type': 'HowToSupply', name })),
+  step: steps,
+  author,
+};
 const breadcrumb = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -80,7 +109,7 @@ const breadcrumb = {
       <section class="recipe-panel recipe-panel--steps" aria-labelledby="steps-title">
         <span>Krok za krokem</span>
         <h2 id="steps-title">Postup</h2>
-        <ol class="method-list">{recipe.steps.map((step) => <li><span>{step}</span></li>)}</ol>
+        <ol class="method-list">{recipe.steps.map((step, index) => <li id={`krok-${index + 1}`}><span>{step}</span></li>)}</ol>
       </section>
     </div>
 
@@ -94,8 +123,7 @@ const breadcrumb = {
     </section>
 
     <p><a href="/recepty-podle-bylinek/">Další výrobky podle konkrétní bylinky →</a></p>
-    <ContextAds topic={edible ? "recepty" : recipe.category === "domacnost" ? "bylinky" : "krasa"} heading={`Pomůcky a suroviny: ${category.shortTitle}`} />
-    <ProductFeed topic={edible ? "recepty" : recipe.category === "domacnost" ? "bylinky" : "krasa"} limit={2} heading="Nabídky našich partnerů" />
+    <ContextAds topic={edible ? "recepty" : recipe.category === "domacnost" ? "bylinky" : "krasa"} limit={2} heading={`Pomůcky a suroviny: ${category.shortTitle}`} />
 
     {related.length > 0 && (
       <section class="related-preparations">
@@ -127,6 +155,7 @@ const breadcrumb = {
   .ingredient-list li::before{content:'✓';position:absolute;left:.85rem;color:#408148;font-weight:900}
   .method-list{display:grid;gap:1rem;counter-reset:step;margin:0;padding:0;list-style:none}
   .method-list li{counter-increment:step;display:grid;grid-template-columns:44px 1fr;gap:.9rem;align-items:start}
+  .method-list li[id]{scroll-margin-top:6rem}
   .method-list li::before{content:counter(step);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#174c2b;color:#fff;font-weight:900}
   .method-list span{padding-top:.55rem;color:#4f5e50;line-height:1.65}
   .recipe-use{margin:0 0 1.5rem}

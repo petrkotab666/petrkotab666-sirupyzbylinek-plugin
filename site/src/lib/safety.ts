@@ -1,4 +1,4 @@
-import type { ArticleEntry } from './articles';
+import { topicKey, type ArticleEntry } from './articles';
 
 interface SafetyRule {
   pattern: RegExp;
@@ -89,6 +89,11 @@ function normalize(value = '') {
 }
 
 export function articleSafetyWarnings(entry: ArticleEntry) {
+  if (topicKey(entry) === 'zvirata') {
+    return [
+      'Lidské bylinné přípravky nepodávejte zvířatům bez doporučení veterináře. Při podezření na požití nebezpečné látky kontaktujte veterináře.',
+    ];
+  }
   const haystack = normalize(`${entry.data.title} ${entry.data.path} ${(entry.body || '').slice(0, 3500)}`);
   const result = new Set<string>();
   for (const rule of rules) {

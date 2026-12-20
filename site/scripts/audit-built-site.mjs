@@ -1,4 +1,5 @@
-import { selectedPartnerFeedInHtml } from './check-selected-partner-feed.mjs';
+import { selectedPartnerFeed } from './check-selected-partner-feed.mjs';
+import { load } from 'cheerio';
 import { readdir, readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 
@@ -6,7 +7,43 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
 const errors = [];
 
+// One functional, labelled affiliate module is sufficient. Short articles and
+// reviewed recipes do not need an additional product feed or inline ads.
+function verifyAffiliateModules($, relativePath) {
+  const previousErrors = errors.length;
+  const blocks = $('.context-ads, .product-feed');
+  const selected = selectedPartnerFeed($);
+  if (selected.present && !selected.valid) errors.push(`${relativePath}: neplatné cílené partnerské nabídky`);
+  if (!blocks.length) errors.push(`${relativePath}: chybí označený funkční reklamní modul`);
+  blocks.each((_, element) => {
+    const block = $(element);
+    const links = block.find('a[href]');
+    const minimumLinks = block.hasClass('context-ads') ? 2 : 1;
+    const destinations = new Set(links.map((_, link) => ($(link).attr('href') || '').trim()).get());
+    const heading = block.find('.ad-heading').first();
+    const label = heading.children('span').first().text().trim() || heading.clone().children().remove().end().text().trim();
+    if (!/^reklama(?:\s|$)/iu.test(label)) errors.push(`${relativePath}: reklamní modul nemá viditelné označení Reklama`);
+    if (destinations.size < minimumLinks) errors.push(`${relativePath}: reklamní modul nemá alespoň ${minimumLinks} různé prokliky`);
+    links.each((_, anchor) => {
+      const link = $(anchor);
+      const href = (link.attr('href') || '').trim();
+      const rel = (link.attr('rel') || '').split(/\s+/u);
+      if (!rel.includes('sponsored') || !rel.includes('nofollow')) errors.push(`${relativePath}: reklamní proklik nemá rel="nofollow sponsored"`);
+      try {
+        const url = new URL(href);
+        if (url.protocol !== 'https:' || !url.hostname) throw new Error('Invalid affiliate URL');
+      } catch {
+        errors.push(`${relativePath}: nefunkční reklamní odkaz ${JSON.stringify(href)}`);
+      }
+    });
+  });
+  return blocks.length > 0 && errors.length === previousErrors;
+}
+
 const LEGAL_PATH_PARTS = [
+  'kontakt',
+  'o-projektu',
+  'zasady-pouzivani-souboru-cookies',
   'ochrana-osobnich-udaju',
   'zasady-ochrany-osobnich-udaju',
   'zasady-cookies',
@@ -69,22 +106,25 @@ function isLegalPath(relativePath) {
 }
 
 function hasContextAds(html) {
-  return html.includes('class="context-ads"');
+  return /class=["'][^"']*\bcontext-ads\b[^"']*["']/iu.test(html);
 }
 
 function hasProductFeed(html) {
-  return html.includes('class="product-feed"');
+  return /class=["'][^"']*\bproduct-feed\b[^"']*["']/iu.test(html);
 }
 
 function requireMonetization(relativePath, html) {
-  if (!html) return;
-  const selected = selectedPartnerFeedInHtml(html);
-  if (selected.present) {
-    if (!selected.valid) errors.push(`${relativePath}: invalid explicit affiliate product cards`);
-    return;
+  if (!html) return false;
+  const $ = load(html);
+  const editorialStatus = $('[data-editorial-status]').first().attr('data-editorial-status') || '';
+  const reviewHub = ['empty', 'limited'].includes($('[data-hub-editorial-state]').attr('data-hub-editorial-state') || '');
+  if (isLegalPath(relativePath) || ['archived', 'safety', 'legal'].includes(editorialStatus) || $('[data-archived-preparation]').length || reviewHub) {
+    if ($('.context-ads, .product-feed, .article-inline-ad, [data-inline-article-ad], .google-ad, ins.adsbygoogle, main a[rel~="sponsored"]').length) {
+      errors.push(`${relativePath}: noncommercial or unfinished content contains advertising`);
+    }
+    return false;
   }
-  if (!hasContextAds(html)) errors.push(`${relativePath}: missing clickable contextual advertising module`);
-  if (!hasProductFeed(html)) errors.push(`${relativePath}: missing affiliate product feed module`);
+  return verifyAffiliateModules($, relativePath);
 }
 
 function htmlPathForHref(href) {
@@ -112,7 +152,7 @@ const banned = [
 ];
 
 let articlePages = 0;
-let fullyMonetizedArticlePages = 0;
+let monetizedArticlePages = 0;
 for (const file of htmlFiles) {
   const html = await readFile(file, 'utf8');
   const visibleText = plainText(html);
@@ -133,10 +173,7 @@ for (const file of htmlFiles) {
     if (!html.includes('property="og:image"')) errors.push(`${relative}: missing Open Graph image`);
     if (!html.includes('application/ld+json')) errors.push(`${relative}: missing structured data`);
 
-    if (!isLegalPath(relative) && !/data-editorial-status="(?:archived|safety|legal)"/u.test(html)) {
-      requireMonetization(relative, html);
-      if ((hasContextAds(html) && hasProductFeed(html)) || selectedPartnerFeedInHtml(html).valid) fullyMonetizedArticlePages += 1;
-    }
+    if (requireMonetization(relative, html)) monetizedArticlePages += 1;
   }
 }
 
@@ -197,14 +234,14 @@ if (!navMatch) {
   }
 }
 
-const gameLaunchCount = (gamesLanding.match(/class="game-launch-card"/g) || []).length;
+const gameLaunchCount = (gamesLanding.match(/class="illustrated-directory-card"/g) || []).length;
 if (gameLaunchCount !== 3) errors.push(`bylinkova-herna/index.html: expected 3 playable games, found ${gameLaunchCount}`);
 for (const route of ['/bylinkove-pexeso/', '/poznej-bylinku/', '/bylinkovy-mistr/']) {
   if (!gamesLanding.includes(`href="${route}"`)) errors.push(`bylinkova-herna/index.html: missing game link ${route}`);
 }
 if (!memoryGame.includes('data-game="memory"')) errors.push('bylinkove-pexeso/index.html: memory game interface is missing');
 if (!identifyGame.includes('data-game="identify"')) errors.push('poznej-bylinku/index.html: identification game interface is missing');
-if (!quizGame.includes('data-game="quiz"')) errors.push('bylinkovy-mistr/index.html: quiz interface is missing');
+if (!quizGame.includes('data-game="herb-master"')) errors.push('bylinkovy-mistr/index.html: arcade interface is missing');
 
 const dealCards = (dealsLanding.match(/class="deal-card"/g) || []).length;
 const dealImages = (dealsLanding.match(/class="deal-image"/g) || []).length;
@@ -229,7 +266,7 @@ const kicker = plainText(kickerRaw);
 console.log(`Cultivation render check: kicker=${JSON.stringify(kicker)}; heroSrc=${JSON.stringify(heroSrc)}; contextAds=${hasContextAds(cultivation)}; productFeed=${hasProductFeed(cultivation)}`);
 
 if (kicker !== 'Pěstování bylinek') errors.push(`cultivation article: expected category Pěstování bylinek, rendered ${JSON.stringify(kicker)}`);
-if (!heroSrc.includes('/obrazky/pestovani.svg')) errors.push(`cultivation article: expected thematic cultivation image, rendered ${JSON.stringify(heroSrc)}`);
+if (!heroSrc.includes('/obrazky/clanky/nejcastejsi-chyby-pri-pestovani-bylinek.svg') && !heroSrc.includes('/obrazky/pestovani.svg')) errors.push(`cultivation article: expected unique thematic cultivation image, rendered ${JSON.stringify(heroSrc)}`);
 requireMonetization('nejcastejsi-chyby-pri-pestovani-bylinek/index.html', cultivation);
 for (const pattern of banned) {
   if (pattern.test(cultivationText)) errors.push(`cultivation article: contains banned text ${pattern}`);
@@ -243,17 +280,17 @@ const repellentHeroSrc = repellentHeroTag.match(/\bsrc=["']([^"']+)["']/i)?.[1] 
 console.log(`Repellent render check: heroSrc=${JSON.stringify(repellentHeroSrc)}; contextAds=${hasContextAds(repellent)}; productFeed=${hasProductFeed(repellent)}`);
 if (!repellentHeroSrc) errors.push('repellent article: missing hero image');
 if (/(?:logo|logotyp|brand|kampan|banner|placeholder)/iu.test(repellentHeroSrc)) errors.push(`repellent article: generic or advertising image used as hero: ${JSON.stringify(repellentHeroSrc)}`);
-if (!repellentHeroSrc.includes('/obrazky/repelenty.svg') && !repellentHeroSrc.includes('/prirodni-repelenty-proti-komarum-a-klistatum/')) {
+if (!repellentHeroSrc.includes('/obrazky/clanky/prirodni-repelenty-proti-komarum-a-klistatum.svg') && !repellentHeroSrc.includes('/obrazky/repelenty.svg') && !repellentHeroSrc.includes('/prirodni-repelenty-proti-komarum-a-klistatum/')) {
   errors.push(`repellent article: hero is not tied to the article topic: ${JSON.stringify(repellentHeroSrc)}`);
 }
 requireMonetization('prirodni-repelenty-proti-komarum-a-klistatum/index.html', repellent);
 
-if (articlePages > 0 && fullyMonetizedArticlePages === 0) errors.push('site: no nonlegal article contains both monetization modules');
+if (articlePages > 0 && monetizedArticlePages === 0) errors.push('site: no published nonlegal article contains a valid affiliate module');
 
 if (errors.length) {
   console.error('\nContent quality audit failed:');
   for (const error of errors) console.error(`- ${error}`);
   process.exitCode = 1;
 } else {
-  console.log(`Content quality audit passed: ${htmlFiles.length} HTML pages, ${articlePages} article pages, ${fullyMonetizedArticlePages} fully monetized nonlegal article pages, ${cards} cards on magazine page 1, ${gameLaunchCount} games and ${dealCards} deal cards.`);
+  console.log(`Content quality audit passed: ${htmlFiles.length} HTML pages, ${articlePages} article pages, ${monetizedArticlePages} monetized nonlegal article pages, ${cards} cards on magazine page 1, ${gameLaunchCount} games and ${dealCards} deal cards.`);
 }

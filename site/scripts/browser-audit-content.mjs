@@ -267,20 +267,40 @@ async function checkRestoredGrid(name, route, selector, expectedCount, expectedR
 await checkRestoredGrid('Zarovnání Přírodní lékárny', '/domu/prirodni-lekarna/', '.restored-directory--health .illustrated-directory-card', 3, [3]);
 await checkRestoredGrid('Zarovnání receptových kategorií', '/osvedcene-recepty/', '.restored-directory--recipes .illustrated-directory-card', 8, [4, 4]);
 
-await interaction('Monetizace dlouhého článku', '/nejcastejsi-chyby-pri-pestovani-bylinek/', async (page) => {
-  const result = await page.evaluate(() => ({
-    textLength: Number(document.querySelector('.article-shell')?.dataset.articleTextLength || 0),
-    critical: document.querySelectorAll('.critical-recipe-notice').length,
-    inlineInsideContent: document.querySelectorAll('.article-content .article-inline-ad').length,
-    contextAds: document.querySelectorAll('.context-ads').length,
-    productFeeds: document.querySelectorAll('.product-feed').length,
-  }));
-  if (result.contextAds < 1 || result.productFeeds < 1) throw new Error(`neúplná monetizace: ${JSON.stringify(result)}`);
-  if (result.textLength >= 3500 && result.critical === 0 && result.inlineInsideContent < 1) {
-    throw new Error(`dlouhý článek nemá vloženou reklamu: ${JSON.stringify(result)}`);
-  }
-  if (result.textLength < 3500 && result.inlineInsideContent > 0) {
-    throw new Error(`krátký článek obsahuje nadbytečnou vloženou reklamu: ${JSON.stringify(result)}`);
+await interaction('Označená reklama podle délky článku', '/nejcastejsi-chyby-pri-pestovani-bylinek/', async (page) => {
+  const result = await page.evaluate(() => {
+    const blocks = [...document.querySelectorAll('.context-ads, .product-feed')];
+    const invalidModules = blocks.flatMap((block, index) => {
+      const heading = block.querySelector('.ad-heading');
+      const label = heading?.querySelector('span')?.textContent?.trim()
+        || [...(heading?.childNodes || [])].filter((node) => node.nodeType === Node.TEXT_NODE).map((node) => node.textContent).join(' ').trim();
+      const links = [...block.querySelectorAll('a[href]')];
+      const destinations = new Set(links.map((link) => (link.getAttribute('href') || '').trim()));
+      const minimumLinks = block.classList.contains('context-ads') ? 2 : 1;
+      const validLinks = links.every((link) => {
+        try {
+          const url = new URL(link.getAttribute('href') || '');
+          return url.protocol === 'https:' && Boolean(url.hostname)
+            && link.relList.contains('sponsored') && link.relList.contains('nofollow');
+        } catch { return false; }
+      });
+      return /^reklama(?:\s|$)/iu.test(label) && destinations.size >= minimumLinks && validLinks ? [] : [index + 1];
+    });
+    return {
+      textLength: Number(document.querySelector('.article-shell')?.dataset.articleTextLength || 0),
+      status: document.querySelector('.article-shell')?.dataset.editorialStatus || 'published',
+      affiliateModules: document.querySelectorAll('.context-ads, .product-feed, .article-inline-ad, [data-inline-article-ad]').length,
+      googleAds: document.querySelectorAll('.google-ad, ins.adsbygoogle').length,
+      qualifiedModules: blocks.length,
+      invalidModules,
+    };
+  });
+  if (['archived', 'safety', 'legal'].includes(result.status)) {
+    if (result.affiliateModules || result.googleAds) throw new Error(`reklama na nekomerčním článku: ${JSON.stringify(result)}`);
+  } else {
+    if (!result.qualifiedModules || result.invalidModules.length) throw new Error(`neplatná nebo chybějící reklama: ${JSON.stringify(result)}`);
+    const maximumModules = result.textLength >= 6500 ? 2 : 1;
+    if (result.affiliateModules > maximumModules) throw new Error(`nadbytečné reklamní moduly: ${JSON.stringify(result)}`);
   }
 }, { width: 1280, height: 1000 });
 

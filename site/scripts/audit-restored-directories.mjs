@@ -1,3 +1,4 @@
+import { selectedPartnerFeed } from './check-selected-partner-feed.mjs';
 import { readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { load } from 'cheerio';
@@ -5,6 +6,39 @@ import { load } from 'cheerio';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
 const errors = [];
+
+// One functional, labelled affiliate module is sufficient. Short articles and
+// reviewed recipes do not need an additional product feed or inline ads.
+function verifyAffiliateModules($, relativePath) {
+  const previousErrors = errors.length;
+  const blocks = $('.context-ads, .product-feed');
+  const selected = selectedPartnerFeed($);
+  if (selected.present && !selected.valid) errors.push(`${relativePath}: neplatné cílené partnerské nabídky`);
+  if (!blocks.length) errors.push(`${relativePath}: chybí označený funkční reklamní modul`);
+  blocks.each((_, element) => {
+    const block = $(element);
+    const links = block.find('a[href]');
+    const minimumLinks = block.hasClass('context-ads') ? 2 : 1;
+    const destinations = new Set(links.map((_, link) => ($(link).attr('href') || '').trim()).get());
+    const heading = block.find('.ad-heading').first();
+    const label = heading.children('span').first().text().trim() || heading.clone().children().remove().end().text().trim();
+    if (!/^reklama(?:\s|$)/iu.test(label)) errors.push(`${relativePath}: reklamní modul nemá viditelné označení Reklama`);
+    if (destinations.size < minimumLinks) errors.push(`${relativePath}: reklamní modul nemá alespoň ${minimumLinks} různé prokliky`);
+    links.each((_, anchor) => {
+      const link = $(anchor);
+      const href = (link.attr('href') || '').trim();
+      const rel = (link.attr('rel') || '').split(/\s+/u);
+      if (!rel.includes('sponsored') || !rel.includes('nofollow')) errors.push(`${relativePath}: reklamní proklik nemá rel="nofollow sponsored"`);
+      try {
+        const url = new URL(href);
+        if (url.protocol !== 'https:' || !url.hostname) throw new Error('Invalid affiliate URL');
+      } catch {
+        errors.push(`${relativePath}: nefunkční reklamní odkaz ${JSON.stringify(href)}`);
+      }
+    });
+  });
+  return blocks.length > 0 && errors.length === previousErrors;
+}
 const warnings = [];
 
 const restoredHubs = {
@@ -137,7 +171,7 @@ for (const relative of [
   restoredHubs[relative] = { minCards: 1 };
 }
 
-const legalParts = ['ochrana-osobnich-udaju', 'zasady-cookies', 'vylouceni-odpovednosti', 'obchodni-podminky'];
+const legalParts = ['kontakt', 'o-projektu', 'zasady-pouzivani-souboru-cookies', 'ochrana-osobnich-udaju', 'zasady-cookies', 'vylouceni-odpovednosti', 'obchodni-podminky'];
 
 async function walk(directory) {
   const files = [];
@@ -216,8 +250,12 @@ for (const [relative, requirement] of Object.entries(restoredHubs)) {
     if (!$(`a[href="${href}"]`).length) errors.push(`${relative}: chybí povinný proklik ${href}`);
   }
 
-  if (!$('.context-ads').length) errors.push(`${relative}: obnovený rozcestník nemá reklamní blok`);
-  if (!$('.product-feed').length) errors.push(`${relative}: obnovený rozcestník nemá produktový feed`);
+  const reviewLimited = ['empty', 'limited'].includes($('[data-hub-editorial-state]').attr('data-hub-editorial-state') || '');
+  if (reviewLimited) {
+    if ($('.context-ads,.product-feed,.article-inline-ad,[data-inline-article-ad],.google-ad,ins.adsbygoogle,main a[rel~="sponsored"]').length) errors.push(`${relative}: rozpracovaná rubrika obsahuje reklamu`);
+  } else {
+    verifyAffiliateModules($, relative);
+  }
 }
 
 const home = await requiredHtml('index.html');
@@ -253,15 +291,11 @@ for (const file of htmlFiles) {
     }
   });
 
-  if (isLegal) continue;
-  const adBlocks = $('.article-shell .context-ads');
-  const adLinks = $('.article-shell .context-ads a[rel*="sponsored"]');
-  const productFeeds = $('.article-shell .product-feed');
-
-  if (adBlocks.length < 1) errors.push(`${relative}: chybí tematický reklamní blok`);
-  if (adLinks.length < 3) errors.push(`${relative}: v tematické reklamě jsou jen ${adLinks.length} prokliky, požadovány jsou nejméně 3`);
-  if (productFeeds.length < 1) errors.push(`${relative}: chybí produktový feed`);
-  if (adBlocks.length >= 1 && adLinks.length >= 3 && productFeeds.length >= 1) monetizedArticles += 1;
+  if (isLegal || ['archived','safety','legal'].includes($('.article-shell').attr('data-editorial-status') || '')) {
+    if ($('.context-ads,.product-feed,.article-inline-ad,[data-inline-article-ad],.google-ad,ins.adsbygoogle,main a[rel~="sponsored"]').length) errors.push(`${relative}: stažený, bezpečnostní nebo právní článek nesmí obsahovat reklamy`);
+    continue;
+  }
+  if (verifyAffiliateModules($, relative)) monetizedArticles += 1;
 }
 
 const report = {

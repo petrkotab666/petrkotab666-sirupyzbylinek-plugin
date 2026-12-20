@@ -7,6 +7,7 @@ interface Props {
   topic?: string;
   heading?: string;
   placement?: 'primary' | 'secondary';
+  limit?: number;
 }
 
 const {
@@ -14,6 +15,7 @@ const {
   topic: topicOverride,
   heading = 'Co se může hodit k tomuto tématu',
   placement = 'primary',
+  limit = 3,
 } = Astro.props;
 const topic = topicOverride || (entry ? topicKey(entry) : 'bylinky');
 
@@ -126,14 +128,14 @@ const secondaryByTopic: Record<string, CampaignKey[]> = {
 const selectedKeys = placement === 'secondary'
   ? (secondaryByTopic[topic] || secondaryByTopic.bylinky)
   : (primaryByTopic[topic] || primaryByTopic.bylinky);
-const selected = selectedKeys.map((key) => campaigns[key]);
+const selected = selectedKeys.slice(0, Math.max(1, Math.min(3, limit))).map((key) => campaigns[key]);
 ---
 <aside class:list={['context-ads', `context-ads--${placement}`]} data-ad-placement={placement} aria-label="Tematické komerční nabídky">
   <div class="ad-heading">
     <span>Reklama</span>
     <strong>{heading}</strong>
   </div>
-  <div class="context-ad-grid">
+  <div class:list={['context-ad-grid', { 'context-ad-grid--pair': selected.length === 2 }]}>
     {selected.map((campaign) => (
       <a class="context-ad-card" href={campaign.href} target="_blank" rel="nofollow sponsored noopener noreferrer">
         <span class="context-ad-icon" aria-hidden="true">{campaign.icon}</span>
@@ -143,3 +145,8 @@ const selected = selectedKeys.map((key) => campaigns[key]);
     ))}
   </div>
 </aside>
+<style>
+  @media (min-width: 901px) {
+    .context-ad-grid--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>
