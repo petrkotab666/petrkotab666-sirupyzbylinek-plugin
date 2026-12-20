@@ -15,7 +15,11 @@ const category = preparationCategories[recipe.category];
 const image = `/obrazky/recepty/${recipe.slug}.svg`;
 const heroImage = `/obrazky/recepty-sceny/${recipe.slug}.svg`;
 const related = herbalPreparations.filter((item) => item.category === recipe.category && item.slug !== recipe.slug).slice(0, 3);
-const totalMinutes = recipe.prepMinutes && recipe.prepMinutes + (recipe.restMinutes || 0);
+const totalMinutes = recipe.prepMinutes != null && recipe.cookMinutes != null
+  ? recipe.prepMinutes + recipe.cookMinutes + (recipe.restMinutes || 0)
+  : recipe.prepMinutes != null && recipe.restMinutes != null
+    ? recipe.prepMinutes + recipe.restMinutes
+    : undefined;
 const duration = (minutes?: number) => minutes ? `PT${minutes}M` : undefined;
 const canonical = preparationPath(recipe);
 const canonicalUrl = new URL(canonical, Astro.site || Astro.url.origin).href;
@@ -43,7 +47,8 @@ const schema = edible ? {
   image: [new URL(heroImage, Astro.site || Astro.url.origin).href],
   recipeCategory: category.title,
   prepTime: duration(recipe.prepMinutes),
-  totalTime: recipe.timing ? undefined : duration(totalMinutes),
+  cookTime: recipe.prepMinutes != null ? duration(recipe.cookMinutes) : undefined,
+  totalTime: duration(totalMinutes),
   recipeYield: recipe.yield,
   recipeIngredient: recipe.ingredients,
   recipeInstructions: steps,
@@ -59,7 +64,7 @@ const schema = edible ? {
   name: recipe.title,
   description: recipe.description,
   image: new URL(heroImage, Astro.site || Astro.url.origin).href,
-  totalTime: recipe.timing ? undefined : duration(totalMinutes),
+  totalTime: duration(totalMinutes),
   supply: recipe.ingredients.map((name) => ({ '@type': 'HowToSupply', name })),
   step: steps,
   author,

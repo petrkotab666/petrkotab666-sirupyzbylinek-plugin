@@ -11,6 +11,7 @@ export interface HerbalPreparation {
   ingredients: string[];
   steps: string[];
   prepMinutes?: number;
+  cookMinutes?: number;
   timing?: string;
   use?: string[];
   edible?: boolean;
