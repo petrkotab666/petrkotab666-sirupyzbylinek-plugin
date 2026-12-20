@@ -60,6 +60,8 @@ export default defineConfig({
         if (preparation && !approvedPreparationSlugs.has(preparation[1])) return false;
         // An empty recipe category is not useful as a search landing page.
         if (path === '/bylinne-obklady-a-kloktadla/') return false;
+        // The products-only affiliate catalogue stays reachable, but is not a search landing page.
+        if (path === '/aktualni-slevy-a-vyhodne-nabidky-pro-bylinkare/') return false;
         return true;
       },
     }),

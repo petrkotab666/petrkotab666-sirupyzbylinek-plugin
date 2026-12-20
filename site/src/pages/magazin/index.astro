@@ -3,7 +3,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import Pagination from '../../components/Pagination.astro';
 import ContextAds from '../../components/ContextAds.astro';
-import ProductFeed from '../../components/ProductFeed.astro';
 import { getPublishedArticles } from '../../lib/articles';
 
 const PAGE_SIZE = 12;
@@ -54,5 +53,4 @@ const itemListSchema = {
   </section>
 
   <ContextAds topic="bylinky" heading="Doporučené nabídky pro čtenáře magazínu" />
-  <ProductFeed topic="bylinky" heading="Produkty související s bylinkami a domácí výrobou" />
 </BaseLayout>
