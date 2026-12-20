@@ -55,7 +55,7 @@ export default defineConfig({
     sitemap({
       filter: (url) => {
         const path = new URL(url).pathname;
-        if (excluded.has(path)) return false;
+        if (excluded.has(path) || path === '/hledat/' || path === '/404/') return false;
         const preparation = path.match(/^\/bylinne-pripravky\/([^/]+)\/$/);
         if (preparation && !approvedPreparationSlugs.has(preparation[1])) return false;
         // An empty recipe category is not useful as a search landing page.
