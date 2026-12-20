@@ -1,20 +1,19 @@
 {
   "schema": 1,
-  "version": "20261220-nk-chomutovska-1811",
-  "files": [
+  "version": "20261220-nk-chomutovska-rss1812",
+  "files": [],
+  "patches": [
     {
-      "path": "clanky/chomutovska-stacily-tri-kroky-ctvrta-adventni-nedele-20-prosince-2026.html",
-      "sha256": "b307bb5e977de2ef865baf0b6bf577b43a4a80bf6306320701ea93d0742f6ccd"
+      "path": "rss.xml",
+      "old": "    <item>\n      <title>Auto u Kryštofových Hamrů",
+      "new": "    <item>\n      <title>Stačily tři kroky. V Chomutovské ležely pytle před popelnicemi, vzadu přitom bylo volno</title>\n      <description>Čtyři dny před Štědrým dnem jsme se vrátili do Chomutovské ulice v Kadani. Co se u popelnic změnilo a co na sídlišti zůstalo už od druhé adventní neděle?</description>\n      <link>https://nasekadan.cz/clanky/chomutovska-stacily-tri-kroky-ctvrta-adventni-nedele-20-prosince-2026.html</link>\n      <guid isPermaLink=\"true\">https://nasekadan.cz/clanky/chomutovska-stacily-tri-kroky-ctvrta-adventni-nedele-20-prosince-2026.html</guid>\n      <pubDate>Sun, 20 Dec 2026 18:11:00 +0100</pubDate>\n      <category>KADAŇ</category>\n      <category>VIDEOREPORTÁŽ</category>\n      <szn:image><szn:url>https://nasekadan.cz/social/chomutovska-stacily-tri-kroky-ctvrta-adventni-nedele-20-prosince-2026-1200x630.jpg</szn:url></szn:image>\n    </item>\n    <item>\n      <title>Auto u Kryštofových Hamrů",
+      "count": 1
     },
     {
-      "path": "images/chomutovska-podlaha-20261220.jpg",
-      "sha256": "d4501735314ca4cac0bfd9586427a9f0bef2f9df62ed0638653ac5f8e15ba8ca"
-    },
-    {
-      "path": "social/chomutovska-stacily-tri-kroky-ctvrta-adventni-nedele-20-prosince-2026-1200x630.jpg",
-      "sha256": "5c2b0d0ac0e5fd74598cb855d08069c990d0f2fd92a2fb08fb1966fd3181aac7"
+      "path": "news-sitemap.xml",
+      "old": "  <url>\n    <loc>https://nasekadan.cz/clanky/auto-havarovalo-pres-strechu-",
+      "new": "  <url>\n    <loc>https://nasekadan.cz/clanky/chomutovska-stacily-tri-kroky-ctvrta-adventni-nedele-20-prosince-2026.html</loc>\n    <news:news>\n      <news:publication><news:name>Naše Kadaň</news:name><news:language>cs</news:language></news:publication>\n      <news:publication_date>2026-12-20T18:11:00+01:00</news:publication_date>\n      <news:title>Stačily tři kroky. V Chomutovské ležely pytle před popelnicemi, vzadu přitom bylo volno</news:title>\n    </news:news>\n  </url>\n  <url>\n    <loc>https://nasekadan.cz/clanky/auto-havarovalo-pres-strechu-",
+      "count": 1
     }
-  ],
-  "patches": [],
-  "deletes": []
+  ]
 }
