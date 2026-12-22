@@ -1,4 +1,8 @@
 import rss from '@astrojs/rss';
+import { herbalPreparations, preparationPath } from '../data/herbal-preparations';
+
+// Only recipes with a documented publication date enter RSS.
+const preparationDates = { 'domaci-kari-smes-z-osmi-druhu-koreni': '2026-12-22T07:20:00Z' };
 import { cleanDescription, getPublishedArticles } from '../lib/articles';
 
 export async function GET(context) {
@@ -7,11 +11,16 @@ export async function GET(context) {
     title: 'Sirupy z bylinek',
     description: 'Recepty, sběr, pěstování a bezpečné používání bylinek.',
     site: context.site,
-    items: articles.map((entry) => ({
+    items: [...articles.map((entry) => ({
       title: entry.data.title,
       description: cleanDescription(entry.data.description, entry.body),
       pubDate: entry.data.date,
       link: entry.data.path,
-    })),
+    })), ...herbalPreparations.filter(recipe => preparationDates[recipe.slug]).map(recipe => ({
+      title: recipe.title,
+      description: recipe.description,
+      pubDate: new Date(preparationDates[recipe.slug]),
+      link: preparationPath(recipe),
+    }))].sort((a,b) => new Date(b.pubDate).getTime() - new Date(a.pubDate).getTime()),
   });
 }

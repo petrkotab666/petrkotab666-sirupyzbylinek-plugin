@@ -3,13 +3,13 @@ import { load } from 'cheerio';
 // Explicitly selected, labelled product cards replace the automatic contextual
 // block and inline ads. Validate all three clickable surfaces, not just CSS.
 export function selectedPartnerFeed($) {
-  const block = $('.article-shell .product-feed[data-partner-selection="explicit"]');
+  const block = $('.article-shell .product-feed[data-partner-selection="explicit"], [data-recipe-page] .product-feed[data-partner-selection="explicit"]');
   if (!block.length) return { present:false, valid:false };
   const cards = block.find('.product-feed-grid--selected .product-card');
   let valid = block.length === 1 && cards.length >= 1
     && /reklama/iu.test(block.find('.ad-heading').text())
     && $('.article-shell .article-ad-label').toArray().every((label) => $(label).text().trim() === 'Reklama')
-    && $('.article-shell .context-ads,.article-shell .article-inline-ad').length === 0;
+    && $('.article-shell .context-ads,.article-shell .article-inline-ad,[data-recipe-page] .context-ads,[data-recipe-page] .article-inline-ad').length === 0;
   cards.each((_, el) => {
     const card = $(el);
     const links = card.find('a[href]');

@@ -1325,5 +1325,48 @@
     "safety": [],
     "yield": "přibližně 180 ml směsi nebo více podle seschnutí bylin",
     "storage": "Suchou sůl uchovejte v čisté, suché a dobře uzavřené sklenici."
+  },
+  {
+    "slug": "domaci-kari-smes-z-osmi-druhu-koreni",
+    "title": "Domácí kari směs z osmi druhů koření",
+    "category": "koreni",
+    "description": "Voňavá žlutá směs bez přidané soli, v níž převažuje římský kmín a koriandr. Využijete ji při přípravě rýže, dýňových polévek a zeleninových jídel. Všechny přísady jsou již mleté, proto není třeba mlýnek ani pražení.",
+    "ingredients": [
+      "30 g mletého římského kmínu (Cuminum cyminum)",
+      "30 g mletého koriandru (plodů)",
+      "10 g mleté kurkumy (oddenku)",
+      "5 g mletého chilli",
+      "5 g mletých hořčičných semen",
+      "5 g mletého zázvoru",
+      "5 g mletého pepře",
+      "3 g mletého hřebíčku"
+    ],
+    "steps": [
+      "Připravte čistou, dokonale suchou misku, lžíci, váhu a nádobu s těsnícím víčkem. Jednotlivé druhy potravinářského koření odvažujte zvlášť, zejména malé množství hřebíčku.",
+      "V misce promíchejte všech osm přísad, až nebudou vidět oddělené vrstvy světlejšího a tmavšího prášku. Směs přesypte do uzavíratelné nádoby a označte názvem, datem smíchání a upozorněním na hořčici."
+    ],
+    "use": [
+      "Kari využijte do dýňové polévky s batáty. Koření přidávejte do připraveného zeleninového základu, promíchejte, aby pokrylo kousky zeleniny, a pokračujte podle receptu na polévku. V rýžovém jídle s mletým masem a zelím se přidává již k cibuli, česneku a masu, před přidáním vývaru a rýže.",
+      "Toto není samotná kurkuma ani směs s přidanou solí. V pokrmu se tedy kromě žluté barvy projeví i vůně římského kmínu, koriandru a hřebíčku. Chilli a pepř přidávají ostrost. Pokud recept na jídlo počítá s jinou směsí kari, řiďte se jeho postupem a množství upravujte podle chuti; intenzita různých směsí nemusí být stejná. Sůl případně přidejte samostatně podle receptu.",
+      "Tip: použijte mletý římský kmín, nikoli běžný kmín do brambor. Koření nabírejte suchou lžičkou mimo páru z hrnce. Na etiketě jednotlivých přísad zkontrolujte složení a možné stopy alergenů, zvláště pokud směs připravujete jako domácí dárek."
+    ],
+    "edible": true,
+    "tags": [
+      "kurkuma",
+      "koriandr",
+      "římský kmín",
+      "zázvor",
+      "hořčice",
+      "chilli",
+      "pepř",
+      "hřebíček"
+    ],
+    "safety": [
+      "Obsahuje hořčici, která patří mezi alergeny. Pro osobu s alergií na hořčici tuto směs nepoužívejte.",
+      "Při míchání nevdechujte jemný prach z chilli a pepře; po práci si umyjte ruce."
+    ],
+    "timing": "Bez vaření; odvážení a promíchání.",
+    "yield": "Přibližně 93 g (součet hmotností surovin).",
+    "storage": "Uchovávejte v uzavřené nádobě v suchu, mimo přímé světlo, teplo a páru. Přesná trvanlivost této domácí směsi není stanovena."
   }
 ]

@@ -16,6 +16,7 @@ interface Product {
 
 interface Props {
   entry?: ArticleEntry;
+  productsOverride?: Product[];
   topic?: string;
   heading?: string;
   limit?: number;
@@ -23,13 +24,14 @@ interface Props {
 
 const {
   entry,
+  productsOverride,
   topic: topicOverride,
   heading = 'Doporučené produkty související s tématem',
   limit = 4,
 } = Astro.props;
 const topic = topicOverride || (entry ? topicKey(entry) : 'bylinky');
 const products = productsJson as Product[];
-const partnerProducts: Product[] = entry?.data.partnerProducts || [];
+const partnerProducts: Product[] = productsOverride ?? entry?.data.partnerProducts ?? [];
 const hasPartnerProducts = partnerProducts.length > 0;
 
 const keywordMap: Record<string, string[]> = {
