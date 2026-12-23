@@ -2,7 +2,7 @@ import rss from '@astrojs/rss';
 import { herbalPreparations, preparationPath } from '../data/herbal-preparations';
 
 // Only recipes with a documented publication date enter RSS.
-const preparationDates = { 'domaci-kari-smes-z-osmi-druhu-koreni': '2026-12-22T07:20:00Z' };
+const preparationDates = { 'domaci-kari-smes-z-osmi-druhu-koreni': '2026-12-22T07:20:00Z', 'estragonova-smes-na-dip': '2026-12-23T07:38:00Z' };
 import { cleanDescription, getPublishedArticles } from '../lib/articles';
 
 export async function GET(context) {

@@ -1,5 +1,5 @@
 sirupyzbylinek deployment
-version: 2026-12-22-kari-recipe
+version: 2026-12-23-estragon-dip
 commit-purpose: primy kontakt, uzitecne rozcestniky, primerena tematicka reklama a konzistentni metadata receptu
 expected-co-sbirat-page: /domu/co-sbirat/
 expected-co-sbirat-card-count: 4

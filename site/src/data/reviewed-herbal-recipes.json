@@ -1368,5 +1368,45 @@
     "timing": "Bez vaření; odvážení a promíchání.",
     "yield": "Přibližně 93 g (součet hmotností surovin).",
     "storage": "Uchovávejte v uzavřené nádobě v suchu, mimo přímé světlo, teplo a páru. Přesná trvanlivost této domácí směsi není stanovena."
+  },
+  {
+    "slug": "estragonova-smes-na-dip",
+    "title": "Estragonová bylinková směs na zeleninový dip",
+    "category": "koreni",
+    "description": "Suchá směs petrželky, tymiánu, estragonu, cibule a česneku, ze které připravíte studený dip k zelenině. Hodí se i jako jedlý dárek.",
+    "ingredients": [
+      "4 lžíce sušené petrželové natě (vločky)",
+      "4 lžíce sušených lístků tymiánu",
+      "2 lžíce sušených lístků estragonu",
+      "2 lžíce sušených cibulových vloček",
+      "3 lžičky česnekového prášku",
+      "½ lžičky soli",
+      "½ lžičky nahrubo mletého černého pepře"
+    ],
+    "steps": [
+      "Všechny suché přísady odměřte standardními odměrkami (lžíce 15 ml, lžička 5 ml) do čisté suché misky.",
+      "Promíchejte, aby se jemný prášek rozptýlil mezi lístky a vločkami. Přesypte do čisté suché skleničky s těsnícím víčkem. Před každým odebráním směs protřepejte nebo promíchejte."
+    ],
+    "yield": "Zdroj přesný objem hotové suché směsi neuvádí.",
+    "timing": "Suchá směs bez vaření; hotový dip chlaďte nejméně 4 hodiny.",
+    "storage": "Suchou směs uchovávejte v dobře uzavřené nádobě, v suchu. Konkrétní dobu trvanlivosti zdroj nestanovuje. Připravený mléčný dip uchovávejte zakrytý v lednici do podávání.",
+    "safety": [
+      "Hotový dip se zakysanou smetanou obsahuje mléko; majonéza může obsahovat vejce a hořčici. Zkontrolujte etikety podle potřeb strávníků."
+    ],
+    "tags": [
+      "estragon",
+      "petržel",
+      "tymián",
+      "česnek",
+      "cibule",
+      "pepř"
+    ],
+    "use": [
+      "Na zeleninový dip smíchejte 1 lžíci suché směsi, ¾ amerického odměrného šálku zakysané smetany, ¼ šálku majonézy a 1 lžičku citronové šťávy. Jeden šálek zde odpovídá 16 lžícím, tedy použijte 12 lžic smetany a 4 lžíce majonézy.",
+      "Dip zakryjte a nechte nejméně čtyři hodiny v lednici. Podávejte s čerstvou zeleninou, například s proužky papriky, mrkve nebo okurky. Suchou směs můžete použít také k dochucení jiných pokrmů.",
+      "Praktický tip: na skleničku napište datum smíchání a poměr pro přípravu dipu. Je to užitečné zejména tehdy, když směs někomu darujete."
+    ],
+    "edible": true,
+    "featured": true
   }
 ]
