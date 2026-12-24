@@ -130,7 +130,7 @@ const selectedKeys = placement === 'secondary'
   : (primaryByTopic[topic] || primaryByTopic.bylinky);
 const selected = selectedKeys.slice(0, Math.max(1, Math.min(3, limit))).map((key) => campaigns[key]);
 ---
-<aside class:list={['context-ads', `context-ads--${placement}`]} data-ad-placement={placement} aria-label="Tematické komerční nabídky">
+<aside class:list={['context-ads', `context-ads--${placement}`]} data-ad-placement={placement} data-winter-topic={topic} aria-label="Tematické komerční nabídky">
   <div class="ad-heading">
     <span>Reklama</span>
     <strong>{heading}</strong>
@@ -145,6 +145,36 @@ const selected = selectedKeys.slice(0, Math.max(1, Math.min(3, limit))).map((key
     ))}
   </div>
 </aside>
+<script is:inline>
+(()=>{
+ const group=document.currentScript?.previousElementSibling;
+ if(!group?.matches('.context-ads--primary'))return;
+ const topic=group.dataset.winterTopic;
+ const kitchen=location.pathname==='/'||['napoje','zavarovani','recepty'].includes(topic);
+ if(!kitchen&&topic!=='pestovani')return;
+ const cards=[...group.querySelectorAll('a.context-ad-card')];
+ const target=kitchen?(cards.find(a=>a.href.includes('a_bid=b23975b5'))||cards[1]):cards.find(a=>a.href.includes('a_bid=1da58c10'));
+ if(!target)return;
+ const old=target.cloneNode(true);
+ const prague=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Prague'});
+ let timer;
+ function update(){
+  clearTimeout(timer);
+  const date=prague.format(new Date());
+  if(date>'2026-12-31'){if(target.dataset.pv26)target.replaceWith(old);return;}
+  if(date>='2026-12-25'&&!target.dataset.pv26){
+   const concept=kitchen&&topic==='recepty';
+   const ad=concept?['concept','🍳','Slevy na spotřebiče Concept','Vybíráte pomocníka do kuchyně? Projděte si akční nabídku do 31. 12. 2026 a zkontrolujte stav zboží.','Prohlédnout slevy','https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=b23975b5&desturl=https%3A%2F%2Fwww.concept.cz%2Fslevy_c3394625.html']
+    :kitchen?['ariete','🫖','Ariete se slevou 25 %','Na celý sortiment s kódem ITALY do 31. 12. 2026. Slevu zkontrolujte v košíku.','Vybrat do kuchyně','https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=ffcf2387&desturl=https%3A%2F%2Fwww.ariete.cz%2F']
+    :['hnojik','🌱','Hnojík pro domácí pěstování','Plánujete jarní výsadbu? Porovnejte balení podle počtu truhlíků a doporučené dávky.','Porovnat balení','https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=1da58c10&desturl=https%3A%2F%2Fhnojik.cz%2Fkatalog%2F%23multikup'];
+   target.dataset.pv26=ad[0];target.href=ad[5];
+   ['.context-ad-icon','strong','small','.context-ad-cta'].forEach((q,i)=>{const part=target.querySelector(q);if(part)part.textContent=ad[i+1]+(i===3?' →':'')});
+  }
+  timer=setTimeout(update,Math.max(500,Date.parse((date<'2026-12-25'?'2026-12-25':'2027-01-01')+'T00:00:00+01:00')-Date.now()+80));
+ }
+ if(prague.format(new Date())>='2026-12-24'){update();window.addEventListener('pageshow',update)}
+})();
+</script>
 <style>
   @media (min-width: 901px) {
     .context-ad-grid--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
