@@ -144,10 +144,9 @@ const selected = selectedKeys.slice(0, Math.max(1, Math.min(3, limit))).map((key
       </a>
     ))}
   </div>
-</aside>
 <script is:inline>
 (()=>{
- const group=document.currentScript?.previousElementSibling;
+ const group=document.currentScript?.closest("aside.context-ads");
  if(!group?.matches('.context-ads--primary'))return;
  const topic=group.dataset.winterTopic;
  const kitchen=location.pathname==='/'||['napoje','zavarovani','recepty'].includes(topic);
@@ -175,6 +174,7 @@ const selected = selectedKeys.slice(0, Math.max(1, Math.min(3, limit))).map((key
  if(prague.format(new Date())>='2026-12-24'){update();window.addEventListener('pageshow',update)}
 })();
 </script>
+</aside>
 <style>
   @media (min-width: 901px) {
     .context-ad-grid--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
