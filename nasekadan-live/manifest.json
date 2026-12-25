@@ -1,13 +1,51 @@
 {
   "schema": 1,
-  "version": "20261220-nk-chomutovska-sitemap1814",
-  "files": [],
-  "patches": [
+  "version": "20261225-nk-pojistime-zimni-kampan",
+  "files": [
+    {
+      "path": "social/vanoce-na-horach-cestovni-pojisteni-2026-3e6caca7e7.png",
+      "sha256": "2c384bef2bb4f1d8f4401ac4d03c1dea955acdca508d5221f4922217cfb04600"
+    },
+    {
+      "path": "social/vanoce-bez-pozaru-pojisteni-domacnosti-2026-45d9618c2f.png",
+      "sha256": "f17921879f2d12ca16ed0285727cde9368c8534f23ca45905bb8adf5adf48308"
+    },
+    {
+      "path": "social/inventura-pojistek-a-energii-pred-rokem-2027-fc201ebfa6.png",
+      "sha256": "44fe51fc2feadcb6c6f844c21f8780512058383cb93a8d0ca964ad0caba8ba7b"
+    },
+    {
+      "path": "clanky/vanoce-na-horach-cestovni-pojisteni-2026.html",
+      "sha256": "8952f46e821a73db2cb7e1053b029414c42007d2d5c11e4b78d1c9b2aa1ed4df"
+    },
+    {
+      "path": "clanky/vanoce-bez-pozaru-pojisteni-domacnosti-2026.html",
+      "sha256": "72b3a045e742f1856227c435ce4a4ebc5cc214fee4d610086db77c99f63c37c8"
+    },
+    {
+      "path": "clanky/inventura-pojistek-a-energii-pred-rokem-2027.html",
+      "sha256": "5dd324b9a79355863ebfb2a1d672494a719fe7827398eeb57f7890fece6ddab2"
+    },
+    {
+      "path": "index.html",
+      "sha256": "657f004ce5054a34a80a85f10329c4750e9fb8693cb24d87f89f32a1663635f6"
+    },
+    {
+      "path": "clanky/index.html",
+      "sha256": "e50276337fa9daa1f188da58bfdf7bb4562fed2f9a60d74d12fb8f233266f09b"
+    },
     {
       "path": "sitemap.xml",
-      "old": "  <url><loc>https://nasekadan.cz/clanky/</loc></url>",
-      "new": "  <url><loc>https://nasekadan.cz/clanky/</loc></url>\n  <url><loc>https://nasekadan.cz/clanky/chomutovska-stacily-tri-kroky-ctvrta-adventni-nedele-20-prosince-2026.html</loc></url>",
+      "sha256": "df0d8aba799230462354c1fffcd22e8d78b22bf5487b6047ffc27d176e529e40"
+    }
+  ],
+  "patches": [
+    {
+      "path": "rss.xml",
+      "old": "<item>\n      <title>Nehoda na kruhovém objezdu u autobusového nádraží v Kadani omezila provoz</title>\n      <description><![CDATA[Na Boží hod ráno zasahovali u červeného osobního auta na kruhovém objezdu v Kadani hasiči, záchranáři a policisté. Kolem místa nehody řidiči projížděli.]]></description>\n      <link>https://nasekadan.cz/clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html</link>\n      <guid isPermaLink=\"true\">https://nasekadan.cz/clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html</guid>\n      <pubDate>Fri, 25 Dec 2026 08:52:00 +0100</pubDate>\n      <category>KADAŇ</category>\n      <category>DOPRAVA</category>\n      <szn:image><szn:url>https://nasekadan.cz/social/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026-1200x630.png</szn:url></szn:image>\n      <geo:lat>50.375984</geo:lat>\n      <geo:long>13.271307</geo:long>\n    </item>",
+      "new": "<item>\n      <title>Neplatíte zbytečně moc? Mezi svátky si udělejte inventuru pojistek a energií</title>\n      <description><![CDATA[Mezi Vánocemi a Novým rokem si mnoho domácností může najít chvíli na věci, které během roku odkládají. Vedle účtů za elektřinu a plyn stojí za pozornost i pojištění auta, bydlení a rodiny. Nemusí jít jen o hledání nižší ceny. Důležité je vědět, co za své peníze dostáváte a zda smlouvy stále odpovídají vašemu životu.]]></description>\n      <link>https://nasekadan.cz/clanky/inventura-pojistek-a-energii-pred-rokem-2027.html</link>\n      <guid isPermaLink=\"true\">https://nasekadan.cz/clanky/inventura-pojistek-a-energii-pred-rokem-2027.html</guid>\n      <pubDate>Fri, 25 Dec 2026 19:18:02 +0100</pubDate>\n      <category>KOMERČNÍ SDĚLENÍ</category>\n      <category>PRAKTICKÉ RADY</category>\n      <szn:image><szn:url>https://nasekadan.cz/social/inventura-pojistek-a-energii-pred-rokem-2027-fc201ebfa6.png</szn:url></szn:image>\n      <geo:lat>50.375984</geo:lat>\n      <geo:long>13.271307</geo:long>\n    </item>\n<item>\n      <title>Vánoce bez požáru: Pozor na svíčky, prskavky a rozpálený olej. Co může pokrýt pojištění?</title>\n      <description><![CDATA[Sváteční atmosféru si mnozí z nás neumí představit bez rozsvíceného stromku, svíček a vůně cukroví. Právě v tomto období se ale podle hasičů zvyšuje počet požárů v domácnostech. Připravili jsme praktické rady pro obyvatele Kadaně a okolí – od bezpečného používání svíček během svátků až po kontrolu pojistné smlouvy.]]></description>\n      <link>https://nasekadan.cz/clanky/vanoce-bez-pozaru-pojisteni-domacnosti-2026.html</link>\n      <guid isPermaLink=\"true\">https://nasekadan.cz/clanky/vanoce-bez-pozaru-pojisteni-domacnosti-2026.html</guid>\n      <pubDate>Fri, 25 Dec 2026 19:18:02 +0100</pubDate>\n      <category>KOMERČNÍ SDĚLENÍ</category>\n      <category>PRAKTICKÉ RADY</category>\n      <szn:image><szn:url>https://nasekadan.cz/social/vanoce-bez-pozaru-pojisteni-domacnosti-2026-45d9618c2f.png</szn:url></szn:image>\n      <geo:lat>50.375984</geo:lat>\n      <geo:long>13.271307</geo:long>\n    </item>\n<item>\n      <title>Vánoce na horách: Modrá kartička pojištěnce nemusí stačit. Co si ověřit před odjezdem?</title>\n      <description><![CDATA[Z Kadaně se dá o vánočních prázdninách vyrazit do Krušných hor i do zahraničních středisek. Pokud míříte za hranice, věnujte vedle výběru ubytování a lyžařského vybavení pozornost také pojištění. Evropský průkaz zdravotního pojištění totiž nepokrývá všechna rizika zimní dovolené.]]></description>\n      <link>https://nasekadan.cz/clanky/vanoce-na-horach-cestovni-pojisteni-2026.html</link>\n      <guid isPermaLink=\"true\">https://nasekadan.cz/clanky/vanoce-na-horach-cestovni-pojisteni-2026.html</guid>\n      <pubDate>Fri, 25 Dec 2026 19:18:02 +0100</pubDate>\n      <category>KOMERČNÍ SDĚLENÍ</category>\n      <category>PRAKTICKÉ RADY</category>\n      <szn:image><szn:url>https://nasekadan.cz/social/vanoce-na-horach-cestovni-pojisteni-2026-3e6caca7e7.png</szn:url></szn:image>\n      <geo:lat>50.375984</geo:lat>\n      <geo:long>13.271307</geo:long>\n    </item>\n<item>\n      <title>Nehoda na kruhovém objezdu u autobusového nádraží v Kadani omezila provoz</title>\n      <description><![CDATA[Na Boží hod ráno zasahovali u červeného osobního auta na kruhovém objezdu v Kadani hasiči, záchranáři a policisté. Kolem místa nehody řidiči projížděli.]]></description>\n      <link>https://nasekadan.cz/clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html</link>\n      <guid isPermaLink=\"true\">https://nasekadan.cz/clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html</guid>\n      <pubDate>Fri, 25 Dec 2026 08:52:00 +0100</pubDate>\n      <category>KADAŇ</category>\n      <category>DOPRAVA</category>\n      <szn:image><szn:url>https://nasekadan.cz/social/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026-1200x630.png</szn:url></szn:image>\n      <geo:lat>50.375984</geo:lat>\n      <geo:long>13.271307</geo:long>\n    </item>",
       "count": 1
     }
-  ]
+  ],
+  "deletes": []
 }
