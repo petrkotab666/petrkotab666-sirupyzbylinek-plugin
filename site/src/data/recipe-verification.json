@@ -174,5 +174,9 @@
   "estragonova-smes-na-dip": {
     "date": "2026-12-23",
     "sha256": "8d83463aef12e20de9b48a1bb3d82c9ab92895f6091f08a4b1c1725ad61ac308"
+  },
+  "provensalska-smes-se-saturejkou": {
+    "date": "2026-12-25",
+    "sha256": "fcde4b52ebbf40a387b93dd7198b962438d125f5545691b5b24ac039d56cb894"
   }
 }

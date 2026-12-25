@@ -1408,5 +1408,46 @@
     ],
     "edible": true,
     "featured": true
+  },
+  {
+    "slug": "provensalska-smes-se-saturejkou",
+    "title": "Provensálská bylinková směs se saturejkou",
+    "category": "koreni",
+    "description": "Šest sušených bylin bez přidané soli a volitelný mletý fenykl. Směs s výraznou saturejkou, tymiánem a majoránkou využijete například do sýrové pomazánky k silvestrovskému pohoštění.",
+    "ingredients": [
+      "3 lžíce sušených lístků majoránky",
+      "1½ lžičky sušeného rozdrobeného rozmarýnu",
+      "3 lžíce sušených lístků tymiánu",
+      "3 lžíce sušených lístků saturejky zahradní (Satureja hortensis)",
+      "½ lžičky sušených lístků šalvěje",
+      "1 lžíce sušených lístků bazalky",
+      "½ lžičky mletých plodů fenyklu (volitelné)"
+    ],
+    "steps": [
+      "Připravte čistou suchou misku, odměrky a nádobu s těsnícím víčkem. Použijte sušené potravinářské byliny, nikoli čerstvou nať. Standardní odměrná lžíce má 15 ml a lžička 5 ml.",
+      "Odměřte přísady, rozmarýn před odměřením rozdrobte. Pokud chcete směs s fenyklovým tónem, přidejte i volitelný mletý fenykl. Vše důkladně promíchejte a přesypte do uzavíratelné nádoby."
+    ],
+    "timing": "Bez tepelné úpravy; odměření a smíchání. Přesná doba přípravy není stanovena.",
+    "storage": "Suchou směs uložte do těsně uzavřené potravinářské nádoby v suché, chladné a tmavé skříňce. Přesnou trvanlivost této konkrétní směsi nelze stanovit z receptury. Nabírejte čistou suchou odměrkou.",
+    "safety": [
+      "Používejte pouze potravinářské sušené byliny. Do nádoby nepřidávejte čerstvé bylinky ani olej.",
+      "Při přípravě sýrové pomazánky počítejte s alergenem mléko. U margarínu, kořenicí soli a worcesterské omáčky zkontrolujte etikety; podle složení mohou obsahovat další alergeny, například celer, ryby, sóju nebo obiloviny obsahující lepek."
+    ],
+    "tags": [
+      "majoránka",
+      "rozmarýn",
+      "tymián",
+      "saturejka",
+      "šalvěj",
+      "bazalka",
+      "fenykl"
+    ],
+    "use": [
+      "Příklad využití na studené pohoštění: do pomazánky z 8 uncí (přibližně 227 g) nízkotučného krémového sýra a 2 lžic margarínu se používá ½ lžičky této suché směsi. Sýr s margarínem vyšlehejte dohladka. Přidejte odměřené bylinky, ½ lžičky kořenicí soli, 1 lžičku sušené petrželky, volitelně ¼ lžičky česnekové soli, 1 lžíci červeného vinného octa a ½ lžičky worcesterské omáčky. Znovu prošlehejte.",
+      "Hotovou pomazánku zakryjte a nechte nejméně 12 hodin rozležet v lednici. Podávejte ji s krekry, do podávání ji uchovávejte v chladu. Z uvedeného množství vychází přibližně jeden americký odměrný šálek pomazánky; nejde o výtěžnost samotné suché směsi.",
+      "Praktický tip: připravte si etiketu se seznamem bylin a datem míchání. Zapište si také, zda jste použili volitelný fenykl, abyste při příštím vaření věděli, kterou variantu máte ve skleničce. Směs nemá přidanou sůl; nezaměňujte ji za hotové solené kořenicí přípravky."
+    ],
+    "edible": true,
+    "featured": true
   }
 ]
