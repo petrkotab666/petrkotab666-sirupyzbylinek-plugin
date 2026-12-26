@@ -12,7 +12,7 @@ import {
 
 interface Props { recipe: ReviewedPreparation }
 const { recipe } = Astro.props;
-const explicitPartnerProducts = recipe.slug === 'domaci-kari-smes-z-osmi-druhu-koreni' ? [{
+const explicitPartnerProducts = recipe.slug === "jablecne-pyre-s-klikvou-a-skorici" ? [{"title":"BrainMarket – Sonnentor BIO mletá cejlonská skořice, 40 g","image":"https://cdn.myshoptet.com/usr/www.brainmarket.cz/user/shop/big/65391_00734-2x-e08a2505.jpg?ff=1&x=1024&y=768&q=95&ts=67eea07e&sg=2a03b0b7","link":"https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=e9a1924a&desturl=https%3A%2F%2Fwww.brainmarket.cz%2Fsonnentor-skorice-cejlon-mleta--bio--40-g%2F","description":"Jednodruhová mletá BIO skořice, balení 40 g. Koření vhodné do ovocného pyré."}] : recipe.slug === 'domaci-kari-smes-z-osmi-druhu-koreni' ? [{
   title: 'BrainMarket – BrainMax Pure BIO kurkuma, 100 g',
   image: 'https://cdn.myshoptet.com/usr/www.brainmarket.cz/user/shop/orig/28062-4_vizual-kurkuma-100g-jpg.jpg?6790bb67',
   link: 'https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=e9a1924a&desturl=https%3A%2F%2Fwww.brainmarket.cz%2Fbrainmax-pure-kurkuma-bio-prasek--100-g%2F',
@@ -146,7 +146,7 @@ const breadcrumb = {
     {explicitPartnerProducts ? <>
       <ProductFeed productsOverride={explicitPartnerProducts} topic="recepty" limit={1} />
       <p class="affiliate-disclosure">Partnerská reklama – při nákupu přes uvedený odkaz můžeme získat provizi.</p>
-      {recipe.slug === 'domaci-kari-smes-z-osmi-druhu-koreni' ? <p><a href="/kurkuma-nebo-kari-v-kuchyni/">Kurkuma, kari a římský kmín: jak je rozlišit →</a></p> : <p><a href="/bylinkove-pomazanky-a-dipy/">Další pomazánky a dipy →</a></p>}
+      {recipe.slug === 'jablecne-pyre-s-klikvou-a-skorici' ? <p><a href="/cejlonska-skorice-a-cassia-v-kuchyni/">Jak vybrat skořici do kuchyně →</a></p> : recipe.slug === 'domaci-kari-smes-z-osmi-druhu-koreni' ? <p><a href="/kurkuma-nebo-kari-v-kuchyni/">Kurkuma, kari a římský kmín: jak je rozlišit →</a></p> : <p><a href="/bylinkove-pomazanky-a-dipy/">Další pomazánky a dipy →</a></p>}
     </> : <ContextAds topic={edible ? "recepty" : recipe.category === "domacnost" ? "bylinky" : "krasa"} limit={2} heading={`Pomůcky a suroviny: ${category.shortTitle}`} />}
 
     {related.length > 0 && (

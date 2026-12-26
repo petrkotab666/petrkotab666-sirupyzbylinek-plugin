@@ -1449,5 +1449,46 @@
     ],
     "edible": true,
     "featured": true
+  },
+  {
+    "slug": "jablecne-pyre-s-klikvou-a-skorici",
+    "title": "Jablečné pyré s klikvou a skořicí",
+    "category": "dzemy",
+    "description": "Jablka, čerstvé nebo mražené americké brusinky a mletá skořice v ovocném pyré, které lze podávat teplé i vychlazené. Vhodné na kaši nebo k palačinkám; nejde o zavařeninu.",
+    "ingredients": [
+      "8 středně velkých jablek",
+      "1 americký odměrný šálek vody (přibližně 240 ml)",
+      "1½ amerického odměrného šálku čerstvé nebo mražené klikvy velkoplodé (Vaccinium macrocarpon, americké brusinky)",
+      "½ lžičky mleté skořice",
+      "½ lžičky soli",
+      "⅓ amerického odměrného šálku hnědého cukru, upěchovaného",
+      "2 lžíce citronové šťávy (volitelné)"
+    ],
+    "steps": [
+      "Umyjte si ruce. Čerstvé ovoce opláchněte pod tekoucí vodou. Jablka oloupejte, odstraňte jádřince a nakrájejte je.",
+      "Do většího hrnce dejte jablka, vodu, klikvu, skořici, sůl, hnědý cukr a případně citronovou šťávu. Přiveďte k varu, stáhněte ohřev a přikryjte poklicí.",
+      "Vařte mírným varem 20–30 minut. Odstavte hrnec, nechte obsah mírně zchladnout a rozmačkejte jej vidličkou nebo šťouchadlem podle požadované jemnosti."
+    ],
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "timing": "Příprava 10 minut, vaření 20–30 minut; celkem podle zdroje 40 minut.",
+    "yield": "6 amerických odměrných šálků (přibližně 1,4 l)",
+    "storage": "Podávejte teplé nebo studené. Zbytky dejte do lednice nejpozději do 2 hodin. Přesná doba uchování není v receptu uvedena; tento postup není určen ke skladování při pokojové teplotě ani k zavařování.",
+    "safety": [
+      "Použijte čerstvé či mražené plody určené k jídlu, nikoli sušené doslazované brusinky. Americká brusinka je klikva velkoplodá; nezaměňujte ji za brusinku obecnou.",
+      "Při práci s horkým pyré dávejte pozor na opaření. Hotový výrobek není trvanlivá zavařenina."
+    ],
+    "tags": [
+      "jablko",
+      "klikva",
+      "brusinky",
+      "skořice"
+    ],
+    "use": [
+      "Teplé pyré můžete podávat jako ovocnou přílohu; po vychlazení se hodí k snídani, například do kaše, nebo jako ovocná vrstva na palačinky či do jogurtu. Jde o návrhy na servírování, nikoli další postup konzervace.",
+      "Praktický tip: šťouchadlem vytvoříte hrubší strukturu, vidličkou můžete zpracovat menší části směsi. Chcete-li hladký výsledek, nechte ovoce zchladnout a při použití mixéru respektujte návod výrobce pro práci s teplými potravinami."
+    ],
+    "edible": true,
+    "featured": true
   }
 ]

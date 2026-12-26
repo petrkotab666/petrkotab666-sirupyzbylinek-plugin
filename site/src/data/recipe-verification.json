@@ -178,5 +178,9 @@
   "provensalska-smes-se-saturejkou": {
     "date": "2026-12-25",
     "sha256": "fcde4b52ebbf40a387b93dd7198b962438d125f5545691b5b24ac039d56cb894"
+  },
+  "jablecne-pyre-s-klikvou-a-skorici": {
+    "date": "2026-12-26",
+    "sha256": "bac3aecaf64f1f3bc71ee5762c27a3bf881bb356a7d8f79422424efd64242fae"
   }
 }

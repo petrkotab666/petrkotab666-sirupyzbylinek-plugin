@@ -1,3 +1,4 @@
+import { cranberryArtwork } from '../../../lib/cranberry-applesauce-artwork';
 import { provenceArtwork } from '../../../lib/provence-artwork';
 import { preparationIllustrations, preparationCategories } from '../../../data/herbal-preparations';
 import { renderArticleArtwork } from '../../../lib/artwork';
@@ -8,6 +9,7 @@ export function getStaticPaths() {
 
 export function GET({ props }: { props: { recipe: (typeof preparationIllustrations)[number] } }) {
   const { recipe } = props;
+  if (recipe.slug === 'jablecne-pyre-s-klikvou-a-skorici') return new Response(cranberryArtwork, { headers: { 'Content-Type': 'image/svg+xml; charset=utf-8', 'Cache-Control': 'public, max-age=31536000, immutable' } });
   if (recipe.slug === 'provensalska-smes-se-saturejkou') return new Response(provenceArtwork, { headers: { 'Content-Type': 'image/svg+xml; charset=utf-8', 'Cache-Control': 'public, max-age=31536000, immutable' } });
   const meta = preparationCategories[recipe.category];
   const rawSvg = renderArticleArtwork({
