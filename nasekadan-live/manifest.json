@@ -1,126 +1,756 @@
 {
   "schema": 1,
-  "version": "20261227-stabilni-reklamy-2",
+  "version": "20261227-jedno-vykresleni-1",
   "files": [],
   "patches": [
     {
+      "path": "long-article-ads.js",
+      "old": "    [300,1400,3600].forEach(delay=>setTimeout(distribute,delay));",
+      "new": "    // Main advertising engine owns article placement. Never rebuild its live ads.\n    if(typeof redistributeArticlePromos==='function')return;\n    distribute();",
+      "count": 1
+    },
+    {
+      "path": "ad-fallback-fix.js",
+      "old": "let section = null, paused = reduced.matches, hovered = false, focused = false, visible = true, mountTimer = 0;",
+      "new": "let section = null, paused = true, hovered = false, focused = false, visible = true, mountTimer = 0;",
+      "count": 1
+    },
+    {
+      "path": "ad-fallback-fix.js",
+      "old": "    if(section?.isConnected)return;\n    const main=document.querySelector('main');",
+      "new": "    if(section)return; // A removed placement must not be reinserted against the editorial budget.\n    const main=document.querySelector('main');",
+      "count": 1
+    },
+    {
+      "path": "ad-fallback-fix.js",
+      "old": "    [100,700,2000].forEach(ms=>setTimeout(mount,ms));\n    // Reattach after the existing asynchronous ad layout pass, without adding extra slots.\n    new MutationObserver(()=>{\n      if(section?.isConnected||mountTimer)return;\n      mountTimer=setTimeout(()=>{mountTimer=0;mount();},100);\n    }).observe(document.body,{childList:true,subtree:true});",
+      "new": "    // Mount once; keep the manually selectable service banner stable while reading.",
+      "count": 1
+    },
+    {
+      "path": "reklamy-oprava-obrazku.js",
+      "old": "  function installFeaturedSeasonalBanner(){\n    if(document.querySelector('.featured-cleaning-ad'))return;",
+      "new": "  function installFeaturedSeasonalBanner(){\n    // Article placement belongs to the main ad engine, never to a late feed overlay.\n    if(document.querySelector('main.article-shell'))return;\n    if(document.documentElement.dataset.nkFeaturedSeasonalMounted==='1'||document.querySelector('.featured-cleaning-ad'))return;",
+      "count": 1
+    },
+    {
+      "path": "reklamy-oprava-obrazku.js",
+      "old": "    section.className='featured-cleaning-ad featured-rotating-ad';",
+      "new": "    document.documentElement.dataset.nkFeaturedSeasonalMounted='1';\n    section.className='featured-cleaning-ad featured-rotating-ad';",
+      "count": 1
+    },
+    {
+      "path": "reklamy.js",
+      "old": "  // NK_PERMANENT_AD_POLICY_20261003: inline reklamy s rozestupy + vždy reklama úplně dole.\n  article.querySelectorAll(':scope > .article-ad-auto,:scope > .article-ad-bottom').forEach(node=>node.remove());",
+      "new": "  // NK_SINGLE_ARTICLE_PLACEMENT_20261227: one placement pass per page visit.\n  if(article.dataset.nkStableAdPositions==='1')return;\n  article.dataset.nkStableAdPositions='1';",
+      "count": 1
+    },
+    {
+      "path": "reklamy.js",
+      "old": "  document.querySelectorAll('[data-promos]').forEach((box,index)=>{\n    const context=box.dataset.context||'general';",
+      "new": "  const promoDay=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Prague'}).format(new Date());\n  document.querySelectorAll('[data-promos]').forEach((box,index)=>{\n    // Do not repaint existing advertising positions during a single reading session.\n    if(box.dataset.nkStablePromoDay===promoDay)return;\n    if(box.closest('aside.sticky')&&box.querySelector('[data-pv26]')){box.dataset.nkStablePromoDay=promoDay;return;}\n    const context=box.dataset.context||'general';",
+      "count": 1
+    },
+    {
+      "path": "reklamy.js",
+      "old": "    box.innerHTML=`<div class=\"promo-label\">REKLAMA</div><div class=\"promo-grid${compact}${bannerClass}\">${cards}</div>`;",
+      "new": "    box.innerHTML=`<div class=\"promo-label\">REKLAMA</div><div class=\"promo-grid${compact}${bannerClass}\">${cards}</div>`;\n    if(cards)box.dataset.nkStablePromoDay=promoDay;",
+      "count": 1
+    },
+    {
+      "path": "reklamy.js",
+      "old": "    // NK_ASPECT_SAFE_20261122: classify loaded portrait artworks by their real intrinsic dimensions.\n    box.querySelectorAll('.promo-card-wide.promo-card-full-image>.promo-banner img').forEach(image=>{\n      const fitPortrait=()=>{\n        if(image.naturalWidth>0 && image.naturalHeight/image.naturalWidth>1.4){\n          image.closest('.promo-card-wide')?.classList.add('nk-portrait-ad');\n        }\n      };\n      if(image.complete)fitPortrait();\n      else image.addEventListener('load',fitPortrait,{once:true});\n    });",
+      "new": "    // Image shape is reserved by CSS before load; never switch card layout on image load.",
+      "count": 1
+    },
+    {
+      "path": "reklamy.js",
+      "old": "    .promo-card-full-image .promo-wide-copy{display:none!important}",
+      "new": "    .promo-card-full-image .promo-wide-copy{display:none!important}\n    /* NK_STABLE_PROMO_GEOMETRY_20261227: reserve the complete image box immediately. */\n    html body [data-promos] .promo-card-full-image:not(.promo-card-wide)>.promo-banner img{width:100%!important;height:auto!important;aspect-ratio:1/1!important;object-fit:contain!important;}\n    html body [data-promos] .promo-card-wide.promo-card-full-image>.promo-banner img{width:100%!important;height:auto!important;aspect-ratio:16/9!important;object-fit:contain!important;}",
+      "count": 1
+    },
+    {
+      "path": "index.html",
+      "old": "src=\"/ad-fallback-fix.js?v=20261008-uklizecka-images-3\"",
+      "new": "src=\"/ad-fallback-fix.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "index.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "index.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "index.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "index.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
       "path": "clanky/sportovni-tyden-kadan-21-27-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/ad-fallback-fix.js?v=20261213-sport-rail\"",
+      "new": "src=\"/ad-fallback-fix.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/sportovni-tyden-kadan-21-27-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/sportovni-tyden-kadan-21-27-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/sportovni-tyden-kadan-21-27-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/sportovni-tyden-kadan-21-27-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/kam-v-kadani-a-okoli-28-prosince-2026-3-ledna-2027.html",
-      "old": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-28-prosince-2026-3-ledna-2027.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-28-prosince-2026-3-ledna-2027.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-28-prosince-2026-3-ledna-2027.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/bohemicca-petr-rauscher-tri-bubenici-orfeum-kadan-27-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/bohemicca-petr-rauscher-tri-bubenici-orfeum-kadan-27-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/bohemicca-petr-rauscher-tri-bubenici-orfeum-kadan-27-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/bohemicca-petr-rauscher-tri-bubenici-orfeum-kadan-27-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/silvestr-kadan-pyrotechnika-zakaz-kde-hrozi-pokuta-2026.html",
-      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/silvestr-kadan-pyrotechnika-zakaz-kde-hrozi-pokuta-2026.html",
-      "old": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/silvestr-kadan-pyrotechnika-zakaz-kde-hrozi-pokuta-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/silvestr-kadan-pyrotechnika-zakaz-kde-hrozi-pokuta-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/silvestr-kadan-pyrotechnika-zakaz-kde-hrozi-pokuta-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/lajna-konecne-film-predpremiera-kino-hvezda-kadan-26-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/lajna-konecne-film-predpremiera-kino-hvezda-kadan-26-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/lajna-konecne-film-predpremiera-kino-hvezda-kadan-26-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/lajna-konecne-film-predpremiera-kino-hvezda-kadan-26-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/lajna-konecne-film-predpremiera-kino-hvezda-kadan-26-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/vanocni-betlem-v-dekanskem-kostele-kadan-video-26-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/vanocni-betlem-v-dekanskem-kostele-kadan-video-26-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanocni-betlem-v-dekanskem-kostele-kadan-video-26-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanocni-betlem-v-dekanskem-kostele-kadan-video-26-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanocni-betlem-v-dekanskem-kostele-kadan-video-26-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/inventura-pojistek-a-energii-pred-rokem-2027.html",
-      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/inventura-pojistek-a-energii-pred-rokem-2027.html",
-      "old": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/inventura-pojistek-a-energii-pred-rokem-2027.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/inventura-pojistek-a-energii-pred-rokem-2027.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/inventura-pojistek-a-energii-pred-rokem-2027.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/za-betlemem-na-mirove-namesti-kadan-25-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/za-betlemem-na-mirove-namesti-kadan-25-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/za-betlemem-na-mirove-namesti-kadan-25-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/za-betlemem-na-mirove-namesti-kadan-25-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/za-betlemem-na-mirove-namesti-kadan-25-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/ordinace-radonice-svec-zastup-kadan-28-31-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/ordinace-radonice-svec-zastup-kadan-28-31-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/ordinace-radonice-svec-zastup-kadan-28-31-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/ordinace-radonice-svec-zastup-kadan-28-31-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/vanocni-zazrak-v-kadani-24-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/vanocni-zazrak-v-kadani-24-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanocni-zazrak-v-kadani-24-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanocni-zazrak-v-kadani-24-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanocni-zazrak-v-kadani-24-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/stedry-den-kadan-brusleni-betlem-prochazky-24-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-stabilni-reklamy-2\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     },
     {
       "path": "clanky/stedry-den-kadan-brusleni-betlem-prochazky-24-prosince-2026.html",
-      "old": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-1\"",
-      "new": "src=\"/reklamy-sidebar.js?v=20261227-stabilni-reklamy-2\"",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/stedry-den-kadan-brusleni-betlem-prochazky-24-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/stedry-den-kadan-brusleni-betlem-prochazky-24-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/stedry-den-kadan-brusleni-betlem-prochazky-24-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-kocky-bez-domova-deset-zateplenych-boudicek-23-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-kocky-bez-domova-deset-zateplenych-boudicek-23-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-kocky-bez-domova-deset-zateplenych-boudicek-23-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-kocky-bez-domova-deset-zateplenych-boudicek-23-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vystraha-silny-vitr-kadan-stedry-den-24-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vystraha-silny-vitr-kadan-stedry-den-24-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vystraha-silny-vitr-kadan-stedry-den-24-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vystraha-silny-vitr-kadan-stedry-den-24-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanoce-kadan-oteviraci-doba-mhd-pohotovost-23-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanoce-kadan-oteviraci-doba-mhd-pohotovost-23-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanoce-kadan-oteviraci-doba-mhd-pohotovost-23-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanoce-kadan-oteviraci-doba-mhd-pohotovost-23-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanoce-kadan-oteviraci-doba-mhd-pohotovost-23-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/parkovani-kadan-pred-vanoci-vyhrazena-mista-22-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/parkovani-kadan-pred-vanoci-vyhrazena-mista-22-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/parkovani-kadan-pred-vanoci-vyhrazena-mista-22-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/parkovani-kadan-pred-vanoci-vyhrazena-mista-22-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/mestsky-urad-kadan-uzavren-23-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/mestsky-urad-kadan-uzavren-23-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/mestsky-urad-kadan-uzavren-23-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/mestsky-urad-kadan-uzavren-23-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/mestsky-urad-kadan-uzavren-23-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/bohemicca-orfeum-kadan-rock-pod-stromecek-22-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/bohemicca-orfeum-kadan-rock-pod-stromecek-22-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/bohemicca-orfeum-kadan-rock-pod-stromecek-22-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/bohemicca-orfeum-kadan-rock-pod-stromecek-22-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-kontrola-stromu-drony-obnova-zelene-22-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-kontrola-stromu-drony-obnova-zelene-22-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-kontrola-stromu-drony-obnova-zelene-22-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-kontrola-stromu-drony-obnova-zelene-22-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-kontrola-stromu-drony-obnova-zelene-22-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-priority-radnich-2026-2030-21-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-priority-radnich-2026-2030-21-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-priority-radnich-2026-2030-21-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-priority-radnich-2026-2030-21-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kadan-priority-radnich-2026-2030-21-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/urad-prace-kadan-uredni-hodiny-23-31-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/urad-prace-kadan-uredni-hodiny-23-31-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/urad-prace-kadan-uredni-hodiny-23-31-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/urad-prace-kadan-uredni-hodiny-23-31-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/chomutovska-stacily-tri-kroky-ctvrta-adventni-nedele-20-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/chomutovska-stacily-tri-kroky-ctvrta-adventni-nedele-20-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/chomutovska-stacily-tri-kroky-ctvrta-adventni-nedele-20-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/chomutovska-stacily-tri-kroky-ctvrta-adventni-nedele-20-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/auto-havarovalo-pres-strechu-krystofovy-hamry-20-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/auto-havarovalo-pres-strechu-krystofovy-hamry-20-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/auto-havarovalo-pres-strechu-krystofovy-hamry-20-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/auto-havarovalo-pres-strechu-krystofovy-hamry-20-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-21-27-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"",
+      "new": "src=\"/reklamy.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-21-27-prosince-2026.html",
+      "old": "src=\"/long-article-ads.js?v=20260924-density-guard-1\"",
+      "new": "src=\"/long-article-ads.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-21-27-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261220-1\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-jedno-vykresleni-1\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-21-27-prosince-2026.html",
+      "old": "src=\"/reklamy-oprava-obrazku.js?v=20260730-pojistime-rotation-4\"",
+      "new": "src=\"/reklamy-oprava-obrazku.js?v=20261227-jedno-vykresleni-1\"",
       "count": 1
     }
   ],
