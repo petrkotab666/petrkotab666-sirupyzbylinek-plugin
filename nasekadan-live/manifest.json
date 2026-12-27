@@ -1,1 +1,134 @@
-{"schema":1,"version":"nk-povanocni-rail-20261227-1900","files":[],"patches":[{"path":"clanky/sportovni-tyden-kadan-21-27-prosince-2026.html","old":"src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"","new":"src=\"/reklamy.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/sportovni-tyden-kadan-21-27-prosince-2026.html","old":"src=\"/reklamy-sidebar.js?v=20261220-1\"","new":"src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/kam-v-kadani-a-okoli-28-prosince-2026-3-ledna-2027.html","old":"src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"","new":"src=\"/reklamy.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/kam-v-kadani-a-okoli-28-prosince-2026-3-ledna-2027.html","old":"src=\"/reklamy-sidebar.js?v=20261220-1\"","new":"src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/bohemicca-petr-rauscher-tri-bubenici-orfeum-kadan-27-prosince-2026.html","old":"src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"","new":"src=\"/reklamy.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/bohemicca-petr-rauscher-tri-bubenici-orfeum-kadan-27-prosince-2026.html","old":"src=\"/reklamy-sidebar.js?v=20261220-1\"","new":"src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/silvestr-kadan-pyrotechnika-zakaz-kde-hrozi-pokuta-2026.html","old":"src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"","new":"src=\"/reklamy.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/silvestr-kadan-pyrotechnika-zakaz-kde-hrozi-pokuta-2026.html","old":"src=\"/reklamy-sidebar.js?v=20261220-1\"","new":"src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/silvestr-kadan-pyrotechnika-zakaz-kde-hrozi-pokuta-2026.html","old":"src=\"/reklamy-sidebar-v5.js?v=20261220-1\"","new":"src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/lajna-konecne-film-predpremiera-kino-hvezda-kadan-26-prosince-2026.html","old":"src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"","new":"src=\"/reklamy.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/lajna-konecne-film-predpremiera-kino-hvezda-kadan-26-prosince-2026.html","old":"src=\"/reklamy-sidebar.js?v=20261220-1\"","new":"src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/lajna-konecne-film-predpremiera-kino-hvezda-kadan-26-prosince-2026.html","old":"src=\"/reklamy-sidebar-v5.js?v=20261220-1\"","new":"src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/vanocni-betlem-v-dekanskem-kostele-kadan-video-26-prosince-2026.html","old":"src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"","new":"src=\"/reklamy.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/vanocni-betlem-v-dekanskem-kostele-kadan-video-26-prosince-2026.html","old":"src=\"/reklamy-sidebar.js?v=20261220-1\"","new":"src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/vanocni-betlem-v-dekanskem-kostele-kadan-video-26-prosince-2026.html","old":"src=\"/reklamy-sidebar-v5.js?v=20261220-1\"","new":"src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/inventura-pojistek-a-energii-pred-rokem-2027.html","old":"src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"","new":"src=\"/reklamy.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/inventura-pojistek-a-energii-pred-rokem-2027.html","old":"src=\"/reklamy-sidebar.js?v=20261220-1\"","new":"src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/inventura-pojistek-a-energii-pred-rokem-2027.html","old":"src=\"/reklamy-sidebar-v5.js?v=20261220-1\"","new":"src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html","old":"src=\"/reklamy.js?v=20260728-vaseuklizecka-guaranteed-3\"","new":"src=\"/reklamy.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html","old":"src=\"/reklamy-sidebar.js?v=20261220-1\"","new":"src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"","count":1},{"path":"clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html","old":"src=\"/reklamy-sidebar-v5.js?v=20261220-1\"","new":"src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-2\"","count":1}],"deletes":[]}
+{
+  "schema": 1,
+  "version": "20261227-povanocni-rail-3",
+  "files": [],
+  "patches": [
+    {
+      "path": "clanky/lajna-konecne-film-predpremiera-kino-hvezda-kadan-26-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/lajna-konecne-film-predpremiera-kino-hvezda-kadan-26-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/lajna-konecne-film-predpremiera-kino-hvezda-kadan-26-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/silvestr-kadan-pyrotechnika-zakaz-kde-hrozi-pokuta-2026.html",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/silvestr-kadan-pyrotechnika-zakaz-kde-hrozi-pokuta-2026.html",
+      "old": "src=\"/reklamy.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/silvestr-kadan-pyrotechnika-zakaz-kde-hrozi-pokuta-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanocni-betlem-v-dekanskem-kostele-kadan-video-26-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanocni-betlem-v-dekanskem-kostele-kadan-video-26-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/vanocni-betlem-v-dekanskem-kostele-kadan-video-26-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/nehoda-kruhovy-objezd-autobusove-nadrazi-kadan-25-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-28-prosince-2026-3-ledna-2027.html",
+      "old": "src=\"/reklamy.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/kam-v-kadani-a-okoli-28-prosince-2026-3-ledna-2027.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/sportovni-tyden-kadan-21-27-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/sportovni-tyden-kadan-21-27-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/inventura-pojistek-a-energii-pred-rokem-2027.html",
+      "old": "src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy-sidebar-v5.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/inventura-pojistek-a-energii-pred-rokem-2027.html",
+      "old": "src=\"/reklamy.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/inventura-pojistek-a-energii-pred-rokem-2027.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/bohemicca-petr-rauscher-tri-bubenici-orfeum-kadan-27-prosince-2026.html",
+      "old": "src=\"/reklamy.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    },
+    {
+      "path": "clanky/bohemicca-petr-rauscher-tri-bubenici-orfeum-kadan-27-prosince-2026.html",
+      "old": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-2\"",
+      "new": "src=\"/reklamy-sidebar.js?v=20261227-povanocni-rail-3\"",
+      "count": 1
+    }
+  ],
+  "deletes": []
+}
