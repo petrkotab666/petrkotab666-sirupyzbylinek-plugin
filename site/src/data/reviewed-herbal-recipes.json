@@ -1490,5 +1490,49 @@
     ],
     "edible": true,
     "featured": true
+  },
+  {
+    "slug": "kompot-ze-suseneho-ovoce-se-skorici-a-hrebickem",
+    "title": "Kompot ze sušeného ovoce se skořicí a hřebíčkem",
+    "category": "dzemy",
+    "description": "Meruňky, švestky, jablka a sušené brusinky povařené se skořicí a hřebíčkem. Voňavý zimní kompot k snídani, moučníku i pečenému masu. Nejde o zavařeninu.",
+    "ingredients": [
+      "2 americké odměrné šálky vody (přibližně 480 ml)",
+      "¾ amerického odměrného šálku sušených meruněk",
+      "¾ amerického odměrného šálku sušených švestek bez pecek",
+      "½ amerického odměrného šálku sušených jablek",
+      "½ amerického odměrného šálku sušených brusinek (klikvy)",
+      "½ lžičky mleté skořice",
+      "¼ lžičky mletého hřebíčku",
+      "¼ lžičky soli",
+      "nejvýše ½ amerického odměrného šálku cukru, podle chuti"
+    ],
+    "steps": [
+      "Do většího hrnce nalijte vodu a přidejte všechny čtyři druhy sušeného ovoce, skořici, hřebíček a sůl. Zahřívejte na středně silném až vyšším stupni, dokud tekutina nezačne mírně probublávat.",
+      "Hrnec přiklopte, snižte ohřev a nechte ovoce zvolna vařit 15–20 minut, až změkne.",
+      "Opatrně přimíchejte cukr podle chuti, nejvýše uvedené množství. Bez pokličky pokračujte v mírném varu zhruba 10 minut, dokud tekutina nezhoustne. Podávejte teplé nebo po vychlazení."
+    ],
+    "timing": "Mírný var 15–20 minut pod poklicí, poté asi 10 minut bez poklice. Doba přípravy před vařením není stanovena.",
+    "yield": "6 porcí",
+    "storage": "Kompot je určen k běžné spotřebě, nikoli k zavařování. Pokud ho nepodáváte hned, rozdělte ho do čistých mělkých nádob a uložte do lednice při nejvýše 4 °C nejpozději do 2 hodin. Přesná trvanlivost této receptury není stanovena.",
+    "safety": [
+      "Použijte běžné potravinářské sušené ovoce, švestky bez pecek a mleté kuchyňské koření, nikoli silice. U sušeného ovoce zkontrolujte etikety kvůli možnému obsahu oxidu siřičitého a siřičitanů.",
+      "Hotový kompot neuchovávejte ve spíži ani v uzavřených sklenicích při pokojové teplotě; tento postup není konzervační metodou. Při manipulaci s horkým ovocem a tekutinou pozor na opaření."
+    ],
+    "tags": [
+      "meruňka",
+      "švestka",
+      "jablko",
+      "klikva",
+      "brusinky",
+      "skořice",
+      "hřebíček"
+    ],
+    "use": [
+      "Teplý kompot nabídněte jako ovocnou přílohu ke snídani nebo k pečenému vepřovému. Vychlazený jej podávejte jako ovocnou omáčku k moučníku.",
+      "Praktický tip: před přidáním cukru zkontrolujte sladkost ovoce, zejména kupovaných brusinek, které mohou být doslazované. Cukr přidávejte až ve druhé fázi podle chuti a nepřekračujte uvedenou horní hranici. Na odměření použijte stejnou sadu amerických odměrek (šálek přibližně 240 ml, lžička 5 ml)."
+    ],
+    "edible": true,
+    "featured": true
   }
 ]

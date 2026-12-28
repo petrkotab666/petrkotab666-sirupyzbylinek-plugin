@@ -182,5 +182,9 @@
   "jablecne-pyre-s-klikvou-a-skorici": {
     "date": "2026-12-26",
     "sha256": "bac3aecaf64f1f3bc71ee5762c27a3bf881bb356a7d8f79422424efd64242fae"
+  },
+  "kompot-ze-suseneho-ovoce-se-skorici-a-hrebickem": {
+    "date": "2026-12-28",
+    "sha256": "e0f8392927120c20284c14cec303286404235f961b56fa7f7a651ebc1b2627a1"
   }
 }
