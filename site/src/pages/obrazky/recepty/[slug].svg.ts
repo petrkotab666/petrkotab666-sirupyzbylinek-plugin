@@ -1,3 +1,4 @@
+import { cranberryOrangeArtwork } from '../../../lib/cranberry-orange-artwork';
 import { compoteArtwork } from '../../../lib/dried-fruit-compote-artwork';
 import { cranberryArtwork } from '../../../lib/cranberry-applesauce-artwork';
 import { provenceArtwork } from '../../../lib/provence-artwork';
@@ -10,6 +11,7 @@ export function getStaticPaths() {
 
 export function GET({ props }: { props: { recipe: (typeof preparationIllustrations)[number] } }) {
   const { recipe } = props;
+  if (recipe.slug === 'klikvovo-pomerancova-smes-se-skorici') return new Response(cranberryOrangeArtwork, { headers: { 'Content-Type': 'image/svg+xml; charset=utf-8', 'Cache-Control': 'public, max-age=31536000, immutable' } });
   if (recipe.slug === 'kompot-ze-suseneho-ovoce-se-skorici-a-hrebickem') return new Response(compoteArtwork, { headers: { 'Content-Type': 'image/svg+xml; charset=utf-8', 'Cache-Control': 'public, max-age=31536000, immutable' } });
   if (recipe.slug === 'jablecne-pyre-s-klikvou-a-skorici') return new Response(cranberryArtwork, { headers: { 'Content-Type': 'image/svg+xml; charset=utf-8', 'Cache-Control': 'public, max-age=31536000, immutable' } });
   if (recipe.slug === 'provensalska-smes-se-saturejkou') return new Response(provenceArtwork, { headers: { 'Content-Type': 'image/svg+xml; charset=utf-8', 'Cache-Control': 'public, max-age=31536000, immutable' } });

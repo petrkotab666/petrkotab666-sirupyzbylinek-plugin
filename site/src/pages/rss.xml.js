@@ -2,7 +2,7 @@ import rss from '@astrojs/rss';
 import { herbalPreparations, preparationPath } from '../data/herbal-preparations';
 
 // Only recipes with a documented publication date enter RSS.
-const preparationDates = { "kompot-ze-suseneho-ovoce-se-skorici-a-hrebickem": '2026-12-28T07:42:00Z', "jablecne-pyre-s-klikvou-a-skorici": '2026-12-26T07:45:00Z', 'domaci-kari-smes-z-osmi-druhu-koreni': '2026-12-22T07:20:00Z', 'estragonova-smes-na-dip': '2026-12-23T07:38:00Z', 'provensalska-smes-se-saturejkou': '2026-12-25T07:25:00Z' };
+const preparationDates = { "klikvovo-pomerancova-smes-se-skorici": '2026-12-29T07:33:00Z', "kompot-ze-suseneho-ovoce-se-skorici-a-hrebickem": '2026-12-28T07:42:00Z', "jablecne-pyre-s-klikvou-a-skorici": '2026-12-26T07:45:00Z', 'domaci-kari-smes-z-osmi-druhu-koreni': '2026-12-22T07:20:00Z', 'estragonova-smes-na-dip': '2026-12-23T07:38:00Z', 'provensalska-smes-se-saturejkou': '2026-12-25T07:25:00Z' };
 import { cleanDescription, getPublishedArticles } from '../lib/articles';
 
 export async function GET(context) {

@@ -1534,5 +1534,45 @@
     ],
     "edible": true,
     "featured": true
+  },
+  {
+    "slug": "klikvovo-pomerancova-smes-se-skorici",
+    "title": "Chlazená klikvovo-pomerančová směs se skořicí",
+    "category": "dzemy",
+    "description": "Svěží sladkokyselá ovocná směs z amerických brusinek, pomeranče a špetky skořice. Připravuje se bez vaření, hodí se k pečenému masu i snídani a patří do lednice.",
+    "ingredients": [
+      "1 středně velký pomeranč",
+      "340 g čerstvé nebo mražené klikvy velkoplodé (12 oz; americké brusinky)",
+      "⅓ amerického odměrného šálku cukru (objem přibližně 80 ml)",
+      "⅛ čajové lžičky mleté skořice"
+    ],
+    "steps": [
+      "Umyjte si ruce, čerstvé ovoce opláchněte pod tekoucí vodou. Pomeranč důkladně omyjte a jemně nastrouhejte pouze barevnou vrstvu kůry.",
+      "Pomeranč oloupejte a rozdělte na dílky. Mraženou klikvu nechte podle potřeby asi 5 minut povolit.",
+      "Ovoce, nastrouhanou kůru, cukr a skořici vložte do kuchyňského robotu nebo mixéru. Krátkými pulzy vše rozsekejte na drobné kousky; směs nemusí být hladká.",
+      "Přendejte do misky a před podáváním nechte nejméně 2 hodiny v lednici."
+    ],
+    "prepMinutes": 15,
+    "restMinutes": 120,
+    "timing": "Příprava 15 minut, chlazení nejméně 2 hodiny; bez vaření.",
+    "yield": "2½ amerického odměrného šálku (přibližně 600 ml)",
+    "storage": "Uchovávejte v lednici. Zbytky po podávání vraťte do chladu do 2 hodin. Zdroj neudává celkovou trvanlivost; nejde o zavařeninu ani o výrobek do spíže.",
+    "safety": [
+      "Použijte čerstvou nebo mraženou klikvu určenou k jídlu; u mraženého ovoce dodržte pokyny na obalu a nepoužívejte bez tepelné úpravy výrobek, který ji vyžaduje.",
+      "Pomeranč vybírejte s kůrou vhodnou ke konzumaci. Při strouhání a mixování postupujte opatrně."
+    ],
+    "tags": [
+      "klikva",
+      "pomeranč",
+      "skořice",
+      "ovocná směs",
+      "bez vaření"
+    ],
+    "tip": "Místo dlouhého mixování používejte krátké pulzy. Směs má zůstat jemně sekaná, nikoli hladké pyré.",
+    "use": [
+      "Podávejte vychlazenou jako sladkokyselou přílohu k pečenému masu, sendvičům nebo quesadillám.",
+      "Při snídani ji přidejte na palačinky, do jogurtu nebo na teplou obilnou kaši."
+    ],
+    "edible": true
   }
 ]
