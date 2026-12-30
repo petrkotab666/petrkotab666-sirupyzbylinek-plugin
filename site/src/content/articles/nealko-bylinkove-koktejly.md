@@ -1,144 +1,73 @@
 ---
-title: "Nealko bylinkové koktejly: osvěžení bez alkoholu"
-description: "Nealko bylinkové koktejly: osvěžení bez alkoholu Praktický přehled: postup, bezpečnost, interní odkazy, affiliate odkazy a XML produktový feed."
+title: "Nealko bylinkové koktejly: nápojový stůl na Silvestra"
+description: "Tři nealkoholické nápojové základy, bylinkové sirupy, led a praktický plán pro osm sklenic. Připravte občerstvení bez zbytečných zbytků."
 path: "/nealko-bylinkove-koktejly/"
 date: "2026-05-06"
-updated: "2026-07-10"
-image: "/media/imported/prirodni-repelenty-proti-komarum-a-klistatum/sirupyzbylineklogo1-1-53a25adc.png"
+updated: "2026-12-30"
+image: "/media/editorial/nealko-bylinkovy-napojovy-stul.svg"
 category: "Bylinkový magazín"
 featured: false
 legacy: true
 draft: false
+recipe: false
 sourceUrl: "https://www.sirupyzbylinek.cz/nealko-bylinkove-koktejly/"
+partnerProducts:
+  - title: "BrainMarket – Sonnentor Máta peprná sypaná BIO, 50 g"
+    image: "https://cdn.myshoptet.com/usr/www.brainmarket.cz/user/shop/big/36114_sonnentor-mata-peprna-sypana-bio--50-g.png?ff=1&x=1024&y=768&q=95&ts=6790bb67&sg=2a03b0b7"
+    link: "https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=e9a1924a&desturl=https%3A%2F%2Fwww.brainmarket.cz%2Fsonnentor-mata-peprna-sypana-bio--50-g%2F"
+    description: "Jednodruhová sypaná máta peprná, balení 50 g. Podle výrobce vhodná k podávání čaje za tepla i za studena."
 ---
 
-![Nealko bylinkové koktejly: osvěžení bez alkoholu – recept Sirupy z bylinek](/media/imported/jak-kombinovat-bylinky/byliny-6083d43d.png)
+Silvestrovské občerstvení nemusí znamenat několik litrů předem namíchané sladké limonády. Připravte jednoduchý nápojový stůl, u něhož si hosté vyberou mezi čistou vodou, čajem a perlivým základem. Bylinkové sirupy podávejte zvlášť, aby se každý mohl rozhodnout, zda vůbec chce nápoj dosladit.
 
-U tématu nealko bylinkové koktejly je důležité nejdříve oddělit praktické použití od přehnaných slibů. Bylinky, domácí nápoje, péče o zvířata ani přírodní recepty nemají být zkratkou, která nahradí odbornou pomoc. Dobře napsaný článek má čtenáři ukázat jasný postup a zároveň upozornit na limity.
+Tento průvodce je plán servírování, nikoli nová receptura. U domácích sirupů a ledových kostek odkazujeme na samostatné postupy s podmínkami uchování.
 
-Proto je tento text postavený jako bezpečný průvodce. Neříká, že jedna bylina nebo jeden recept vyřeší všechno. Ukazuje, jak začít, jak se vyhnout chybám, co si pohlídat a kam na webu pokračovat dál.
+## Vyberte nejvýše tři nápojové základy
 
-## Kam pokračovat dál
+| Základ | Komu může vyhovovat | Co připravit zvlášť |
+| --- | --- | --- |
+| Neperlivá pitná voda | Hosté, kteří nechtějí sladký ani sycený nápoj | Čistý led a sklenice |
+| Perlivá voda | Kdo má rád šumivé nápoje | Lahev otevřít až při podávání, sirup mimo džbán |
+| Vychlazený bylinný čaj | Kdo hledá nápoj s výraznějším aromatem | Čaj připravený podle obalu nebo příslušného receptu |
 
-[Fresh limonády rychlé domácí limonády](/fresh-limonady/)  
-[Nejlepší bylinky na spánek a uklidnění – přírodní pomoc při nespavosti a stresu související článek z této dávky](/nejlepsi-bylinky-na-spanek-a-uklidneni-prirodni-pomoc-pri-nespavosti-a-stresu/)  
-[Bylinkový magazín další praktické články](/bylinkovy-magazin/)
+Aloisie citronová a citronová tráva nabízejí citrusový tón, zatímco máta má odlišné aroma. Není nutné kupovat všechny druhy. Stačí si vybrat jeden sirup a jeden čaj, které hostům představíte.
 
-## Nealko bylinkové koktejly: co si pohlídat
+## Co připravit z našeho receptáře
 
-Nejdříve si ujasněte, jestli hledáte běžnou kuchyňskou inspiraci, zahradní návod, nápoj, domácí péči nebo odpověď na zdravotně laděnou otázku. Čím blíže je téma zdraví, dětem, těhotenství, zvířatům nebo lékům, tím opatrnější musí být postup.
+- [Sirup z aloisie citronové](/bylinne-pripravky/sirup-z-citronove-verbeny/) – citrusová vůně pro limonádu nebo čaj.
+- [Sirup z citronové trávy](/bylinne-pripravky/sirup-z-citronove-travy/) – přecezený sirup bez vláknitých stonků, vhodný i do nápoje.
+- [Ledové kostky s mátou a citronem](/bylinne-pripravky/bylinkove-ledove-kostky/) – využijte, pokud máte čerstvé potravinářské suroviny a čas na zmrazení.
+- [Čaj z čerstvé máty](/bylinne-pripravky/mata-do-male-konvicky/) – samostatný neslazený základ.
 
-Pro sklenice, brčka a vybavení na domácí nápoje se hodí [Barman.cz](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=6caa871c). Pro hlubší studium a určování bylin se hodí také knihy a spolehlivé příručky; praktický výběr najdete přes [Dobré-knihy.cz](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=1ec2df65).
+U sirupů se držte konkrétního receptu a jeho skladování. Pokud čerstvé bylinky v prosinci neseženete, nemusíte je nahrazovat odhadovaným množstvím sušené natě. Vyberte raději hotový jednodruhový čaj a postup jeho výrobce. Domácí sirup není automaticky trvanlivým výrobkem pro kuchyňskou linku.
 
-## Praktický základ pro téma nealko bylinkové koktejly
+## Kolik místa připravit pro osm sklenic?
 
--   vybírat kvalitní a bezpečně určené suroviny,
--   nepoužívat plesnivé, zatuchlé nebo nejasné byliny,
--   začínat jednoduše, bez zbytečných kombinací,
--   hlídat skladování, čistotu nádob a datum přípravy,
--   všímat si vlastní reakce nebo reakce zvířete,
--   u rizikových skupin dát přednost odborné konzultaci.
+Pro ilustraci počítejme s osmi porcemi po 200 ml hotového nápoje. Celkem jde o 1,6 litru; při druhém kole je to 3,2 litru. Jde o výpočet objemu nápojů, nikoli doporučené množství sirupu nebo pitný režim.
 
-## Postup krok za krokem
+Máte-li džbán s objemem jednoho litru, osm takových porcí se do něj najednou nevejde. Praktické jsou dvě menší nádoby, jednu ponechte v lednici. Pokud používáte led, zabere část objemu sklenice. Neplňte ji proto před přidáním ledu až po okraj. Na každou lahev nebo džbán připravte jmenovku s obsahem; u kupovaných směsí si nechte obal kvůli složení.
 
-1.  Vyberte jednu hlavní surovinu nebo jedno hlavní pravidlo.
-2.  Ověřte si, že je bezpečné pro váš účel.
-3.  Začněte jemnou variantou, ne nejsilnějším možným postupem.
-4.  Vše si označte názvem a datem, pokud něco vyrábíte.
-5.  Výsledek skladujte v čisté nádobě a sledujte vůni i vzhled.
-6.  Nekombinujte několik novinek najednou.
-7.  Při potížích, nejasné reakci nebo zhoršení stavu vyhledejte odborníka.
+## Rozdělte přípravu na tři chvíle
 
-Jednoduchost je v domácí bylinkové praxi často výhoda. Když použijete mnoho surovin najednou, hůře poznáte, co funguje, co vám nesedí a co je zbytečné. Přehledný postup je lepší pro čtenáře i pro SEO.
+**Před oslavou:** Zkontrolujte kapacitu lednice a mrazáku, připravte čisté nádoby, naběračku na led a místo na sklenice. Bylinkové ledové kostky chystejte s předstihem, aby zcela zmrzly.
 
-## Nejčastější chyby
+**Před příchodem hostů:** Omyjte čerstvé potravinářské byliny a ovoce pod tekoucí pitnou vodou. Kůru používejte jen tehdy, je-li vhodná ke konzumaci. Sirupy a připravený čaj držte zakryté v chladu. Na zpracování ovoce nepoužívejte prkénko znečištěné syrovým masem.
 
-### Přehnaná očekávání
+**Při podávání:** Vyndávejte menší množství chlazených surovin. Led do nápojů nabírejte čistou lopatkou či lžící, nikoli použitou sklenicí. Led, v němž jste chladili lahve a plechovky, do nápojů nepřidávejte. Nechte hosty vybírat ze samostatných základů a teprve poté případně doladit sladkost.
 
-Bylinky a domácí recepty mohou být příjemným doplňkem, ale nemají nahrazovat odbornou péči.
+*Úvodní obrázek je původní ilustrace nápojového stolu, nikoli fotografie skutečně připravených koktejlů.*
 
-### Špatné skladování
+## Jak omezit zbytky
 
-Vlhko, světlo, teplo a nečisté nádoby zhoršují kvalitu bylin, sirupů i domácích výluhů.
+Neslazenou vodu, sirup i čaj nechte oddělené až do servírování. Když hosté preferují neperlivou vodu, nemusíte otevírat další perlivou lahev ani míchat druhý džbán. Domácí čaj a sirup, které zůstaly v lednici, uchovávejte jen v souladu s příslušným postupem. Zbytky nápojů ze sklenic nevracejte do společného džbánu. Další inspiraci najdete v [receptáři A–Z](/recepty-podle-bylinek/).
 
-### Příliš mnoho kombinací
+## <span class="article-ad-label">Reklama</span> Doporučujeme od našich partnerů
 
-Jednodruhový postup se lépe kontroluje než směs mnoha bylin a doplňků.
+BrainMarket nabízí **Sonnentor Máta peprná sypaná BIO, 50 g**. Jde o jednodruhový čaj vhodný podle výrobce i pro studené podávání. Při přípravě se řiďte návodem na balení. Nabídku s fotografií najdete pod článkem. Při nákupu přes partnerský odkaz můžeme získat provizi.
 
-## Vybavení a skladování
+## Podklady k hygieně a servírování
 
-Pro domácí výrobu se hodí čisté sklenice, lahve, sítko, etikety a suché místo pro skladování. Lahve a sklenice pro sirupy, výluhy a domácí výrobu najdete přes [ZavařovacíSklo.cz](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=4f262bbb). U nápojů se hodí i džbán, led a vhodné servírování.
+- [FDA – bezpečná příprava čerstvých rostlinných surovin](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely)
+- [North Dakota State University Extension – bezpečnost při bufetovém občerstvení](https://www.ag.ndsu.edu/news/columns/prairie-fare/prairie-fare-use-your-food-safety-savvy-at-party-buffets)
 
-Každou domácí směs nebo výrobek si označte. Napište název, datum a použitou surovinu. Pokud se změní barva, vůně nebo se objeví plíseň, výrobek nepoužívejte.
-
-## Kdy být opatrný
-
-U domácích nápojů hlídejte čistotu, skladování a přiměřenou sladkost. Fermentované nápoje nepijte, pokud zapáchají nebo mají plíseň. Opatrnost je důležitá také u alergiků, dětí, těhotných a kojících žen, seniorů, lidí s chronickým onemocněním a při užívání léků.
-
-U zvířat platí ještě přísnější pravidla. Nepoužívejte lidské recepty automaticky pro psy nebo kočky. Domácí recepty pro zvířata nesmí oddalovat veterinární vyšetření.
-
-Reklama
-
-[Láhve ![Lahev DORICA 250 ml 31,5 mm na olej a mošt | Zavarovacisklo.cz Počet kusů v balení: 1](/media/imported/bylinkove-cucave-bonbony-na-bolest-v-krku-a-kasel/165-4_250-ml-olivac-4d1a5deb.png)](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=4f262bbb&desturl=https%3A%2F%2Fwww.zavarovacisklo.cz%2Flahev-dorica-250-ml-31-5-mm-na-olej-a-most%2F%3FvariantId%3D495) 
-
-### [Lahev DORICA 250 ml 31,5 mm na olej a mošt | Zavarovacisklo.cz Počet kusů v balení: 1](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=4f262bbb&desturl=https%3A%2F%2Fwww.zavarovacisklo.cz%2Flahev-dorica-250-ml-31-5-mm-na-olej-a-most%2F%3FvariantId%3D495)
-
-24,90 Kč
-
-[Zobrazit nabídku](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=4f262bbb&desturl=https%3A%2F%2Fwww.zavarovacisklo.cz%2Flahev-dorica-250-ml-31-5-mm-na-olej-a-most%2F%3FvariantId%3D495)
-
-[Sklenice ![Zavařovací sklenice 120 ml TO 63 na džem | Zavarovacisklo.cz Počet kusů v balení: 35](/media/imported/bylinkove-cucave-bonbony-na-bolest-v-krku-a-kasel/67-2_120-ml-svicka-0e3fd4ca.png)](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=4f262bbb&desturl=https%3A%2F%2Fwww.zavarovacisklo.cz%2Fzavarovaci-sklenice-120-ml-to-63-na-dzem%2F%3FvariantId%3D144) 
-
-### [Zavařovací sklenice 120 ml TO 63 na džem | Zavarovacisklo.cz Počet kusů v balení: 35](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=4f262bbb&desturl=https%3A%2F%2Fwww.zavarovacisklo.cz%2Fzavarovaci-sklenice-120-ml-to-63-na-dzem%2F%3FvariantId%3D144)
-
-415,80 Kč
-
-[Zobrazit nabídku](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=4f262bbb&desturl=https%3A%2F%2Fwww.zavarovacisklo.cz%2Fzavarovaci-sklenice-120-ml-to-63-na-dzem%2F%3FvariantId%3D144)
-
-[Víčka ![Zavařovací víčko ČERVENÉ TO 82 RSB S KLIPEM (paster do 105°C) | Zavarovacisklo.cz Počet kusů v balení: 1](/media/imported/bylinkove-cucave-bonbony-na-bolest-v-krku-a-kasel/171_82-rsb-cervene-8f27f3c9.jpg)](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=4f262bbb&desturl=https%3A%2F%2Fwww.zavarovacisklo.cz%2Fzavarovaci-vicko-cervene-to-82-rsb-s-klipem--paster-do-105--c%2F%3FvariantId%3D4296) 
-
-### [Zavařovací víčko ČERVENÉ TO 82 RSB S KLIPEM (paster do 105°C) | Zavarovacisklo.cz Počet kusů v balení: 1](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=4f262bbb&desturl=https%3A%2F%2Fwww.zavarovacisklo.cz%2Fzavarovaci-vicko-cervene-to-82-rsb-s-klipem--paster-do-105--c%2F%3FvariantId%3D4296)
-
-3,29 Kč
-
-[Zobrazit nabídku](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=4f262bbb&desturl=https%3A%2F%2Fwww.zavarovacisklo.cz%2Fzavarovaci-vicko-cervene-to-82-rsb-s-klipem--paster-do-105--c%2F%3FvariantId%3D4296)
-
-[Láhve ![Lahev DORICA 250 ml 31,5 mm na olej a mošt | Zavarovacisklo.cz Počet kusů v balení: 35](/media/imported/bylinkove-cucave-bonbony-na-bolest-v-krku-a-kasel/165-4_250-ml-olivac-4d1a5deb.png)](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=4f262bbb&desturl=https%3A%2F%2Fwww.zavarovacisklo.cz%2Flahev-dorica-250-ml-31-5-mm-na-olej-a-most%2F%3FvariantId%3D498) 
-
-### [Lahev DORICA 250 ml 31,5 mm na olej a mošt | Zavarovacisklo.cz Počet kusů v balení: 35](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=4f262bbb&desturl=https%3A%2F%2Fwww.zavarovacisklo.cz%2Flahev-dorica-250-ml-31-5-mm-na-olej-a-most%2F%3FvariantId%3D498)
-
-739,20 Kč
-
-[Zobrazit nabídku](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=4f262bbb&desturl=https%3A%2F%2Fwww.zavarovacisklo.cz%2Flahev-dorica-250-ml-31-5-mm-na-olej-a-most%2F%3FvariantId%3D498)
-
-Ceny a dostupnost se mohou průběžně měnit. Rozhodující jsou údaje v e-shopu.
-
-## Rychlá kontrola před publikací
-
-Článek má hlavní klíčové slovo v titulku, úvodu a podnadpisu. Obsahuje interní odkazy, affiliate odkazy, reklamní boxy oddělené textem, produktový feed a bezpečnostní upozornění. Tím se z krátkého textu stává silnější stránka vhodnější pro čtenáře i vyhledávače.
-
-## Jak z článku vytěžit maximum
-
-Praktický článek má největší hodnotu tehdy, když čtenář hned ví, co má udělat dál. Proto je vhodné začít jednoduchým krokem: vybrat jednu surovinu, jednu metodu nebo jedno pravidlo a teprve potom pokračovat k dalším možnostem. U bylinek, domácích sirupů, limonád i zvířecích témat je přehlednost důležitější než dlouhý seznam bez vysvětlení.
-
-## Rychlá kontrola před zveřejněním
-
-**Upozornění:** Tento článek má informační charakter. Bylinky, sirupy, tinktury, domácí nápoje ani recepty pro zvířata nepoužívejte jako náhradu lékařské nebo veterinární péče. U zdravotních potíží, léků, těhotenství, kojení, alergií nebo potíží zvířat se poraďte s odborníkem.
-
-## Shrnutí
-
-**Nealko bylinkové koktejly** je téma, které má smysl řešit prakticky a bezpečně. Kvalitní suroviny, jednoduchý postup, čisté skladování, interní propojení a opatrné formulace pomáhají čtenáři i celkovému SEO webu.
-
-[Zpět na bylinkový magazín](/bylinkovy-magazin-rady-tipy-inspirace-bylinkovy-magazin/)
-
-Reklama
-
-## Vybrané produkty BrainMax
-
-Výběr funkčních potravin, vitaminů, minerálů a produktů pro běžnou výživu. Dostupnost a aktuální cenu ověřte po otevření nabídky.
-
-[![BrainMarket.cz – produkty BrainMax](/media/imported/jak-kombinovat-bylinky/04244f53-ac9cc8aa.png)](https://ehub.cz/system/scripts/click.php?a_aid=6926a50f&a_bid=04244f53)
-
-Doplňky stravy nejsou náhradou pestré stravy ani odborné zdravotní péče.
-
-Označeno tagem[bylinky](/bylinky/), [domácí recepty](/domaci-recepty/), [koktejly](/koktejly/), [letní nápoje](/letni-napoje/), [limonády](/limonady/), [nealko drinky](/nealko-drinky/)
+Podklady kontrolovány 30. prosince 2026. Plán pro osm sklenic a organizace nápojového stolu jsou vlastní redakční návrh; nejde o vlastní fyzické testování receptur.
