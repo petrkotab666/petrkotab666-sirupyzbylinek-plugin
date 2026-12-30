@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "version": "20261230-voda-audio-EJx0NMhyjGU",
+  "version": "20261230-homepage-youtube-subscribe-v1",
   "files": [],
   "patches": [
     {
-      "path": "clanky/voda-v-kadani-zdrazi-vodne-stocne-2027.html",
-      "old": "5YV4tGKqcKM",
-      "new": "EJx0NMhyjGU",
-      "count": 8,
-      "sha256_before": "772f300d4a0ddc7ec7a3cff80dda4941e3284665bd598fefdc8d5035f453ce8e"
+      "path": "index.html",
+      "old": "    .nk-original-reportage .nk-original-note{margin-top:16px;line-height:1.55;color:#42505b}\n    @media(max-width:850px){.nk-original-reportage .nk-original-grid{grid-template-columns:1fr}}",
+      "new": "    .nk-original-reportage .nk-original-note{margin-top:16px;line-height:1.55;color:#42505b}\n    .nk-original-reportage .nk-video-subscribe{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:26px 36px;margin-top:24px;padding:30px 32px;border:1px solid #244554;border-left:5px solid #c51225;border-radius:16px;background:#102c3c;color:#fff;box-shadow:0 12px 30px rgba(13,36,52,.09)}\n    .nk-original-reportage .nk-video-subscribe-copy{min-width:0}\n    .nk-original-reportage .nk-video-subscribe-kicker{margin:0 0 10px;color:#ffbdc5;font-size:12px;line-height:1.4;font-weight:800;letter-spacing:.11em;text-transform:uppercase}\n    .nk-original-reportage .nk-video-subscribe h3{margin:0 0 12px;max-width:680px;color:#fff;font-family:Georgia,\"Times New Roman\",serif;font-size:clamp(24px,2.4vw,32px);line-height:1.18}\n    .nk-original-reportage .nk-video-subscribe-text{max-width:680px;margin:0;color:#e3edf3;font-size:16px;line-height:1.65}\n    .nk-original-reportage .nk-video-subscribe-actions{display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0}\n    .nk-original-reportage .nk-video-subscribe-button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:11px;min-height:56px;max-width:100%;padding:15px 23px;border:2px solid transparent;border-radius:10px;background:#c51225;color:#fff;font-size:17px;font-weight:800;line-height:1.35;text-align:center;text-decoration:none}\n    .nk-original-reportage .nk-video-subscribe-button svg{flex:0 0 28px;width:28px;height:20px}\n    .nk-original-reportage .nk-video-subscribe-button:hover{background:#a60f20;color:#fff;text-decoration:none}\n    .nk-original-reportage .nk-video-subscribe-button:focus-visible{outline:3px solid #fff;outline-offset:4px}\n    .nk-original-reportage .nk-video-subscribe-free{margin:0;color:#e3edf3;font-size:14px;line-height:1.5;text-align:center}\n    @media(max-width:850px){.nk-original-reportage .nk-original-grid{grid-template-columns:1fr}.nk-original-reportage .nk-video-subscribe{grid-template-columns:minmax(0,1fr);gap:22px;padding:25px 22px}.nk-original-reportage .nk-video-subscribe-actions{align-items:stretch}.nk-original-reportage .nk-video-subscribe-button{width:100%}}\n    @media(max-width:380px){.nk-original-reportage .nk-video-subscribe{padding:22px 16px}.nk-original-reportage .nk-video-subscribe-button{gap:9px;padding:14px 12px;font-size:16px}}",
+      "count": 1,
+      "sha256_before": "9e3775ffe0e66b1d3a45d029335ce8fb0b31bedddd445cc9cc3412d131435e14"
     },
     {
-      "path": "clanky/voda-v-kadani-zdrazi-vodne-stocne-2027.html",
-      "old": "\"uploadDate\":\"2026-12-30T00:15:00+01:00\"",
-      "new": "\"uploadDate\":\"2026-12-30\"",
+      "path": "index.html",
+      "old": "    <p class=\"nk-original-note\">Další reportáže zveřejňujeme také na <a href=\"https://www.youtube.com/@nasekadan\" target=\"_blank\" rel=\"noopener noreferrer\">kanálu Naše Kadaň</a>. <a href=\"/reportaze/\"><strong>Všechny videoreportáže →</strong></a> · <a href=\"/o-webu/\">Jak pracujeme s informacemi</a>.</p>",
+      "new": "    <div class=\"nk-video-subscribe\" id=\"nk-video-subscribe\" role=\"region\" aria-labelledby=\"nk-video-subscribe-heading\">\n      <div class=\"nk-video-subscribe-copy\">\n        <p class=\"nk-video-subscribe-kicker\">NAŠE KADAŇ NA YOUTUBE</p>\n        <h3 id=\"nk-video-subscribe-heading\">Nenechte si ujít další reportáže z Kadaně</h3>\n        <p class=\"nk-video-subscribe-text\">Reportáže z ulic, příběhy města i seriál Objevte Kadaň. Odběrem našeho kanálu nám pomůžete natáčet další videa.</p>\n      </div>\n      <div class=\"nk-video-subscribe-actions\">\n        <a class=\"nk-video-subscribe-button\" href=\"https://www.youtube.com/@nasekadan?sub_confirmation=1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Odebírat kanál Naše Kadaň na YouTube (otevře se na nové kartě)\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"28\" height=\"20\" viewBox=\"0 0 28 20\"><rect width=\"28\" height=\"20\" rx=\"6\" fill=\"currentColor\"/><path d=\"M11 5.5v9l8-4.5z\" fill=\"#c51225\"/></svg><span>Odebírat na YouTube</span></a>\n        <p class=\"nk-video-subscribe-free\">Odběr je zdarma. Děkujeme za podporu!</p>\n      </div>\n    </div>\n    <p class=\"nk-original-note\"><a href=\"/reportaze/\"><strong>Všechny videoreportáže →</strong></a> · <a href=\"/o-webu/\">Jak pracujeme s informacemi</a>.</p>",
       "count": 1,
-      "sha256_after": "6c2c99e6e3f27b1bbe2b773fec2877189a1f1a6b3906dd25ff9706b4709062b4"
+      "sha256_after": "9e1dd0e3ec1002aab8f6e4599b11cf2273fa91b213b4e0cbd348d3a5c565f6f1"
     }
   ],
   "deletes": []
