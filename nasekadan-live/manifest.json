@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "version": "20261230-voda-vysvetleni-103",
+  "version": "20261230-voda-audio-EJx0NMhyjGU",
   "files": [],
   "patches": [
     {
       "path": "clanky/voda-v-kadani-zdrazi-vodne-stocne-2027.html",
-      "old": "Své vyúčtování si s ním můžete projít <a href=\"https://youtu.be/5YV4tGKqcKM?t=63\">od času 1:03</a>.",
-      "new": "<a href=\"https://youtu.be/5YV4tGKqcKM?t=63\">Od času 1:03</a> Šutr vysvětluje, jak z roční spotřeby vody orientačně spočítat, o kolik si v roce 2027 připlatíte.",
-      "count": 1,
-      "sha256_before": "d8a177ff81188ad4d04ce4b70baf5c13e36cfb80b65c2be66fcbb7ec6423df12"
+      "old": "5YV4tGKqcKM",
+      "new": "EJx0NMhyjGU",
+      "count": 8,
+      "sha256_before": "772f300d4a0ddc7ec7a3cff80dda4941e3284665bd598fefdc8d5035f453ce8e"
     },
     {
       "path": "clanky/voda-v-kadani-zdrazi-vodne-stocne-2027.html",
-      "old": "Své vyúčtování si s ním můžete projít od času 1:03.",
-      "new": "Od času 1:03 Šutr vysvětluje, jak z roční spotřeby vody orientačně spočítat, o kolik si v roce 2027 připlatíte.",
+      "old": "\"uploadDate\":\"2026-12-30T00:15:00+01:00\"",
+      "new": "\"uploadDate\":\"2026-12-30\"",
       "count": 1,
-      "sha256_after": "772f300d4a0ddc7ec7a3cff80dda4941e3284665bd598fefdc8d5035f453ce8e"
+      "sha256_after": "6c2c99e6e3f27b1bbe2b773fec2877189a1f1a6b3906dd25ff9706b4709062b4"
     }
   ],
   "deletes": []
