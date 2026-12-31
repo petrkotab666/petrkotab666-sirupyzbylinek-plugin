@@ -1574,5 +1574,46 @@
       "Při snídani ji přidejte na palačinky, do jogurtu nebo na teplou obilnou kaši."
     ],
     "edible": true
+  },
+  {
+    "slug": "fazolova-pomazanka-se-susenymi-bylinkami",
+    "title": "Pomazánka z bílých fazolí se sušenými bylinkami",
+    "category": "pomazanky",
+    "description": "Jemná fazolová pomazánka s citronem, česnekem a jednou sušenou bylinkou. Bez vaření, pokud použijete konzervované fazole. K zelenině, krekrům nebo na sendvič.",
+    "ingredients": [
+      "1 konzerva bílých fazolí o čisté hmotnosti přibližně 425 g (15 oz), scezených a propláchnutých, například cannellini; nebo 1½ amerického odměrného šálku (asi 360 ml objemově) uvařených bílých fazolí",
+      "2 polévkové lžíce citronové šťávy",
+      "2 polévkové lžíce řepkového nebo olivového oleje",
+      "2 malé stroužky česneku, jemně nasekané",
+      "1 čajová lžička jedné sušené bylinky: bazalky, petrželky, oregana nebo rozmarýnu"
+    ],
+    "steps": [
+      "Konzervované fazole slijte a propláchněte. Pokud používáte fazole uvařené doma, odměřte je až po uvaření.",
+      "Fazole, citronovou šťávu, olej, nasekaný česnek a vybranou bylinku dejte do mixéru nebo kuchyňského robotu. Rozmixujte do hladké konzistence.",
+      "Podávejte ihned nebo přendejte do čisté uzavíratelné nádoby a uložte do lednice."
+    ],
+    "timing": "Bez dalšího vaření s již uvařenými fazolemi; konkrétní délka přípravy není stanovena.",
+    "yield": "8 porcí po 2 polévkových lžících (dle receptury)",
+    "storage": "Uchovávejte zakryté v lednici při nejvýše 4 °C, nejdéle 4 dny. Při podávání nenechávejte mimo lednici déle než 2 hodiny (při teplotě nad 32 °C nejvýše 1 hodinu). Nejde o výrobek pro uchování při pokojové teplotě.",
+    "safety": [
+      "Použijte pouze plně uvařené nebo konzervované fazole, nikoli syrové či nedovařené luštěniny. Bylinky musí být potravinářské, nikoli koncentrované silice.",
+      "Při známé alergii na luštěniny nebo jinou použitou surovinu pomazánku nejezte. Používejte čisté náčiní a dodržujte chlazení."
+    ],
+    "tags": [
+      "bílé fazole",
+      "citron",
+      "česnek",
+      "bazalka",
+      "petržel",
+      "oregano",
+      "rozmarýn",
+      "pomazánka"
+    ],
+    "tip": "Nemáte-li mixér, fazole s ostatními surovinami rozmačkejte vidličkou. Výsledná konzistence bude hrubší. Vyberte pouze jednu bylinku, nikoli lžičku od každé.",
+    "use": [
+      "Pomazánku nabídněte v misce ke kouskům zeleniny nebo krekrům. Hodí se i jako náplň do sendviče nebo tortilly.",
+      "Na silvestrovském stole podávejte menší misku a zbytek ponechte zakrytý v lednici; doplňujte čistým náčiním."
+    ],
+    "edible": true
   }
 ]

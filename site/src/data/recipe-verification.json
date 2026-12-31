@@ -190,5 +190,9 @@
   "klikvovo-pomerancova-smes-se-skorici": {
     "date": "2026-12-29",
     "sha256": "f8ff3e9d0eb1154df0e30c60eddbeb0dd0046846367887c0172f47926a8cfb24"
+  },
+  "fazolova-pomazanka-se-susenymi-bylinkami": {
+    "date": "2026-12-31",
+    "sha256": "90320b9c4a6cc4bf7c86cb3144c06f244b1bbaf89fe4a6cb380fe794a10f2a90"
   }
 }
