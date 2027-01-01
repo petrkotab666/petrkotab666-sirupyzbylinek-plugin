@@ -1615,5 +1615,49 @@
       "Na silvestrovském stole podávejte menší misku a zbytek ponechte zakrytý v lednici; doplňujte čistým náčiním."
     ],
     "edible": true
+  },
+  {
+    "slug": "hummus-bez-tahini-s-rimskym-kminem",
+    "title": "Cizrnový hummus bez tahini s římským kmínem",
+    "category": "pomazanky",
+    "description": "Cizrnová pomazánka s bílým jogurtem, citronem a římským kmínem. Připravíte ji bez sezamové pasty i bez mixéru, pokud máte vidličku.",
+    "ingredients": [
+      "1 konzerva cizrny o čisté hmotnosti přibližně 425 g (15 oz), scezená a propláchnutá",
+      "2 polévkové lžíce citronové šťávy (čerstvé nebo balené)",
+      "2 čajové lžičky rostlinného oleje",
+      "½ amerického odměrného šálku (asi 120 ml) bílého jogurtu bez tuku",
+      "1 stroužek česneku nebo ¼ čajové lžičky sušeného česneku v prášku",
+      "¼ čajové lžičky černého pepře",
+      "½ čajové lžičky římského kmínu"
+    ],
+    "steps": [
+      "Umyjte si ruce, případný čerstvý citron opláchněte. Cizrnu slijte a propláchněte.",
+      "Všechny odměřené suroviny rozmixujte. Kratším mixováním vznikne hrubší pomazánka, delším jemnější krém. Je-li příliš hustá, přidejte 2 čajové lžičky vody.",
+      "Bez mixéru cizrnu důkladně rozmačkejte vidličkou na větším talíři, potom ji v misce promíchejte s ostatními surovinami. Podle potřeby přidejte stejné množství vody.",
+      "Podávejte čerstvou nebo uložte do lednice. Zbytky zchlaďte nejpozději do 2 hodin."
+    ],
+    "prepMinutes": 5,
+    "timing": "Příprava 5 minut s konzervovanou cizrnou, bez vaření.",
+    "yield": "2 americké odměrné šálky (přibližně 480 ml dle receptury)",
+    "storage": "Uchovávejte zakryté v lednici při nejvýše 4 °C. Zbytky vraťte do chladu do 2 hodin; v horku nad 32 °C do 1 hodiny. Konkrétní celková trvanlivost pro tuto recepturu není stanovena. Není určena k zavařování.",
+    "safety": [
+      "Obsahuje mléko (jogurt). Při alergii kontrolujte také etikety dalších přísad; nepřítomnost tahini sama o sobě nezaručuje výrobek bez stop sezamu.",
+      "Použijte hotovou konzervovanou nebo úplně uvařenou cizrnu, nikoli syrová či nedovařená semena. Koření musí být určeno k jídlu. Při přípravě dodržujte hygienu a chlazení."
+    ],
+    "tags": [
+      "cizrna",
+      "římský kmín",
+      "česnek",
+      "pepř",
+      "citron",
+      "jogurt",
+      "hummus"
+    ],
+    "tip": "Římský kmín není běžný kmín kořenný. V regálu hledejte označení římský kmín nebo cumin (Cuminum cyminum). Pro obměnu chuti lze přidat nasekanou petrželku či koriandrovou nať; jejich množství není pevně stanoveno.",
+    "use": [
+      "Pomazánku dejte do misky a nabídněte k proužkům čerstvé zeleniny, například mrkvi či paprice, nebo k tortillovým chipsům.",
+      "Pokud ji servírujete jako občerstvení, rozdělte ji do menších misek a další část nechte v lednici. Hrubší konzistence se hodí k nabírání pevným kouskem zeleniny."
+    ],
+    "edible": true
   }
 ]

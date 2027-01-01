@@ -194,5 +194,9 @@
   "fazolova-pomazanka-se-susenymi-bylinkami": {
     "date": "2026-12-31",
     "sha256": "90320b9c4a6cc4bf7c86cb3144c06f244b1bbaf89fe4a6cb380fe794a10f2a90"
+  },
+  "hummus-bez-tahini-s-rimskym-kminem": {
+    "date": "2027-01-01",
+    "sha256": "724ea82a6022ac5f4ea260335818bea780c92edc036ec930671a742be5b26cf3"
   }
 }
